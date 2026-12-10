@@ -1,0 +1,26 @@
+{
+  "schema_version": "2.0",
+  "course_id": "visual-design",
+  "revision": 0,
+  "learning_mode": "mastery",
+  "current_stage": "01",
+  "current_lesson": "01-02",
+  "current_section": "01-02-02",
+  "lesson_title": "视觉层级与视觉注意力",
+  "status": "awaiting_remedial_submission",
+  "assessment": {
+    "passing_score": 80,
+    "latest_score": 72,
+    "core_objectives_met": false,
+    "passed": false
+  },
+  "pending_assignment": "02-02-B",
+  "next_section": "01-02-03",
+  "next_action": "submit_assignment",
+  "advancement_allowed": false,
+  "updated_at": "2026-12-09",
+  "evidence": [
+    "learning-progress.md"
+  ],
+  "next_action_description": "核对 02-02-B 的现有题意，完成并提交最终巩固练习。"
+}

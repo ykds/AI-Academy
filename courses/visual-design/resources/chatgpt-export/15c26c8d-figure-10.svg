@@ -1,0 +1,13 @@
+<svg viewBox="0 0 340 310" width="100%" xmlns="http://www.w3.org/2000/svg" color="#192338">
+    <rect width="340" height="310" rx="4" fill="#EBE8DF" />
+    <g fill="#353A36">
+      <text x="25" y="28" font-size="9" letter-spacing="3">OUTDOOR / 2026</text>
+      <text x="22" y="83" font-size="44" font-weight="bold" letter-spacing="-2">EXPLORE</text>
+      <text x="25" y="109" font-size="12" letter-spacing="2">BEYOND THE CITY</text>
+    </g>
+    <circle cx="255" cy="158" r="44" fill="#C96A3E" />
+    <path d="M0 247 L105 124 L192 218 L248 157 L340 247 V277 H0Z" fill="#89978C" />
+    <path d="M0 267 L80 181 L156 245 L216 198 L340 277 V284 H0Z" fill="#465C51" />
+    <rect y="283" width="340" height="27" fill="#EBE8DF" />
+    <text x="25" y="300" font-size="9" fill="#353A36" letter-spacing="1">WEEKEND HIKING EXPERIENCE</text>
+  </svg>

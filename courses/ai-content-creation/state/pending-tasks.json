@@ -1,0 +1,18 @@
+[
+  {
+    "id": "lesson-01-first-three",
+    "status": "awaiting_confirmation",
+    "required": true,
+    "evidence": [
+      "learning-progress.md"
+    ]
+  },
+  {
+    "id": "demand-sampling",
+    "status": "open",
+    "required": false,
+    "evidence": [
+      "lessons/demand-scoring.md"
+    ]
+  }
+]

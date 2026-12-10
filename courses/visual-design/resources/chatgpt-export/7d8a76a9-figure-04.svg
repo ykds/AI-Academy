@@ -1,0 +1,16 @@
+<svg viewBox="0 0 180 210" width="100%" xmlns="http://www.w3.org/2000/svg" color="#192338">
+      <defs>
+        <linearGradient id="mysteryBottle">
+          <stop offset="0%" stop-color="#96713B" />
+          <stop offset="40%" stop-color="#554026" />
+          <stop offset="100%" stop-color="#151411" />
+        </linearGradient>
+      </defs>
+      <rect width="180" height="210" rx="4" fill="#11110F" />
+      <ellipse cx="90" cy="180" rx="46" ry="7" fill="#080807" />
+      <rect x="70" y="45" width="40" height="30" rx="2" fill="url(#mysteryBottle)" />
+      <rect x="53" y="75" width="74" height="104" rx="4" fill="url(#mysteryBottle)" />
+      <path d="M56 81 V173" stroke="#C6A166" stroke-width="2" opacity=".8" />
+      <rect x="67" y="108" width="46" height="38" fill="#1B1915" />
+      <text x="90" y="130" text-anchor="middle" font-size="10" fill="#947E54" font-family="Georgia" letter-spacing="2">NOIR</text>
+    </svg>

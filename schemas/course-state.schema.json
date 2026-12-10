@@ -1,0 +1,145 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "2.0"
+    },
+    "course_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "learning_mode": {
+      "enum": [
+        "mastery",
+        "interest",
+        "project"
+      ]
+    },
+    "current_stage": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "current_lesson": {
+      "type": "string",
+      "minLength": 1
+    },
+    "current_section": {
+      "type": "string",
+      "minLength": 1
+    },
+    "lesson_title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "not_started",
+        "learning",
+        "awaiting_submission",
+        "awaiting_remedial_submission",
+        "awaiting_grading",
+        "awaiting_confirmation",
+        "completed"
+      ]
+    },
+    "assessment": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "passing_score": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "latest_score": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "core_objectives_met": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "passed": {
+              "type": "boolean"
+            },
+            "missing_required_items": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "passing_score",
+            "latest_score",
+            "core_objectives_met",
+            "passed"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "pending_assignment": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "next_section": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "next_action": {
+      "type": "string",
+      "minLength": 1
+    },
+    "advancement_allowed": {
+      "type": "boolean"
+    },
+    "updated_at": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "course_id",
+    "revision",
+    "learning_mode",
+    "current_stage",
+    "current_lesson",
+    "current_section",
+    "lesson_title",
+    "status",
+    "assessment",
+    "pending_assignment",
+    "next_section",
+    "next_action",
+    "advancement_allowed",
+    "updated_at"
+  ]
+}

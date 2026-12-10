@@ -1,0 +1,32 @@
+academy:
+  name: AI-Academy
+  version: "2.0"
+  language: zh-CN
+defaults:
+  learning_mode: mastery
+  passing_score: 80
+  require_core_objectives: true
+  auto_advance: false
+storage:
+  encoding: UTF-8
+  document_format: markdown
+  state_format: json
+  event_format: jsonl
+  filename_language: en
+context:
+  load_all_courses: false
+  load_relevant_history_only: true
+persistence:
+  save_lessons: true
+  save_assignments: true
+  save_submissions: true
+  save_assessments: true
+  preserve_history: true
+visualization:
+  preferred_formats: [markdown, svg, html]
+security:
+  allow_project_read: true
+  allow_project_write: true
+  allow_external_write: false
+  allow_remote_upload: false
+  allow_history_deletion: false

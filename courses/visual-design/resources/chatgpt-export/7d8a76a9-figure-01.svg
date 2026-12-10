@@ -1,0 +1,8 @@
+<svg viewBox="0 0 180 190" width="100%" xmlns="http://www.w3.org/2000/svg" color="#192338">
+      <rect width="180" height="190" rx="4" fill="#171717" />
+      <rect x="71" y="50" width="38" height="27" rx="2" fill="#C7A46A" />
+      <rect x="53" y="77" width="74" height="80" rx="4" fill="#B08D52" />
+      <rect x="66" y="101" width="48" height="30" fill="#22201C" />
+      <text x="90" y="119" text-anchor="middle" fill="#D5BD88" font-size="9" letter-spacing="2" font-family="Georgia">NOIR</text>
+      <text x="90" y="25" text-anchor="middle" fill="#D5BD88" font-size="13" letter-spacing="3" font-family="Georgia">ÉLÉGANCE</text>
+    </svg>

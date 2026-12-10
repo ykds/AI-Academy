@@ -1,0 +1,15 @@
+{
+  "statuses": {
+    "not_started": "未开始",
+    "learning": "学习中",
+    "awaiting_submission": "待提交",
+    "awaiting_remedial_submission": "巩固中",
+    "awaiting_grading": "待批改",
+    "awaiting_confirmation": "待确认",
+    "completed": "当前课结束"
+  },
+  "allowed_from": {
+    "SECTION_TAUGHT": ["learning", "not_started"],
+    "SECTION_COMPLETED": ["learning", "awaiting_confirmation", "awaiting_submission"]
+  }
+}

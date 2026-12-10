@@ -1,0 +1,92 @@
+以下是一套完整的 **AI Agent（智能体）开发学习路线**，按照从基础入门到生产级应用开发的顺序划分模块。
+
+## 第一阶段：基础知识
+
+| 模块 | 学习内容 |
+|---|---|
+| 01. 开发基础 | Python、异步编程、HTTP、REST API、JSON、SSE |
+| 02. 大语言模型（LLM） | Transformer、Token、上下文窗口、推理机制、模型参数 |
+| 03. 模型 API | OpenAI API、Claude API、流式输出、结构化输出、本地模型调用 |
+| 04. Prompt Engineering | System Prompt、Few-shot、任务拆解、提示词设计与优化 |
+| 05. Agent 基础原理 | Agent 架构、生命周期、感知、决策、执行、反馈循环、Agent 与 Workflow 的区别 |
+
+## 第二阶段：Agent 核心能力
+
+| 模块 | 学习内容 |
+|---|---|
+| 06. Tool Calling | Function Calling、工具定义、参数校验、工具选择、工具执行 |
+| 07. Context Engineering | 上下文管理、上下文压缩、动态上下文注入、Token 管理 |
+| 08. Memory（记忆） | 短期记忆、长期记忆、情景记忆、语义记忆、记忆检索 |
+| 09. RAG（检索增强生成） | Embedding、向量数据库、文档切分、混合检索、Rerank、Agentic RAG |
+| 10. Planning（规划） | 任务分解、ReAct、Plan-and-Execute、动态规划、重新规划 |
+| 11. Reflection（反思） | 自我检查、结果验证、错误纠正、迭代优化 |
+| 12. Workflow（工作流） | 状态机、DAG、条件分支、并行执行、循环执行、Human-in-the-loop |
+
+## 第三阶段：Agent 框架与生态
+
+| 模块 | 学习内容 |
+|---|---|
+| 13. Agent 框架 | LangChain、LangGraph、OpenAI Agents SDK、Claude Agent SDK |
+| 14. MCP 协议 | MCP 架构、Client、Server、Tools、Resources、Prompts、Transport |
+| 15. Agent Skills | 技能定义、技能发现、按需加载、渐进式披露、技能复用 |
+| 16. Multi-Agent（多智能体） | 角色分工、任务委派、Supervisor、Handoff、多智能体协作 |
+| 17. A2A 协议 | Agent 发现、Agent 间通信、任务委托、跨系统协作 |
+| 18. Agent Harness | Agent 执行循环、工具运行环境、权限管理、状态持久化、任务恢复 |
+
+## 第四阶段：生产级工程化
+
+| 模块 | 学习内容 |
+|---|---|
+| 19. 系统架构设计 | Agent 服务化、模块解耦、模型网关、工具网关、任务调度 |
+| 20. 状态与任务管理 | Checkpoint、断点恢复、长任务执行、任务取消、幂等性 |
+| 21. 可靠性设计 | 超时、重试、降级、模型切换、异常处理、执行限制 |
+| 22. Agent 安全 | Prompt Injection、工具权限、沙箱隔离、敏感数据保护、人工审批 |
+| 23. Agent Evaluation | 评估数据集、任务成功率、工具调用准确率、轨迹评估、自动化测试 |
+| 24. 可观测性 | Logging、Tracing、Metrics、执行链路追踪、问题定位 |
+| 25. 性能与成本优化 | Token 优化、模型路由、缓存、并发控制、延迟优化 |
+| 26. 部署与运维 | Docker、Kubernetes、CI/CD、版本管理、监控告警 |
+
+## 第五阶段：进阶应用开发
+
+| 模块 | 学习内容 |
+|---|---|
+| 27. Coding Agent | 代码理解、文件操作、终端执行、代码修改、自动测试 |
+| 28. Browser Agent | 浏览器控制、网页理解、自动化操作 |
+| 29. Computer Use Agent | 屏幕识别、鼠标键盘控制、桌面自动化 |
+| 30. Deep Research Agent | 自主搜索、多源信息检索、信息验证、研究报告生成 |
+| 31. 多模态 Agent | 图像、语音、视频理解与工具协作 |
+| 32. 自主 Agent | 长周期任务、动态决策、持续执行、事件驱动 |
+
+## 第六阶段：综合项目实战
+
+| 项目 | 训练目标 |
+|---|---|
+| 项目一：从零手写 Agent | 不依赖框架，理解 Agent 核心执行机制 |
+| 项目二：企业知识库 Agent | RAG、记忆、工具调用 |
+| 项目三：智能运维 Agent | MCP、工具执行、权限控制、人工审批 |
+| 项目四：多智能体协作系统 | 任务规划、分工、协作、结果汇总 |
+| 项目五：通用 Agent 开发平台 | 技能管理、模型管理、工具管理、执行引擎、工程化部署 |
+
+**建议学习主线：**
+
+<box border radius="lg" padding={3} align="center" gap={1}>
+  <box background="surface-secondary" radius="md" padding={2} width="85%" align="center">LLM 与模型 API</box>
+  <icon name="arrow-down" color="secondary"/>
+  <box background="surface-secondary" radius="md" padding={2} width="85%" align="center">Prompt + Tool Calling</box>
+  <icon name="arrow-down" color="secondary"/>
+  <box border radius="md" padding={2} width="85%" align="center">从零手写 Agent Loop</box>
+  <icon name="arrow-down" color="secondary"/>
+  <box background="surface-secondary" radius="md" padding={2} width="85%" align="center">Context + Memory + RAG + Planning</box>
+  <icon name="arrow-down" color="secondary"/>
+  <box background="surface-secondary" radius="md" padding={2} width="85%" align="center">Agent 框架 + Workflow</box>
+  <icon name="arrow-down" color="secondary"/>
+  <box background="surface-secondary" radius="md" padding={2} width="85%" align="center">MCP + Skills + Multi-Agent</box>
+  <icon name="arrow-down" color="secondary"/>
+  <box background="surface-secondary" radius="md" padding={2} width="85%" align="center">Agent Harness + 工程化</box>
+  <icon name="arrow-down" color="secondary"/>
+  <box border radius="md" padding={2} width="85%" align="center">生产级 Agent 系统开发</box>
+</box>
+
+这套路线以**专业 Agent 开发工程师**为培养目标，而不是简单的 AI 应用使用者。
+
+建议先掌握原生模型 API，并且不依赖任何 Agent 框架，独立实现一个具备工具调用能力的 Agent，再开始学习 LangGraph 等框架。框架会不断变化，但 Agent 的核心设计原理和工程能力才是长期有价值的知识。

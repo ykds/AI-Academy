@@ -1,0 +1,7 @@
+platform: gemini-cli
+entrypoint: GEMINI.md
+shared_instructions: harness/instructions.md
+instruction_loading: markdown_import
+skills_loading: project_router
+state_backend: scripts/state_manager.py
+interactive_fallback: local_html

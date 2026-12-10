@@ -1,0 +1,11 @@
+<svg viewBox="0 0 180 250" width="100%" xmlns="http://www.w3.org/2000/svg" color="#192338">
+      <rect width="180" height="250" rx="3" fill="#EFECE3" />
+      <g font-family="Arial" fill="#393B32" text-anchor="middle" font-size="14" font-weight="bold">
+        <text x="90" y="40">城市咖啡节</text>
+        <text x="90" y="76">全场免费入场</text>
+        <text x="90" y="112">12月12日—14日</text>
+        <text x="90" y="148">城市文化广场</text>
+        <text x="90" y="184">50+ 精品咖啡品牌</text>
+        <text x="90" y="220">期待你的到来</text>
+      </g>
+    </svg>

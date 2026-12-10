@@ -1,0 +1,263 @@
+可以。宝可梦毕竟是娱乐游戏，我们保留系统化、循序渐进的学习路线，但取消学校式的考核制度，让学习过程更加轻松，同时保证知识的深度和完整性。
+
+## 调整后的教学方式
+
+以后每节课采用以下结构：
+
+1. **学习目标**：明确本节需要理解什么。
+2. **核心知识**：从基础原理讲起，逐步深入。
+3. **实例分析**：结合具体宝可梦讲解知识。
+4. **实际应用**：说明这些知识在培养和对战中有什么用。
+5. **常见误区**：避免形成错误的游戏认知。
+6. **案例问答**：直接提供问题、答案及详细解析。
+7. **知识总结**：梳理本节重点及下一节内容。
+
+取消课后作业、评分、通过标准和强制考核。你有疑问就继续讨论，没有疑问就直接进入下一课。
+
+**降低学习压力，但不降低知识深度。** 最终目标仍然是能够独立分析宝可梦、培养、配招、组队和进行策略对战。
+
+## 第 01 课：案例问答与解析
+
+下面直接讲解刚才的五道题，作为第一课的知识巩固。
+
+### 第一题：同种宝可梦的能力值差异
+
+**问题：** 两只巨沼怪都是 50 级，它们的攻击能力值是否一定相同？
+
+**答案：不一定。**
+
+虽然它们的种族值和等级相同，但以下三个因素可能不同：
+
+- 个体值：个体自身的能力参数。
+- 努力值：后天培养的能力分配。
+- 性格：对能力值的加成或削减。
+
+例如：
+
+| 培养条件 | 巨沼怪 A | 巨沼怪 B |
+|---|---:|---:|
+| 等级 | 50 | 50 |
+| 攻击种族值 | 110 | 110 |
+| 攻击个体值 | 31 | 31 |
+| 攻击努力值 | 252 | 0 |
+| 性格 | 固执 | 内敛 |
+| 最终攻击 | **178** | **117** |
+
+<box gap={2}>
+  <row align=center>
+    <text size="sm" width="70px">巨沼怪 A</text>
+    <box flex=1 height={22} radius="sm" background="surface-tertiary">
+      <box height={22} radius="sm" width="89%" background="#5184c9"/>
+    </box>
+    **178**
+  </row>
+  <row align=center>
+    <text size="sm" width="70px">巨沼怪 B</text>
+    <box flex=1 height={22} radius="sm" background="surface-tertiary">
+      <box height={22} radius="sm" width="58.5%" background="#5184c9"/>
+    </box>
+    **117**
+  </row>
+</box>
+
+仅仅通过不同的培养方式，A 的攻击能力值就比 B 高出约 52%。
+
+这就是为什么竞技玩家会重视宝可梦的培养，而不是捕捉之后直接拿去对战。
+
+### 第二题：通过能力值判断战斗定位
+
+**问题：** 以下宝可梦适合什么战斗方向？
+
+<box gap={1}>
+  {#each [{n:"HP",v:150,c:"#65a66b"},{n:"攻击",v:180,c:"#e28a38"},{n:"防御",v:80,c:"#c9a52d"},{n:"特攻",v:70,c:"#477bdc"},{n:"特防",v:80,c:"#53a05d"},{n:"速度",v:160,c:"#cb6191"}] as s}
+    <row align=center>
+      <text size="sm" width="34px">{s.n}</text>
+      <box flex=1 height={16} background="surface-tertiary" radius="sm">
+        <box height={16} background={s.c} width={`${s.v/200*100}%`} radius="sm"/>
+      </box>
+      <text width="30px" tabularNums={true}>{s.v}</text>
+    </row>
+  {/each}
+</box>
+
+**答案：初步判断适合高速物理输出。**
+
+攻击达到 180，而特攻只有 70，因此通常使用物理招式更容易发挥优势。
+
+速度达到 160，具备争取先手的潜力；但防御和特防都只有 80，承受攻击的能力相对有限。
+
+它的战斗思路应该是利用速度和攻击优势，尽可能在对手行动前造成大量伤害。
+
+不过，速度是否真的快，还需要与同等级的对手比较。
+
+这种通过高速度、高输出压制对手的宝可梦，在对战中经常被称为高速攻手。
+
+### 第三题：种族值分布与战术定位
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <AsyncImage query="Pokemon Alakazam official artwork" aspectRatio="4:3" fit="contain"/>
+    <title textAlign="center">胡地</title>
+    <caption textAlign="center">高速特殊输出型</caption>
+  </grid-item>
+  <grid-item>
+    <AsyncImage query="Pokemon Snorlax official artwork" aspectRatio="4:3" fit="contain"/>
+    <title textAlign="center">卡比兽</title>
+    <caption textAlign="center">耐久物理输出型</caption>
+  </grid-item>
+</grid>
+
+<box gap={2}>
+  <row justify="center" gap={4}>
+    <row align=center gap=1>
+      <box size="10px" background="#b38acb" radius="sm"/>
+      <caption>胡地</caption>
+    </row>
+    <row align=center gap=1>
+      <box size="10px" background="#5184c9" radius="sm"/>
+      <caption>卡比兽</caption>
+    </row>
+  </row>
+  {#each [{n:"HP",a:55,b:160},{n:"攻击",a:50,b:110},{n:"防御",a:45,b:65},{n:"特攻",a:135,b:65},{n:"特防",a:95,b:110},{n:"速度",a:120,b:30}] as s}
+    <row align=center gap={2}>
+      <text size="sm" width="28px" textAlign="end">{s.a}</text>
+      <box flex=1 align=end>
+        <box height={15} radius="sm" background="#b38acb" width={`${s.a/160*100}%`}/>
+      </box>
+      <text size="sm" width="32px" textAlign="center">{s.n}</text>
+      <box flex=1>
+        <box height={15} radius="sm" background="#5184c9" width={`${s.b/160*100}%`}/>
+      </box>
+      <text size="sm" width="28px">{s.b}</text>
+    </row>
+  {/each}
+</box>
+
+| 对比 | 胡地 | 卡比兽 |
+|---|---|---|
+| 种族值总和 | 500 | 540 |
+| 主要优势 | 特攻、速度 | HP、特防、攻击 |
+| 主要弱点 | HP、物理防御 | 速度、物理防御相对较低 |
+| 输出方式 | 特殊攻击 | 物理攻击 |
+| 战术定位 | 高速特攻手 | 耐久型攻手、特殊盾 |
+| 战斗思路 | 抢先攻击 | 承受伤害后反击 |
+
+卡比兽的种族值总和虽然更高，但并不意味着它一定更强。
+
+例如，胡地只有 50 的攻击种族值，但它主要使用特殊招式，因此攻击低对它的主要输出方式影响不大。
+
+这就引出了一个非常重要的竞技概念：**种族值分配效率。**
+
+一只宝可梦的种族值越集中在自身战术所需要的能力上，就越容易有效发挥其数值优势。
+
+### 第四题：为什么不能只选择高威力招式？
+
+**问题：** 一只攻击很高、特攻很低的宝可梦，配置四个高威力特殊招式是否合理？
+
+**答案：通常不合理。**
+
+以暴鲤龙为例。
+
+<row align=center>
+  <AsyncImage query="Pokemon Gyarados official Sugimori artwork" aspectRatio="1:1" maxWidth="130px" fit="contain"/>
+  <box flex=1 gap=1>
+    **暴鲤龙**
+
+    <caption>水／飞行属性</caption>
+    <row>
+      <text size="sm">攻击种族值</text>
+      <spacer/>
+      **125**
+    </row>
+    <box height={12} background="surface-tertiary" radius="sm">
+      <box height={12} background="#e28a38" width="83.3%" radius="sm"/>
+    </box>
+    <row>
+      <text size="sm">特攻种族值</text>
+      <spacer/>
+      **60**
+    </row>
+    <box height={12} background="surface-tertiary" radius="sm">
+      <box height={12} background="#477bdc" width="40%" radius="sm"/>
+    </box>
+  </box>
+</row>
+
+假设我们为它选择一个水属性攻击招式。
+
+| 招式 | 攀瀑 | 水炮 |
+|---|---:|---:|
+| 属性 | 水 | 水 |
+| 分类 | 物理 | 特殊 |
+| 威力 | 80 | 110 |
+| 命中率 | 100% | 80% |
+| 使用的能力 | 攻击 | 特攻 |
+
+虽然水炮的威力更高，但暴鲤龙的攻击远高于特攻，因此面对防御和特防相近的对手时，攀瀑通常更加合适。
+
+选择招式时，不能只看威力，还要考虑自身能力、对手能力、属性克制、命中率和附加效果。
+
+这是小时候玩宝可梦时很容易忽略的地方。
+
+另外，你玩过的《绿宝石》存在一个重要的历史差异：当时水属性攻击招式属于特殊攻击。从第四世代开始，物理与特殊招式才改为按照具体招式划分。
+
+### 第五题：为什么不能只看种族值？
+
+我们来看一个非常经典的例子。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <AsyncImage query="Pokemon Slaking official artwork" aspectRatio="1:1" fit="contain"/>
+    <title textAlign="center">请假王</title>
+    <caption textAlign="center">种族值总和</caption>
+    <title size="2xl" textAlign="center">670</title>
+  </grid-item>
+  <grid-item>
+    <AsyncImage query="Pokemon Mimikyu official artwork" aspectRatio="1:1" fit="contain"/>
+    <title textAlign="center">谜拟丘</title>
+    <caption textAlign="center">种族值总和</caption>
+    <title size="2xl" textAlign="center">476</title>
+  </grid-item>
+</grid>
+
+**请假王**拥有极高的种族值，甚至达到了部分传说宝可梦的水平。但是它的「懒惰」特性限制了它连续使用招式的能力，给对手留下了大量战术空间。
+
+**谜拟丘**的种族值总和只有 476，但它的「画皮」特性通常可以抵挡第一次受到的攻击招式伤害（现代世代画皮破裂时会损失部分 HP），从而为自己创造强化或者输出的机会。
+
+因此，谜拟丘虽然数值不高，却具备很好的战术价值。
+
+完整评价一只宝可梦，需要综合考虑：
+
+| 评价维度 | 需要思考的问题 |
+|---|---|
+| 种族值 | 擅长什么能力？ |
+| 属性 | 有哪些弱点和抗性？ |
+| 特性 | 能提供什么特殊效果？ |
+| 招式 | 能采取哪些战斗行动？ |
+| 道具 | 能否弥补弱点或增强优势？ |
+| 培养 | 如何分配有限的能力资源？ |
+| 队友 | 能否与其他宝可梦形成配合？ |
+| 对战环境 | 能否应对常见的对手？ |
+
+这些因素，我们后续都会逐一深入学习。
+
+---
+
+## 当前学习进度
+
+<box border radius="lg" padding={3} gap={2}>
+  {#each ["认识宝可梦的核心组成","18 种属性与属性克制","单属性与双属性","六项能力值深入理解","物理、特殊与变化招式","本系招式加成（STAB）","回合制战斗与行动顺序"] as lesson,i}
+    <row align=center>
+      <icon name={i===0?"check-circle-filled":i===1?"play-circle":"circle"} color={i===0?"success":i===1?"primary":"tertiary"}/>
+      <text color={i>1?"secondary":"default"}>第 0{i+1} 课：{lesson}</text>
+      {#if i===0}
+        <spacer/>
+        <caption>已讲解</caption>
+      {/if}
+    </row>
+  {/each}
+</box>
+
+第一课到这里结束，不再设置考核。
+
+下一节是 **第 02 课：18 种属性与属性克制机制**。我们不仅会学习属性克制关系，还会理解属性为什么能够影响进攻、防守和战术选择，以及如何通过理解和规律来记忆，而不是单纯死背属性克制表。

@@ -1,0 +1,10 @@
+[
+  {
+    "id": "02-02-B",
+    "status": "open",
+    "required": true,
+    "evidence": [
+      "assignments/01-02-practice.md"
+    ]
+  }
+]

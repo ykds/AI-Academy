@@ -1,0 +1,533 @@
+# AI 自媒体创业课程
+<caption>模块 01 / 15 · 自媒体底层逻辑与商业本质</caption>
+<box gap={1}>
+  <row>
+    <caption>课程总进度</caption>
+    <spacer/>
+    <caption>1 / 15</caption>
+  </row>
+  <box height="6px" background="surface-tertiary" radius="full">
+    <box height="6px" width="6.67%" background="#16a34a" radius="full"/>
+  </box>
+</box>
+
+从今天开始，我会以老师的身份，带你系统学习 AI 自媒体运营与商业化。
+
+这门课程不局限于学习 AI 工具，也不会提前限定你必须做 AI 教程、图文、短视频或者技术类账号。我们会通过系统学习和市场调研，逐步找到真正适合你的方向，并最终运营一个真实的账号，验证商业模式。
+
+课程采用**理论学习 → 案例分析 → 实际练习 → 老师点评 → 项目落地**的方式进行。
+
+---
+
+# 第 01 课：自媒体的底层逻辑与商业本质
+
+## 一、本节课学习目标
+
+- 理解自媒体的本质是什么。
+- 理解流量、用户、价值、信任与商业之间的关系。
+- 理解为什么有些博主粉丝很多却赚不到钱。
+- 区分内容价值与商业价值。
+- 建立正确的自媒体创业思维。
+
+## 二、自媒体的本质是什么？
+
+很多人认为自媒体就是发文章、拍视频、做直播、积累粉丝。
+
+但这些都只是表现形式。
+
+**自媒体的本质，是通过持续传播有价值的信息，获取特定人群的注意力，并建立与他们之间的关系。**
+
+从商业角度看，自媒体还是一种获取客户的渠道。
+
+<box border radius="xl" padding={3} gap={1}>
+  {#each [{t:"内容",d:"你向市场提供的信息"},{t:"注意力",d:"用户愿意花时间观看你的内容"},{t:"价值",d:"用户从内容中获得某种满足"},{t:"信任",d:"用户认可你的能力、审美或观点"},{t:"需求匹配",d:"你提供的产品能够解决用户的问题"},{t:"交易",d:"用户愿意付费，你获得收入"}] as item,i}
+    <box background="surface-secondary" radius="md" padding={2} align="center" gap={1}>
+      **{item.t}**
+      <caption>{item.d}</caption>
+    </box>
+    {#if i<5}
+      <row justify="center"><icon name="arrow-down" color="secondary" size="sm"/></row>
+    {/if}
+  {/each}
+</box>
+
+这是以销售产品和服务为目标的自媒体商业路径之一。
+
+AI 的作用主要是帮助你提高这个系统中的生产效率、分析能力和产品交付能力。
+
+AI 并不会自动替你解决市场需求、用户信任和商业交易的问题。
+
+## 三、用户为什么要看你的内容？
+
+这是做自媒体必须思考的第一个问题。
+
+用户通常不是因为你想表达什么而观看你的内容，而是因为你的内容能够满足他的某种需求。
+
+我将常见的内容价值归纳为六类。
+
+<box gap={3}>
+  <row align="start">
+    <AsyncImage query="educational science knowledge book light bulb illustration editorial" aspectRatio="4:3" maxWidth="108px"/>
+    <box flex={1} gap={1}>
+      **01. 知识价值**
+
+      帮助用户知道原本不知道的事情。
+
+      <caption>例如：历史科普、AI 原理、经济知识、游戏机制。</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="computer software step by step tutorial productivity workspace" aspectRatio="4:3" maxWidth="108px"/>
+    <box flex={1} gap={1}>
+      **02. 实用价值**
+
+      帮助用户解决实际问题，节省时间和成本。
+
+      <caption>例如：Excel 教程、装修攻略、AI 工作流。</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="funny cute cartoon animal comic humorous animation" aspectRatio="4:3" maxWidth="108px"/>
+    <box flex={1} gap={1}>
+      **03. 娱乐价值**
+
+      让用户获得快乐、刺激和放松。
+
+      <caption>例如：搞笑视频、动画短剧、游戏视频。</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="warm emotional illustration lonely person window evening comforting atmosphere" aspectRatio="4:3" maxWidth="108px"/>
+    <box flex={1} gap={1}>
+      **04. 情绪价值**
+
+      让用户感受到理解、陪伴、共鸣或者治愈。
+
+      <caption>例如：治愈系动画、情感故事、人生感悟。</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="beautiful minimalist interior art design architectural photography aesthetic" aspectRatio="4:3" maxWidth="108px"/>
+    <box flex={1} gap={1}>
+      **05. 审美价值**
+
+      满足用户对美、风格与创意的追求。
+
+      <caption>例如：摄影、插画、设计、AI 艺术作品。</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="professional consumer electronics laptop comparison review testing desk" aspectRatio="4:3" maxWidth="108px"/>
+    <box flex={1} gap={1}>
+      **06. 决策价值**
+
+      帮助用户降低信息差，做出更好的选择。
+
+      <caption>例如：产品测评、工具对比、购买指南。</caption>
+    </box>
+  </row>
+</box>
+
+一条优质内容可以同时提供多种价值。
+
+例如，一个制作精良的 AI 历史动画，可以同时提供知识价值、娱乐价值和审美价值。
+
+但如果你只是利用 AI 生成了一张漂亮的图片，它是否能够给目标用户提供足够的价值，仍然需要验证。
+
+**创作者的生产成本，不等于用户感受到的价值。**
+
+你花费十个小时制作的视频，不一定比别人花费十分钟制作的图文更有价值。
+
+## 四、理解自媒体中的三方关系
+
+自媒体并不是创作者与粉丝之间简单的双向关系，通常还存在一个重要角色：平台。
+
+<box border radius="xl" padding={2}>
+  <svg viewBox="0 0 340 265" width="100%">
+    <defs>
+      <marker id="arr01" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#94a3b8"/></marker>
+    </defs>
+    <path d="M132 71 L66 181" stroke="#94a3b8" strokeWidth="1.5" fill="none" markerEnd="url(#arr01)"/>
+    <path d="M88 181 L153 72" stroke="#94a3b8" strokeWidth="1.5" fill="none" markerEnd="url(#arr01)"/>
+    <path d="M188 72 L254 181" stroke="#94a3b8" strokeWidth="1.5" fill="none" markerEnd="url(#arr01)"/>
+    <path d="M276 181 L210 72" stroke="#94a3b8" strokeWidth="1.5" fill="none" markerEnd="url(#arr01)"/>
+    <path d="M119 207 H221" stroke="#94a3b8" strokeWidth="1.5" markerEnd="url(#arr01)"/>
+    <path d="M221 232 H119" stroke="#94a3b8" strokeWidth="1.5" markerEnd="url(#arr01)"/>
+    <rect x="114" y="13" width="112" height="57" rx="12" fill="#3b82f6" fillOpacity=".14" stroke="#3b82f6"/>
+    <text x="170" y="36" fontSize="15" fontWeight="bold" textAnchor="middle" fill="currentColor">平台</text>
+    <text x="170" y="54" fontSize="11" textAnchor="middle" fill="currentColor">分发与商业生态</text>
+    <rect x="9" y="183" width="110" height="66" rx="12" fill="#0d9488" fillOpacity=".14" stroke="#0d9488"/>
+    <text x="64" y="210" fontSize="15" fontWeight="bold" textAnchor="middle" fill="currentColor">创作者</text>
+    <text x="64" y="230" fontSize="11" textAnchor="middle" fill="currentColor">提供内容</text>
+    <rect x="221" y="183" width="110" height="66" rx="12" fill="#d97706" fillOpacity=".14" stroke="#d97706"/>
+    <text x="276" y="210" fontSize="15" fontWeight="bold" textAnchor="middle" fill="currentColor">用户</text>
+    <text x="276" y="230" fontSize="11" textAnchor="middle" fill="currentColor">消费内容</text>
+    <g fill="currentColor" fontSize="11">
+      <text x="51" y="115" textAnchor="middle">流量分发</text>
+      <text x="51" y="132" textAnchor="middle">创作激励</text>
+      <text x="137" y="127" textAnchor="middle">内容供给</text>
+      <text x="205" y="127" textAnchor="middle">推荐内容</text>
+      <text x="293" y="115" textAnchor="middle">使用时长</text>
+      <text x="293" y="132" textAnchor="middle">商业价值</text>
+      <text x="170" y="198" textAnchor="middle">内容与产品</text>
+      <text x="170" y="249" textAnchor="middle">关注与消费</text>
+    </g>
+  </svg>
+</box>
+
+| 角色 | 核心诉求 |
+|---|---|
+| 平台 | 用户留存、内容生态、商业收入 |
+| 创作者 | 流量、影响力、收入、个人资产 |
+| 用户 | 获得有价值的内容和产品 |
+
+成功的自媒体运营，通常需要兼顾这三方的利益。
+
+只考虑自己的表达欲，可能没有用户观看；只考虑平台流量，可能没有商业价值；只考虑赚钱，可能无法建立用户信任。
+
+所以我们以后学习平台运营，并不是单纯研究如何讨好推荐算法，而是研究如何让有价值的内容更有效地触达目标用户。
+
+## 五、流量不等于商业价值
+
+这是本节课最重要的知识点之一。
+
+假设有两个自媒体账号。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <card gap={2}>
+      <title size="md">账号 A</title>
+      <caption>AI 搞笑视频博主</caption>
+      <AsyncImage query="funny AI generated cartoon cat comedy short video vertical smartphone" aspectRatio="16:9"/>
+      <caption>粉丝数量</caption>
+      <title size="2xl" tabularNums>100,000</title>
+      <caption>月播放量</caption>
+      <title size="xl">500 万</title>
+      <divider/>
+      <caption>模拟月收入</caption>
+      <title size="2xl">¥5,000</title>
+      <caption>依靠流量收益和广告</caption>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={2}>
+      <title size="md">账号 B</title>
+      <caption>AI 企业自动化博主</caption>
+      <AsyncImage query="business process automation workflow AI dashboard office computer" aspectRatio="16:9"/>
+      <caption>粉丝数量</caption>
+      <title size="2xl" tabularNums>3,000</title>
+      <caption>月播放量</caption>
+      <title size="xl">5 万</title>
+      <divider/>
+      <caption>模拟月收入</caption>
+      <title size="2xl">¥20,000</title>
+      <caption>每月完成4个5000元订单</caption>
+    </card>
+  </grid-item>
+</grid>
+<caption>以上均为教学假设，并非真实账号数据。收入也不等于利润。</caption>
+
+为什么账号 B 的粉丝数量和播放量都远低于账号 A，收入却更高？
+
+因为两个账号所吸引的用户群体、用户需求、付费能力以及商业模式不同。
+
+账号 A 的用户主要需要娱乐，而账号 B 的用户可能需要解决实际的企业经营问题。
+
+当然，这并不意味着娱乐账号的商业价值一定低于知识账号。娱乐账号如果具备足够大的传播规模、品牌影响力或原创 IP，同样可以建立非常有价值的生意。
+
+关键在于**流量与商业模式是否匹配。**
+
+### 流量的四个维度
+
+| 维度 | 核心问题 |
+|---|---|
+| 流量规模 | 有多少人看到你？ |
+| 流量精准度 | 这些人是不是你的目标用户？ |
+| 用户需求强度 | 他们有多需要你提供的价值？ |
+| 商业转化能力 | 你能否将需求转化为交易？ |
+
+以后分析对标账号时，不要只看粉丝数量，而是要同时分析这四个维度。
+
+## 六、自媒体的三种核心商业模式
+
+尽管具体变现方式很多，但从商业本质来看，可以归纳为三种主要模式。
+
+<box gap={3}>
+  <card gap={2}>
+    <title size="lg">模式 A：出售注意力</title>
+    <svg viewBox="0 0 320 82" width="100%">
+      {#each ["创作内容","获得流量","广告主付费"] as s,i}
+        <rect x={3+i*109} y="15" width="96" height="48" rx="8" fill="#3b82f6" fillOpacity=".10" stroke="#3b82f6" strokeOpacity=".5"/>
+        <text x={51+i*109} y="43" fontSize="12" textAnchor="middle" fill="currentColor">{s}</text>
+        {#if i<2}<path d={`M${101+i*109} 39 h8 m-4 -4 l4 4 -4 4`} fill="none" stroke="currentColor" strokeOpacity=".6"/>{/if}
+      {/each}
+    </svg>
+    通过内容聚集用户，把用户的注意力转化为广告、推广或者平台收益。
+
+    **典型方向：** 娱乐、影视解说、资讯、泛科普。
+
+    **核心能力：** 持续获取流量。
+  </card>
+  <card gap={2}>
+    <title size="lg">模式 B：出售解决方案</title>
+    <svg viewBox="0 0 320 82" width="100%">
+      {#each ["专业内容","建立信任","产品或服务"] as s,i}
+        <rect x={3+i*109} y="15" width="96" height="48" rx="8" fill="#0d9488" fillOpacity=".10" stroke="#0d9488" strokeOpacity=".5"/>
+        <text x={51+i*109} y="43" fontSize="12" textAnchor="middle" fill="currentColor">{s}</text>
+        {#if i<2}<path d={`M${101+i*109} 39 h8 m-4 -4 l4 4 -4 4`} fill="none" stroke="currentColor" strokeOpacity=".6"/>{/if}
+      {/each}
+    </svg>
+    通过内容证明自己的专业能力，再向有需求的用户提供产品或服务。
+
+    **典型方向：** 技术、设计、教育、企业服务。
+
+    **核心能力：** 解决用户问题。
+  </card>
+  <card gap={2}>
+    <title size="lg">模式 C：出售 IP 与品牌价值</title>
+    <svg viewBox="0 0 320 82" width="100%">
+      {#each ["原创内容","用户喜爱","品牌衍生品"] as s,i}
+        <rect x={3+i*109} y="15" width="96" height="48" rx="8" fill="#d97706" fillOpacity=".10" stroke="#d97706" strokeOpacity=".5"/>
+        <text x={51+i*109} y="43" fontSize="12" textAnchor="middle" fill="currentColor">{s}</text>
+        {#if i<2}<path d={`M${101+i*109} 39 h8 m-4 -4 l4 4 -4 4`} fill="none" stroke="currentColor" strokeOpacity=".6"/>{/if}
+      {/each}
+    </svg>
+    通过持续创作积累具有辨识度的个人品牌、原创角色或者内容世界观，再进行商业开发。
+
+    **典型方向：** 原创动漫、表情包、虚拟角色、个人品牌。
+
+    **核心能力：** 建立用户认同与品牌资产。
+  </card>
+</box>
+
+| 对比维度 | 注意力模式 | 解决方案模式 | IP 模式 |
+|---|---|---|---|
+| 对流量规模的依赖 | 高 | 相对低 | 中高 |
+| 对专业能力的依赖 | 因领域而异 | 高 | 中高 |
+| 对创意能力的依赖 | 中高 | 因领域而异 | 高 |
+| 早期变现难度 | 较高 | 相对较低 | 较高 |
+| 长期资产 | 受众与分发能力 | 产品与客户 | 品牌与知识产权 |
+| 收入来源 | 广告、推广 | 产品、服务 | 授权、衍生品 |
+
+这三种模式可以互相结合，也没有绝对的优劣。我们后续选择赛道时，需要同时考虑你适合哪一种商业模式。
+
+## 七、商业模式与内容的关系
+
+假设三个人都使用 AI 绘画工具，都具备相似的制作能力，但选择不同的商业模式。
+
+<row align="start">
+  <AsyncImage query="cinematic fantasy AI generated miniature animal world landscape digital art" aspectRatio="1:1" maxWidth="112px"/>
+  <box flex={1} gap={1}>
+    **创作者 A：AI 视觉奇观**
+
+    制作令人惊艳的视觉作品，吸引大众观看。
+
+    主要变现：流量收益、品牌广告。
+
+    <caption>出售注意力</caption>
+  </box>
+</row>
+<divider/>
+<row align="start">
+  <AsyncImage query="professional AI generated skincare cosmetic commercial product photography premium packaging" aspectRatio="1:1" maxWidth="112px"/>
+  <box flex={1} gap={1}>
+    **创作者 B：AI 商业摄影**
+
+    分享如何低成本制作电商产品图，吸引电商商家。
+
+    主要变现：产品图定制、商业摄影服务、模板。
+
+    <caption>出售解决方案</caption>
+  </box>
+</row>
+<divider/>
+<row align="start">
+  <AsyncImage query="original adorable round white rabbit character mascot sticker collection merchandise plush toys" aspectRatio="1:1" maxWidth="112px"/>
+  <box flex={1} gap={1}>
+    **创作者 C：原创治愈系 IP**
+
+    持续围绕同一个原创角色创作表情包、漫画和动画。
+
+    主要变现：周边产品、商业授权、联名合作。
+
+    <caption>出售 IP 与品牌价值</caption>
+  </box>
+</row>
+
+三个人使用相同的 AI 工具，却做出了三种完全不同的生意。
+
+这就是为什么我们不能先决定学习什么 AI 工具，再去思考做什么自媒体。
+
+应该根据商业目标决定内容，再根据内容决定需要什么工具。
+
+## 八、理解完整的商业闭环
+
+一个能够持续经营的自媒体项目，通常需要形成一个循环。
+
+<box border radius="xl" padding={2}>
+  <svg viewBox="0 0 340 320" width="100%">
+    <defs>
+      <marker id="looparr" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#94a3b8"/></marker>
+    </defs>
+    {#each [{x:170,y:34,t:"市场需求"},{x:277,y:96,t:"内容创作"},{x:277,y:218,t:"获取用户"},{x:170,y:280,t:"商业转化"},{x:63,y:218,t:"价值交付"},{x:63,y:96,t:"用户反馈"}] as n,i}
+      <path d={["M218 39 Q265 43 275 69","M277 123 L277 188","M275 246 Q250 277 219 280","M121 280 Q75 271 65 246","M63 189 L63 125","M65 68 Q87 38 119 36"][i]} fill="none" stroke="#94a3b8" strokeWidth="1.6" markerEnd="url(#looparr)"/>
+      <rect x={n.x-48} y={n.y-22} width="96" height="44" rx="10" fill="#64748b" fillOpacity=".10" stroke="#94a3b8" strokeOpacity=".6"/>
+      <text x={n.x} y={n.y+5} fill="currentColor" textAnchor="middle" fontSize="13" fontWeight="500">{n.t}</text>
+    {/each}
+    <circle cx="170" cy="157" r="58" fill="#0d9488" fillOpacity=".09" stroke="#0d9488" strokeOpacity=".5"/>
+    <text x="170" y="151" fontSize="16" textAnchor="middle" fill="currentColor" fontWeight="bold">商业闭环</text>
+    <text x="170" y="173" fontSize="12" textAnchor="middle" fill="currentColor">持续创造价值</text>
+  </svg>
+</box>
+
+所谓跑通商业闭环，不是成功发布了一条爆款视频，也不是第一次获得了收入。
+
+而是验证了以下事情：
+
+- 市场中确实存在相应需求。
+- 你的内容能够持续吸引目标用户。
+- 你的产品或商业合作能够获得收入。
+- 你具有稳定的交付能力。
+- 收入能够覆盖运营与交付成本。
+- 整个过程能够重复发生。
+
+只有当这个系统能够持续运转，并且具备合理的利润空间时，才初步具备了可持续经营的基础。
+
+## 九、新手需要避免的五个认知误区
+
+| 错误认知 | 正确认知 |
+|---|---|
+| 学会 AI 就能做自媒体 | AI 是生产工具，运营是一套独立能力 |
+| 粉丝越多越赚钱 | 用户需求、流量质量和商业模式同样重要 |
+| 先涨粉以后再想变现 | 早期就应建立商业假设并验证 |
+| 爆款就代表成功 | 爆款可能是偶然的，商业模式需要可重复 |
+| 自动化程度越高越好 | 应先验证价值，再追求生产效率 |
+
+尤其是最后一点，拥有技术能力的人很容易过早陷入自动化、批量生产、Agent 工作流等技术问题。
+
+如果内容方向本身没有价值，那么自动化只会让你更快地生产无效内容。
+
+---
+
+# 十、本节课知识总结
+
+请记住这五个核心概念。
+
+<box border radius="lg" gap={2} padding={3}>
+  {#each [{n:"01",t:"价值",d:"用户为什么愿意看你的内容。"},{n:"02",t:"流量",d:"你的内容能够触达多少用户。"},{n:"03",t:"信任",d:"用户为什么愿意选择你。"},{n:"04",t:"商业模式",d:"谁付钱、为什么付钱、你如何获得利润。"},{n:"05",t:"商业闭环",d:"创造价值并获得利润的过程能否持续重复。"}] as item}
+    <row align="start" gap={3}>
+      <text color="secondary" weight="medium">{item.n}</text>
+      <box flex={1} gap={1}>
+        **{item.t}**
+        {item.d}
+      </box>
+    </row>
+  {/each}
+</box>
+
+# 十一、课后练习
+
+这一课暂时不要求你确定自己的定位，也不需要注册账号或者制作内容。先建立正确的商业思维。
+
+### 第一题：价值识别
+
+分析以下五种账号分别主要提供什么内容价值，可以有多个答案。
+
+| 账号 | 内容 |
+|---|---|
+| A | 用 AI 制作中国古代历史动画 |
+| B | 每天分享一个实用的 AI 办公技巧 |
+| C | 用 AI 制作治愈系动物短剧 |
+| D | 对比不同 AI 视频工具的效果与成本 |
+| E | 用 AI 制作精美的室内装修效果图 |
+
+### 第二题：商业模式分析
+
+假设有以下三个账号。
+
+| 账号 | 粉丝数 | 内容方向 |
+|---|---:|---|
+| A | 30 万 | AI 搞笑短视频 |
+| B | 2 万 | AI 电商设计教程 |
+| C | 5 万 | 原创卡通角色动画 |
+
+请分别思考：
+
+每个账号适合通过什么方式赚钱？谁会为它们付费？为什么愿意付费？
+
+### 第三题：商业思维
+
+假设你用 AI 制作了一条视频，获得了100万播放量和5000个新增粉丝，但没有获得任何收入。
+
+这能否说明你的商业模式已经成功？为什么？下一步需要验证什么？
+
+### 第四题：个人探索
+
+这道题没有标准答案，也不计入知识掌握程度，只用于帮助我们后续探索定位。
+
+{@body const [purpose,setPurpose]=DIL.useState("尚未确定")}
+{@body const [time,setTime]=DIL.useState("1～2 小时")}
+{@body const [face,setFace]=DIL.useState("暂不考虑露脸，可以使用自己的声音")}
+{@body const [interest,setInterest]=DIL.useState("")}
+{@body const [income,setIncome]=DIL.useState("尚未确定")}
+{@body const [budget,setBudget]=DIL.useState("尚未确定")}
+<card gap={3}>
+  <form gap={3} onSubmit={()=>GenUI.issueNewTurn("我的第01课个人探索答案：\n创业目标："+purpose+"\n每天投入时间："+time+"\n出镜意愿："+face+"\n感兴趣的内容："+(interest||"尚未确定")+"\n期望月收入："+income+"\n每月预算："+budget+"\n请结合我的情况分析，但暂时不要提前确定最终定位。")}>
+    <label>你做 AI 自媒体的主要目标是什么？</label>
+    <radio-group direction="col" value={purpose} onChange={setPurpose}>
+      {#each ["兴趣爱好，顺便获得收入","建立稳定的副业收入","未来希望成为主业","打造个人品牌，为其他业务获客","尚未确定"] as opt}
+        <radio value={opt}>{opt}</radio>
+      {/each}
+    </radio-group>
+    <divider/>
+    <label>每天可以投入多少时间？</label>
+    <radio-group direction="col" value={time} onChange={setTime}>
+      {#each ["30 分钟以内","30 分钟～1 小时","1～2 小时","2～4 小时","4 小时以上"] as opt}
+        <radio value={opt}>{opt}</radio>
+      {/each}
+    </radio-group>
+    <divider/>
+    <label>你对真人出镜的接受程度？</label>
+    <radio-group direction="col" value={face} onChange={setFace}>
+      {#each ["可以真人出镜","暂不考虑露脸，可以使用自己的声音","不露脸，也不使用自己的声音","根据内容方向决定"] as opt}
+        <radio value={opt}>{opt}</radio>
+      {/each}
+    </radio-group>
+    <divider/>
+    <label>你平时对哪些内容感兴趣？</label>
+    <caption>不限于 AI，可以是游戏、科技、历史、音乐、商业、宠物、设计、故事等。</caption>
+    <textarea rows={3} value={interest} onChange={setInterest} placeholder="填写你真正感兴趣的领域……"/>
+    <divider/>
+    <label>你希望未来稳定实现的月收入（人民币）？</label>
+    <radio-group direction="col" value={income} onChange={setIncome}>
+      {#each ["1,000～3,000 元","3,000～10,000 元","10,000～30,000 元","30,000 元以上","尚未确定"] as opt}
+        <radio value={opt}>{opt}</radio>
+      {/each}
+    </radio-group>
+    <divider/>
+    <label>前期每月愿意投入的工具及运营预算？</label>
+    <radio-group direction="col" value={budget} onChange={setBudget}>
+      {#each ["尽量零成本","500 元以内","500～1,000 元","1,000～3,000 元","根据商业需求决定","尚未确定"] as opt}
+        <radio value={opt}>{opt}</radio>
+      {/each}
+    </radio-group>
+    <button submit block>提交个人探索答案</button>
+  </form>
+</card>
+
+---
+
+# 下一课预告
+
+**第 02 课：市场调研与赛道选择**
+
+下一课我们将学习如何观察真实的自媒体市场，而不是凭感觉选择赛道。包括如何寻找对标账号、判断市场需求、分析竞争程度、识别商业机会，以及如何区分看起来很火的赛道和真正具有盈利机会的赛道。
+
+完成本节课的前三道练习和个人探索后，我会根据你的答案进行点评，再进入下一课。
+
+现阶段我们不急于决定做什么账号。**先学会判断机会，再决定自己要抓住哪一个机会。**

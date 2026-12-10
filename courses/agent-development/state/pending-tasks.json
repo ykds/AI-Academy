@@ -1,0 +1,10 @@
+[
+  {
+    "id": "chapter-05-checkpoint",
+    "status": "open",
+    "required": true,
+    "evidence": [
+      "assignments/chapter-05-checkpoint.md"
+    ]
+  }
+]

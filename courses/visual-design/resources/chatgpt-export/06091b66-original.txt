@@ -1,0 +1,219 @@
+这次回答是准确的，而且你很好地遵守了本次练习的要求，没有混入个人喜好、画面内容和购买意愿。
+
+## 一、课堂练习批改
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    **图片 A**
+
+    | 你的回答 | 评价 |
+    |---|---|
+    | 安静 | 准确 |
+    | 放松 | 准确 |
+    | 温暖 | 准确 |
+  </grid-item>
+  <grid-item>
+    **图片 B**
+
+    | 你的回答 | 评价 |
+    |---|---|
+    | 活力 | 准确 |
+    | 激情 | 准确 |
+    | 速度 | 准确 |
+  </grid-item>
+</grid>
+
+这里特别值得肯定的是，你使用了「温暖」和「速度」这两个词。
+
+视觉感受不仅仅是情绪，还可以包含温度感、运动感、空间感等。虽然图片本身是静止的，但它依然可以让人感受到速度。
+
+如果由我回答，我会使用：
+
+- **图片 A：** 宁静、温暖、舒缓、松弛。
+- **图片 B：** 动感、活力、激情、力量感。
+
+你的答案与我的参考答案没有本质区别，不需要刻意追求更专业的词汇。
+
+<box border radius="lg" padding={3} gap={1}>
+  <row align="center" justify="between">
+    **引导式练习 · 第一步**
+    <badge color="success">通过</badge>
+  </row>
+  <text size="sm">你已经能够在引导下独立识别和描述画面的视觉感受，并将其与信息传达、个人偏好区分开。</text>
+  <caption>本次不计入正式成绩，允许进入引导式练习第二步。</caption>
+</box>
+
+# 二、第二步：从视觉感受到视觉证据
+
+我们依然处于第一课，没有进入新的课程模块。
+
+刚才你解决了一个问题：
+
+**我感受到了什么？**
+
+现在我们要解决另一个问题：
+
+**为什么我会产生这样的感受？**
+
+这是培养设计分析能力的重要转折点。
+
+普通观众能够感受到一张图片很好看，而设计学习者还需要找到产生这种感受的具体原因。
+
+## 1. 老师示范
+
+我们先通过两张简化的教学示意图理解这个过程。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <svg viewBox="0 0 200 220" width="100%">
+      <rect width="200" height="220" rx="4" fill="#EBDFCC"/>
+      <circle cx="139" cy="66" r="38" fill="#DCC5A4"/>
+      <rect x="35" y="160" width="130" height="2" fill="#BEAB91"/>
+      <ellipse cx="109" cy="150" rx="45" ry="9" fill="#D1BDA2" opacity=".7"/>
+      <rect x="66" y="102" width="66" height="48" rx="16" fill="#A99B83"/>
+      <ellipse cx="99" cy="105" rx="32" ry="8" fill="#C3B59D"/>
+      <ellipse cx="99" cy="105" rx="24" ry="4" fill="#71634D"/>
+      <path d="M130 113 Q158 110 151 131 Q145 140 131 134" fill="none" stroke="#A99B83" strokeWidth="7"/>
+    </svg>
+    **案例 A**
+  </grid-item>
+  <grid-item>
+    <svg viewBox="0 0 200 220" width="100%">
+      <rect width="200" height="220" rx="4" fill="#181818"/>
+      <path d="M0 170 L145 0 H200 L25 220 H0Z" fill="#EC4326"/>
+      <path d="M90 220 L200 80 V130 L125 220Z" fill="#FFB72B"/>
+      <g transform="rotate(-26 102 110)">
+        <path d="M35 111 Q48 107 64 79 L95 91 L119 120 L166 131 Q179 141 165 149 L40 149 Q23 139 35 111Z" fill="#F3F0E7"/>
+        <path d="M32 139 L170 139 L170 150 L40 154Z" fill="#F1A127"/>
+        <path d="M66 94 L91 102 L80 110 L58 102Z" fill="#303030"/>
+        <path d="M81 110 L106 118 M90 101 L114 109" stroke="#555" strokeWidth="3"/>
+      </g>
+      <path d="M5 110 L45 110 M4 121 L30 121 M150 48 L190 48" stroke="#FFFFFF" opacity=".7" strokeWidth="3"/>
+    </svg>
+    **案例 B**
+  </grid-item>
+</grid>
+
+以案例 A 为例，如果我感受到了安静、温暖，我就会尝试寻找画面中的视觉证据。
+
+| 我感受到什么 | 我观察到什么 |
+|---|---|
+| 温暖 | 画面大量使用米色、浅棕色 |
+| 安静 | 画面没有太多装饰和干扰元素 |
+| 放松 | 元素之间保留了较大的空白 |
+| 柔和 | 主体采用圆润的形状，色彩对比不强烈 |
+
+你会发现，我的每一种感受，都尽量找到了对应的视觉依据。
+
+这就是我们目前要训练的能力。
+
+## 2. 建立一种分析思维
+
+<box border radius="lg" padding={3} gap={2}>
+  <grid columns={3} gap={1}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <icon name="eye" size="2xl"/>
+        **观察**
+        <text size="xs" color="secondary" textAlign="center">看到了什么</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <icon name="brain" size="2xl"/>
+        **关联**
+        <text size="xs" color="secondary" textAlign="center">产生什么感受</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <icon name="message-square" size="2xl"/>
+        **解释**
+        <text size="xs" color="secondary" textAlign="center">为什么有这种感受</text>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <text color="secondary" size="xs">示例</text>
+  **米色、浅棕色 → 温暖感 → 这些暖色容易让人联想到阳光、木材等自然事物。**
+</box>
+
+借用你的后端开发经验，这有点类似于排查系统问题。
+
+不能只知道系统响应慢，还要找到具体的原因。同样，不能只知道图片有设计感，还需要找到支撑这种感受的视觉证据。
+
+当然，视觉感受不像系统指标那样完全客观，同一种颜色或形状在不同场景下也可能产生不同的感受。现阶段我们先建立基本的关联分析能力，不深入研究色彩和构图原理。
+
+---
+
+# 三、课堂练习：寻找视觉证据
+
+<box border radius="lg" padding={3} gap={2}>
+  <caption>第一课 · 引导式练习第二步</caption>
+  <svg viewBox="0 0 320 220" width="100%">
+    <rect width="320" height="220" rx="5" fill="#191919"/>
+    <path d="M0 180 L180 0 H250 L30 220 H0Z" fill="#E93D25"/>
+    <path d="M170 220 L320 70 V130 L230 220Z" fill="#FFBB26"/>
+    <path d="M15 66 H90 M0 78 H75 M238 35 H307 M258 46 H320 M7 168 H70" stroke="#FFFFFF" opacity=".7" strokeWidth="3"/>
+    <g transform="translate(40 -9) rotate(-24 110 115)">
+      <ellipse cx="115" cy="165" rx="95" ry="10" fill="#000000" opacity=".22"/>
+      <path d="M27 117 Q49 113 75 72 L109 88 L138 120 L205 133 Q222 144 205 157 L37 157 Q13 144 27 117Z" fill="#F7F4EB"/>
+      <path d="M26 143 L210 143 L207 159 L37 165 L22 155Z" fill="#FFB52B"/>
+      <path d="M73 88 L109 103 L89 117 L55 105Z" fill="#292929"/>
+      <path d="M114 116 L151 128 L110 136 L87 127Z" fill="#E93D25"/>
+      <path d="M95 91 L120 101 M102 103 L132 114" stroke="#777" strokeWidth="4"/>
+    </g>
+  </svg>
+  <caption>运动鞋宣传海报教学示意图</caption>
+</box>
+
+刚才你用三个词描述运动鞋海报的视觉感受：**活力、激情、速度。**
+
+现在，请观察上面的教学示意图，尝试解释这些感受来自哪里。
+
+| 题目 | 你的任务 |
+|---|---|
+| 问题一 | 哪些视觉元素让你感受到活力？ |
+| 问题二 | 哪些视觉元素让你感受到激情？ |
+| 问题三 | 哪些视觉元素让你感受到速度？ |
+
+你可以从颜色、形状、线条、主体摆放的方向等角度进行观察。
+
+**答题要求：**
+
+每道题用一两句话回答即可，尽量指出画面中具体可见的东西。不需要使用专业术语。同一个视觉元素也可以同时产生多种感受。
+
+这次我不提前给你参考答案，希望你先独立尝试。
+
+---
+
+<box border radius="lg" padding={3} gap={2}>
+  **当前学习档案**
+  <caption>第一阶段 · 第一课《什么是设计审美》</caption>
+  <row align="center">
+    <icon name="check-circle" color="success"/>
+    区分个人喜好与设计质量
+  </row>
+  <row align="center">
+    <icon name="check-circle" color="success"/>
+    理解设计需要服务于目的
+  </row>
+  <row align="center">
+    <icon name="check-circle" color="success"/>
+    识别与描述视觉感受
+  </row>
+  <row align="center">
+    <icon name="book-open" color="info"/>
+    **寻找视觉证据（正在学习）**
+  </row>
+  <row align="center">
+    <icon name="lock" color="secondary"/>
+    <text color="secondary">独立完成综合设计分析</text>
+  </row>
+  <divider/>
+  <caption>历史作业成绩：76 分 → 88 分。本次引导训练第一步已通过。</caption>
+</box>
+
+现阶段，我们不追求你能够设计出多么漂亮的图片，而是先训练你的眼睛和分析能力。
+
+**从看见，到感受，再到理解。** 这是我们当前的学习重点。

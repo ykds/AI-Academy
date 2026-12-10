@@ -1,0 +1,185 @@
+如果你是零基础，想借助 AI 来剪视频，我建议你**先不要学习复杂的专业剪辑软件，而是从「AI 辅助剪辑」开始**。
+
+现在 AI 已经能帮你完成很多工作，比如写视频脚本、生成画面、制作配音、自动添加字幕、推荐背景音乐，甚至根据文字生成视频。
+
+你不需要先成为专业剪辑师，也可以制作出有质感的短视频。
+
+我带你从零开始，目标是：**用 AI 独立完成第一条 30 秒的短视频。**
+
+## 一、先了解 AI 能帮你做什么
+
+<box gap={3}>
+  <row align=start gap={3}>
+    <AsyncImage query="cinematic video editing software timeline multiple video tracks desktop screen" aspectRatio="5:4" maxWidth="144px"/>
+    <box flex="1" gap={1}>
+      **1. AI 智能剪辑**
+
+      把拍摄好的视频交给剪辑软件，利用 AI 识别语音、生成字幕、辅助筛选片段，再完成剪辑。
+
+      <text color="secondary" size="xs">适合：Vlog、旅行记录、口播、日常视频</text>
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=start gap={3}>
+    <AsyncImage query="cinematic AI generated Japanese animation dreamy landscape golden sunset train scenery" aspectRatio="5:4" maxWidth="144px"/>
+    <box flex="1" gap={1}>
+      **2. AI 生成视频**
+
+      不需要自己拍摄，只要描述想要的画面，AI 就能生成视频片段，再组合成作品。
+
+      <text color="secondary" size="xs">适合：动画短片、治愈系视频、创意短视频</text>
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=start gap={3}>
+    <AsyncImage query="minimalist motion graphics kinetic typography video poster editorial design black white" aspectRatio="5:4" maxWidth="144px"/>
+    <box flex="1" gap={1}>
+      **3. AI 辅助视觉创作**
+
+      使用 AI 生成图片、设计封面、制作分镜，再通过剪辑、转场和音乐形成完整作品。
+
+      <text color="secondary" size="xs">适合：设计感短视频、品牌宣传、视觉艺术作品</text>
+    </box>
+  </row>
+</box>
+
+考虑到你之前对配色、排版、视觉高级感比较感兴趣，我尤其推荐你尝试第 2、3 种方向。这两种方式不依赖真人出镜，也很适合培养视觉审美。
+
+## 二、新手应该使用哪些 AI 工具？
+
+不需要一次安装很多软件。我推荐先熟悉下面这几个。
+
+<box gap={3}>
+  <row align=start gap={3}>
+    <AsyncImage query="CapCut Jianying video editor application logo" aspectRatio="1:1" maxWidth="76px"/>
+    <box flex="1" gap={1}>
+      **<Entity category="software" value="剪映"/> — 核心剪辑工具**
+
+      用来剪辑视频、添加字幕、配音、音乐、转场和导出成片。
+
+      <text color="secondary" size="xs">新手优先学习 · 有免费功能</text>
+      <text size="sm"><Link url="https://www.capcut.cn/" title="剪映官网"/></text>
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=start gap={3}>
+    <AsyncImage query="ChatGPT OpenAI logo app icon" aspectRatio="1:1" maxWidth="76px"/>
+    <box flex="1" gap={1}>
+      **<Entity category="software" value="ChatGPT"/> — 视频策划助手**
+
+      用来生成视频创意、脚本、分镜、旁白文案，以及 AI 生图提示词。
+
+      <text color="secondary" size="xs">你现在就可以使用</text>
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align=start gap={3}>
+    <AsyncImage query="Kling AI 可灵 AI logo" aspectRatio="1:1" maxWidth="76px"/>
+    <box flex="1" gap={1}>
+      **<Entity category="software" value="可灵 AI"/> — 生成视频素材**
+
+      用文字或图片生成动态视频，适合做动画、电影感画面和创意内容。
+
+      <text color="secondary" size="xs">部分功能可能需要付费或消耗积分</text>
+      <text size="sm"><Link url="https://klingai.com/" title="可灵 AI 官网"/></text>
+    </box>
+  </row>
+</box>
+
+**最推荐的入门组合：ChatGPT + 剪映。**
+
+如果你想制作完全由 AI 生成画面的短片，再加入可灵 AI。
+
+## 三、实战：制作你的第一条 AI 视频
+
+我给你设计一个适合新手的练习：
+
+**作品名称：《给自己一点时间》**
+
+风格：治愈系、电影感、极简文案、温暖配色。
+
+<box gap={2}>
+  <grid columns={3} gap={2}>
+    <grid-item>
+      <AsyncImage query="cinematic warm sunlight through apartment window soft beige curtain minimal peaceful interior vertical photography" aspectRatio="3:4"/>
+      <caption>镜头 1 · 清晨</caption>
+    </grid-item>
+    <grid-item>
+      <AsyncImage query="cinematic closeup steaming coffee ceramic cup on wooden table warm sunlight quiet minimal aesthetic vertical photography" aspectRatio="3:4"/>
+      <caption>镜头 2 · 咖啡</caption>
+    </grid-item>
+    <grid-item>
+      <AsyncImage query="cinematic silhouette person walking alone on beach at golden sunset peaceful pastel colors minimal vertical photography" aspectRatio="3:4"/>
+      <caption>镜头 3 · 日落</caption>
+    </grid-item>
+  </grid>
+  <caption>画面风格参考：统一暖色调、柔和光线、简洁构图。</caption>
+</box>
+
+<list marker="number" gap={2}>
+  <list-item>
+    **先用 ChatGPT 写脚本**
+
+    你可以直接告诉我：
+
+    > 帮我制作一条 30 秒的治愈系短视频，主题是给自己一点时间。请生成 6 个分镜，每个镜头 5 秒，包括画面描述、运镜、字幕和背景音乐建议。
+  </list-item>
+  <list-item>
+    **准备视频素材**
+
+    最简单的方法是用手机拍摄，也可以用 AI 生成图片，再通过可灵 AI 的图生视频功能，让阳光、咖啡蒸汽、人物等产生自然运动。<Cite refs={["turn461278search2","turn461278search3"]}/>
+  </list-item>
+  <list-item>
+    **打开剪映进行剪辑**
+
+    新建一个 9:16 竖屏项目，导入 6 段视频，按脚本排列，调整每段时长，加入字幕、背景音乐和淡入淡出效果。
+
+    剪映也已经推出 AI 创作助手，能辅助整理素材、处理字幕和剪辑。<Cite refs={["turn461278search4","turn461278search10"]}/>
+  </list-item>
+  <list-item>
+    **导出成片**
+
+    初次练习建议使用 1080 × 1920 分辨率、30fps、MP4 格式，适合发布到抖音、小红书、视频号等平台。
+  </list-item>
+</list>
+
+## 四、我建议你的学习顺序
+
+{@body const lessons=[{name:"第 1 天",task:"认识剪映：导入、裁剪、字幕、导出"},{name:"第 2 天",task:"让 ChatGPT 生成脚本和分镜"},{name:"第 3 天",task:"尝试 AI 生图和图生视频"},{name:"第 4 天",task:"学习配乐、转场、节奏与配色"},{name:"第 5 天",task:"独立完成一条 30 秒短视频"}]}
+{@body const [done,setDone]=DIL.useState([])}
+<box border radius="xl" padding={3} gap={3}>
+  <row align="center" justify="between">
+    **5 天入门计划**
+    <text color="secondary" size="xs" tabularNums>{done.length}/5 已完成</text>
+  </row>
+  <box background="surface-tertiary" height="6px" radius="full" clip>
+    <box background="rgba(22,163,74,0.85)" width={`${done.length*20}%`} height="100%" radius="full"/>
+  </box>
+  {#each lessons as lesson,i}
+    <checkbox key={i} checked={done.includes(i)} onChange={v=>setDone(old=>v?[...old,i]:old.filter(x=>x!==i))} lineThrough={false}>
+      <box gap="2px">
+        <text weight="medium">{lesson.name}</text>
+        <text size="sm" color={done.includes(i)?"tertiary":"secondary"}>{lesson.task}</text>
+      </box>
+    </checkbox>
+  {/each}
+</box>
+
+## 五、先确定你想做哪一种视频
+
+这一步很重要，因为不同视频类型，使用的 AI 工具和剪辑流程会不一样。
+
+{@body const [choice,setChoice]=DIL.useState("ai")}
+<box border radius="xl" padding={3} gap={3}>
+  <radio-group direction="col" value={choice} onChange={setChoice}>
+    <radio value="real">**A. 剪辑自己拍摄的视频** — 旅行、生活、Vlog</radio>
+    <radio value="ai">**B. 完全用 AI 生成视频** — 动画、治愈系、电影感短片</radio>
+    <radio value="visual">**C. 制作高级感视觉视频** — 配色、排版、动态海报</radio>
+    <radio value="content">**D. 做自媒体内容** — 知识分享、故事、口播视频</radio>
+  </radio-group>
+  <button block onClick={()=>GenUI.issueNewTurn(({real:"我想从零开始学习用 AI 剪辑自己拍摄的视频，请手把手教我具体操作。",ai:"我想从零开始学习完全用 AI 生成视频，请带我制作第一条作品，包括工具、提示词、素材和剪辑步骤。",visual:"我想学习制作有高级感的视觉短视频，请从配色、排版、动态效果到 AI 剪辑手把手教我。",content:"我想学习用 AI 制作自媒体短视频，请从选题、脚本、素材到剪辑和发布教我。"}[choice]))}>按这个方向开始学习 <icon name="arrow-right" inline/></button>
+</box>
+
+你选一个方向，我就按照**真正的零基础教程**带你操作，不只讲概念，而是具体到打开哪个软件、点击哪个功能、输入什么提示词，以及怎样做出完整视频。
+
+<FollowUp value="先帮我设计第一条视频的分镜画面" query="请为我的第一条30秒AI治愈系短视频《给自己一点时间》生成一张9:16竖屏六宫格分镜参考图，每格对应5秒镜头。统一温暖米金色电影感、柔和自然光、极简高级构图，包含清晨窗边、咖啡蒸汽、翻开的书、城市慢生活、夕阳海边人物、宁静夜晚六个场景。画面风格统一，方便我后续用图生视频工具制作动态片段，不要添加文字。"/>

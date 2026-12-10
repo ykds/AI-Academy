@@ -1,0 +1,20 @@
+{
+  "schema_version": "2.0",
+  "course_id": "pokemon",
+  "revision": 0,
+  "learning_mode": "interest",
+  "current_stage": "01",
+  "current_lesson": "01",
+  "current_section": "01",
+  "lesson_title": "认识宝可梦",
+  "status": "completed",
+  "assessment": null,
+  "pending_assignment": null,
+  "next_section": "02",
+  "next_action": "学生确认后开始第02课《18种属性与属性克制机制》",
+  "advancement_allowed": true,
+  "updated_at": "2026-12-09",
+  "evidence": [
+    "learning-progress.md"
+  ]
+}

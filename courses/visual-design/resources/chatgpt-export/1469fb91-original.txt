@@ -1,0 +1,328 @@
+这次作业让我发现，你已经能够主动寻找视觉感受背后的原因，但在**视觉观察的准确性和分析的具体程度**上，还需要进一步训练。
+
+尤其是第三题，你已经开始关注主体的摆放角度，这是一个不错的进步。
+
+# 一、课堂作业批改
+
+<box border radius="lg" padding={3} gap={2}>
+  <caption>第一课 · 引导式练习第二步</caption>
+  <row align="center" justify="between">
+    **寻找视觉证据**
+    <badge color="warning">需要巩固</badge>
+  </row>
+  | 题目 | 评价 | 掌握程度 |
+  |---|---|---|
+  | 活力 | 分析不够具体 | 60% |
+  | 激情 | 方向正确，缺少解释 | 80% |
+  | 速度 | 观察较好，存在偏差 | 85% |
+
+  <caption>以上为本次练习的教学评估，不计入正式作业成绩。</caption>
+</box>
+
+## 问题一：哪些视觉元素让你感受到活力？
+
+你的回答：
+
+> 鞋子外观设计透出运动场景。
+
+**评价：方向正确，但分析不够具体。**
+
+你将运动鞋与运动场景联系起来，这是合理的联想。
+
+但是，「鞋子外观设计」是一个比较笼统的描述。鞋子的什么外观特征让你感受到了活力？
+
+我们来看下面的对比。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <AsyncImage query="minimalist white running sneaker product photography horizontal side view neutral gray background static composition" aspectRatio="1:1"/>
+    **图片 A**
+    
+    平稳、简洁、静态。
+  </grid-item>
+  <grid-item>
+    <AsyncImage query="dynamic running sneaker advertising poster floating diagonal shoe bright orange red background energetic sports graphic design" aspectRatio="1:1"/>
+    **图片 B**
+    
+    活跃、动感、富有张力。
+  </grid-item>
+</grid>
+
+两张图片的主体都是运动鞋，但它们带来的视觉感受并不相同。
+
+这说明，**运动鞋本身并不是产生所有运动感和活力感的唯一原因，设计师如何呈现运动鞋也很重要。**
+
+如果由我回答，我会这样分析：
+
+> 画面使用了鲜艳的红色和黄色，搭配倾斜的运动鞋以及大面积斜向图形，使原本静止的画面呈现出活跃、不稳定的视觉状态，从而产生运动活力。
+
+你需要逐渐养成一个习惯：不要只指出主体是什么，还要观察主体是如何被呈现的。
+
+## 问题二：哪些视觉元素让你感受到激情？
+
+你的回答：
+
+> 红黄色彩的搭配。
+
+**评价：观察正确，但缺少原因解释。**
+
+你已经找到了具体的视觉证据。
+
+不过，我们还可以观察得更加深入。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <svg viewBox="0 0 180 120" width="100%">
+      <rect width="180" height="120" rx="5" fill="#F1E8DA"/>
+      <circle cx="65" cy="60" r="39" fill="#C88277"/>
+      <circle cx="115" cy="60" r="39" fill="#DCC58F"/>
+    </svg>
+    **柔和的红黄配色**
+
+    <text color="secondary" size="sm">温和、舒适、亲切。</text>
+  </grid-item>
+  <grid-item>
+    <svg viewBox="0 0 180 120" width="100%">
+      <rect width="180" height="120" rx="5" fill="#191919"/>
+      <circle cx="65" cy="60" r="39" fill="#EF3926"/>
+      <circle cx="115" cy="60" r="39" fill="#FFBE16"/>
+    </svg>
+    **鲜艳的红黄配色**
+
+    <text color="secondary" size="sm">热烈、醒目、富有冲击力。</text>
+  </grid-item>
+</grid>
+
+你发现了吗？两组配色都使用了红色和黄色，但它们带来的感受不同。
+
+因此，仅仅说红黄搭配，还不足以完整解释激情感的来源。
+
+如果由我回答：
+
+> 画面使用了鲜艳的红色和黄色，并搭配黑色背景，形成强烈的视觉对比。鲜艳的暖色容易让人联想到火焰、热量和能量，因此产生热烈、激情的感受。
+
+我们暂时不深入研究色彩原理，那是第二阶段的学习内容。现在只需要知道：**观察颜色时，不仅要看是什么颜色，还要看颜色呈现出了怎样的状态。**
+
+## 问题三：哪些视觉元素让你感受到速度？
+
+你的回答：
+
+> 鞋子后的火和鞋子以跑步时的角度设计。
+
+**评价：这是本次回答最好的一题，但需要区分观察与联想。**
+
+我们重新观察原来的教学示意图。
+
+<svg viewBox="0 0 340 255" width="100%">
+  <rect x="0" y="0" width="340" height="255" rx="5" fill="#191919"/>
+  <path d="M0 180 L180 0 H250 L30 220 H0Z" fill="#E93D25"/>
+  <path d="M170 220 L340 50 V130 L230 220Z" fill="#FFBB26"/>
+  <path d="M15 66 H90 M0 78 H75 M238 35 H307 M258 46 H340 M7 168 H70" stroke="#FFFFFF" opacity=".7" strokeWidth="3"/>
+  <g transform="translate(40 -9) rotate(-24 110 115)">
+    <ellipse cx="115" cy="165" rx="95" ry="10" fill="#000000" opacity=".22"/>
+    <path d="M27 117 Q49 113 75 72 L109 88 L138 120 L205 133 Q222 144 205 157 L37 157 Q13 144 27 117Z" fill="#F7F4EB"/>
+    <path d="M26 143 L210 143 L207 159 L37 165 L22 155Z" fill="#FFB52B"/>
+    <path d="M73 88 L109 103 L89 117 L55 105Z" fill="#292929"/>
+    <path d="M114 116 L151 128 L110 136 L87 127Z" fill="#E93D25"/>
+    <path d="M95 91 L120 101 M102 103 L132 114" stroke="#777" strokeWidth="4"/>
+  </g>
+  <g stroke="#FFFFFF" strokeWidth="1.2" fill="none">
+    <path d="M55 21 L85 48"/>
+    <path d="M288 87 L247 108"/>
+    <path d="M76 202 L105 159"/>
+  </g>
+  {#each [{x:55,y:21,n:1},{x:288,y:87,n:2},{x:76,y:202,n:3}] as p}
+    <circle cx={p.x} cy={p.y} r="10" fill="#FFFFFF"/>
+    <text x={p.x} y={p.y+4} fill="#191919" fontSize="12" fontWeight="bold" textAnchor="middle">{p.n}</text>
+  {/each}
+  <rect x="0" y="222" width="340" height="33" fill="#191919"/>
+  <g fontSize="10" fill="#FFFFFF" textAnchor="middle">
+    <text x="57" y="241">① 白色速度线</text>
+    <text x="170" y="241">② 主体倾斜</text>
+    <text x="283" y="241">③ 斜向色块</text>
+  </g>
+</svg>
+
+你注意到了两个重要的地方：
+
+- 背景中的红黄色图形。
+- 鞋子的倾斜角度。
+
+但实际上，图中并没有明确绘制火焰，而是使用了红黄色的斜向几何色块。这些色块让你联想到了火焰。
+
+你的联想是有价值的，但我们要区分两个概念。
+
+| 客观观察 | 主观联想 |
+|---|---|
+| 红黄色斜向色块 | 火焰、燃烧 |
+| 鞋子呈倾斜状态 | 奔跑、向前冲刺 |
+| 背景中的白色线条 | 快速移动、速度轨迹 |
+
+如果由我回答：
+
+> 鞋子采用倾斜的摆放方式，而不是水平静止地放置，背景中还使用了斜向色块和白色短线条。这些元素形成了明显的方向感，让我联想到物体正在快速移动，从而产生速度感。
+
+---
+
+# 二、今天需要掌握的核心知识
+
+我发现你目前的分析通常只完成了其中一部分，而不是完整的分析过程。
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg">视觉分析的三个步骤</title>
+  <box background="surface" border radius="md" padding={3} gap={1}>
+    <text color="secondary" size="xs">STEP 01 · 观察</text>
+    **看到了什么？**
+
+    画面使用鲜艳的红黄色块。
+  </box>
+  <box align="center">
+    <icon name="arrow-down" color="secondary"/>
+  </box>
+  <box background="surface" border radius="md" padding={3} gap={1}>
+    <text color="secondary" size="xs">STEP 02 · 联想</text>
+    **让我联想到什么？**
+
+    火焰、阳光、热量、能量。
+  </box>
+  <box align="center">
+    <icon name="arrow-down" color="secondary"/>
+  </box>
+  <box background="surface" border radius="md" padding={3} gap={1}>
+    <text color="secondary" size="xs">STEP 03 · 感受</text>
+    **最终产生了什么感受？**
+
+    热烈、激情、活力。
+  </box>
+</box>
+
+现阶段，你可以使用一个固定的表达模板：
+
+**我观察到 ______，它让我联想到 ______，因此我感受到了 ______。**
+
+这不是以后分析所有设计作品的固定公式，而是现阶段帮助你建立分析思维的辅助工具。并不是每一种视觉感受都必须经过具体事物的联想才能产生。
+
+等你熟练之后，就可以逐渐摆脱这个模板。
+
+# 三、为什么这种能力对 AI 设计很重要？
+
+结合你未来使用 AI 创作图片和视频的目标，我们来看一个简单的例子。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <AsyncImage query="generic commercial running shoe product advertising poster plain background simple centered sneaker" aspectRatio="1:1"/>
+    **只有感受要求**
+
+    提示词：设计一张充满活力、有激情和速度感的运动鞋海报。
+  </grid-item>
+  <grid-item>
+    <AsyncImage query="professional dynamic athletic sneaker advertising poster black background diagonal red yellow geometric stripes floating tilted sneaker speed lines high contrast" aspectRatio="1:1"/>
+    **具有视觉执行要求**
+
+    提示词：黑色背景，鲜艳红黄色块，主体倾斜摆放，背景加入斜向图形和速度线。
+  </grid-item>
+</grid>
+
+以上是两种视觉方向的参考示例，并不是实际使用这两条提示词生成的对照测试。
+
+第一种描述只告诉 AI 你想要什么感受。
+
+第二种描述进一步告诉 AI 可以通过什么视觉手段实现这种感受。
+
+**我们现在训练的视觉分析能力，正是未来指导 AI 进行设计的基础。**
+
+不过，提示词的具体写法属于后续课程，我们今天不展开。
+
+---
+
+# 四、针对性巩固练习
+
+这次换一个不同的场景，看看你能否把刚才学到的方法运用到新的图片中。
+
+<box border radius="lg" padding={3} gap={2}>
+  <caption>第一课 · 引导式练习第二步 · 补充训练</caption>
+  <svg viewBox="0 0 320 260" width="100%">
+    <defs>
+      <linearGradient id="perfBg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stopColor="#292620"/>
+        <stop offset="100%" stopColor="#0C0C0B"/>
+      </linearGradient>
+      <linearGradient id="perfGlass" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stopColor="#4D3820"/>
+        <stop offset="20%" stopColor="#B78F4C"/>
+        <stop offset="43%" stopColor="#856235"/>
+        <stop offset="85%" stopColor="#47351B"/>
+        <stop offset="100%" stopColor="#C6A364"/>
+      </linearGradient>
+      <linearGradient id="perfCap">
+        <stop offset="0%" stopColor="#96713F"/>
+        <stop offset="45%" stopColor="#D9BF84"/>
+        <stop offset="100%" stopColor="#73532A"/>
+      </linearGradient>
+      <radialGradient id="perfLight">
+        <stop offset="0%" stopColor="#9C7D49" stopOpacity=".35"/>
+        <stop offset="100%" stopColor="#9C7D49" stopOpacity="0"/>
+      </radialGradient>
+    </defs>
+    <rect width="320" height="260" rx="4" fill="url(#perfBg)"/>
+    <ellipse cx="150" cy="133" rx="124" ry="123" fill="url(#perfLight)"/>
+    <path d="M0 0 L28 0 L246 230 L178 230Z" fill="#C6AA7A" opacity=".04"/>
+    <ellipse cx="162" cy="230" rx="95" ry="12" fill="#050505" opacity=".8"/>
+    <rect x="130" y="62" width="60" height="40" rx="2" fill="url(#perfCap)"/>
+    <rect x="136" y="101" width="48" height="12" fill="#6F552E"/>
+    <rect x="109" y="112" width="102" height="113" rx="5" fill="url(#perfGlass)" stroke="#C5A26A" strokeWidth=".7"/>
+    <rect x="117" y="119" width="5" height="99" rx="2" fill="#E0C991" opacity=".5"/>
+    <rect x="129" y="144" width="62" height="52" fill="#1E1C17"/>
+    <g textAnchor="middle" fill="#D8BF89">
+      <text x="160" y="29" fontFamily="Georgia" fontSize="15" letterSpacing="5">ÉLÉGANCE</text>
+      <text x="160" y="163" fontFamily="Georgia" fontSize="10" letterSpacing="2">NOIR</text>
+      <path d="M142 170 H178" stroke="#B99A60" strokeWidth=".5"/>
+      <text x="160" y="183" fontSize="5.5" letterSpacing="1">EAU DE PARFUM</text>
+      <text x="160" y="249" fontSize="7" letterSpacing="3">THE ESSENCE OF NIGHT</text>
+    </g>
+  </svg>
+  **案例：高端香水宣传海报**
+
+  <caption>为本次练习制作的简化教学示意图。</caption>
+</box>
+
+假设你从这张海报中感受到了以下三种视觉气质：
+
+- 高贵
+- 神秘
+- 沉稳
+
+请分别回答：
+
+**问题一：哪些具体的视觉元素让你感受到高贵？为什么？**
+
+**问题二：哪些具体的视觉元素让你感受到神秘？为什么？**
+
+**问题三：哪些具体的视觉元素让你感受到沉稳？为什么？**
+
+每道题尽量按照「观察 → 联想 → 感受」的方式回答。
+
+不需要查资料，不需要专业术语，也不必猜测老师想要的标准答案，只需要根据画面进行独立分析。
+
+---
+
+<box border radius="lg" padding={3} gap={2}>
+  **当前学习进度**
+  <caption>第一阶段 · 第一课《什么是设计审美》</caption>
+  {#each [{name:"区分个人偏好与设计质量",done:true},{name:"理解设计目的",done:true},{name:"识别与描述视觉感受",done:true},{name:"寻找视觉证据",done:false},{name:"独立完成综合设计分析",done:false}] as item,i}
+    <row align="center" gap={2}>
+      <icon name={item.done?"check-circle":i===3?"book-open":"lock"} color={item.done?"success":i===3?"info":"secondary"}/>
+      <text color={i===4?"secondary":"default"} weight={i===3?"medium":"normal"}>{item.name}</text>
+      {#if i===3}
+        <spacer/>
+        <caption>巩固中</caption>
+      {/if}
+    </row>
+  {/each}
+</box>
+
+**老师的教学决定：暂不晋级。**
+
+你已经知道要寻找视觉证据，但还没有形成具体观察、准确描述、合理解释的完整能力。
+
+这次补充练习，我会重点检查你的分析过程是否完整，而不仅仅是答案是否正确。

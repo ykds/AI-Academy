@@ -1,0 +1,16 @@
+<svg viewBox="0 0 320 355" width="100%" xmlns="http://www.w3.org/2000/svg" color="#192338">
+    <rect width="320" height="355" rx="4" fill="#EDE8D8" />
+    <text x="19" y="25" font-size="9" letter-spacing="3" fill="#53675B">WINTER JOURNEY / 2026</text>
+    <text x="14" y="81" font-size="49" letter-spacing="-2" font-weight="bold" fill="#29483F">GO WILD.</text>
+    <text x="19" y="107" font-size="14" font-weight="bold" fill="#53675B">寻找城市之外的风景</text>
+    <circle cx="237" cy="163" r="39" fill="#D28555" />
+    <path d="M0 254 L80 145 L172 245 L227 181 L320 248 V277 H0Z" fill="#9AA89A" />
+    <path d="M0 276 L91 201 L163 258 L244 222 L320 267 V290 H0Z" fill="#536F5E" />
+    <path d="M0 289 L74 259 L166 285 L255 267 L320 285 V298 H0Z" fill="#29483F" />
+    <g stroke="#29483F" fill="none" stroke-width="2">
+      <circle cx="181" cy="252" r="3" fill="#29483F" />
+      <path d="M181 255 V265 L176 274 M181 265 L187 273 M181 258 L189 263" />
+    </g>
+    <text x="19" y="321" font-size="12" font-weight="bold" fill="#29483F">12月19日—20日</text>
+    <text x="19" y="338" font-size="9" fill="#53675B">周末户外徒步 · 限额20人</text>
+  </svg>

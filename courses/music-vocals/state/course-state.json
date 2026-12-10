@@ -1,0 +1,25 @@
+{
+  "schema_version": "2.0",
+  "course_id": "music-vocals",
+  "revision": 0,
+  "learning_mode": "mastery",
+  "current_stage": "01",
+  "current_lesson": "02",
+  "current_section": "02",
+  "lesson_title": "认识自己的声音与舒适音域",
+  "status": "awaiting_submission",
+  "assessment": {
+    "passing_score": 80,
+    "latest_score": null,
+    "core_objectives_met": null,
+    "passed": false
+  },
+  "pending_assignment": "lesson-01-makeup",
+  "next_section": "03",
+  "next_action": "从第02课的实践和作业恢复，另核对第01课补考",
+  "advancement_allowed": false,
+  "updated_at": "2026-12-09",
+  "evidence": [
+    "learning-progress.md"
+  ]
+}

@@ -1,0 +1,478 @@
+# 第二课：视觉层级与视觉注意力
+
+<box border radius="lg" padding={3} gap={2}>
+  <caption>视觉设计与 AI 创作系统课程</caption>
+  <title size="xl">01-02 视觉层级与视觉注意力</title>
+  <row justify="between" align="center">
+    <text color="secondary" size="sm">所属阶段</text>
+    **第一阶段 · 视觉审美基础**
+  </row>
+  <row justify="between" align="center">
+    <text color="secondary" size="sm">前置课程</text>
+    <text color="success">第一课 · 85 分通过</text>
+  </row>
+  <divider/>
+  **本课知识大纲**
+  {#each ["认识视觉注意力","认识视觉层级","影响视觉注意力的因素","建立合理的信息主次关系","识别视觉层级中的常见错误","独立分析与综合考核"] as item,i}
+    <row align="center" gap={2}>
+      <icon name={i===0?"book-open":"circle"} color={i===0?"info":"secondary"} size="sm"/>
+      <text weight={i===0?"medium":"normal"} color={i===0?"default":"secondary"}>{item}</text>
+      {#if i===0}
+        <spacer/>
+        <caption>本次学习</caption>
+      {/if}
+    </row>
+  {/each}
+</box>
+
+在第一课中，我们学习了如何感知画面、寻找视觉证据、解释视觉感受，以及结合设计目的评价作品。
+
+从第二课开始，我们将逐渐从**欣赏设计**走向**理解设计的组织原理**。
+
+今天先学习第一个知识点：视觉注意力。不急着学习其他内容，等你掌握之后，我们再继续。
+
+# 第一节：认识视觉注意力
+
+## 一、课堂导入
+
+在讲解理论之前，我想先让你做一个小实验。
+
+请快速扫视下面这张图，不要刻意寻找任何东西，观察自己第一眼看到了什么。
+
+<svg viewBox="0 0 340 220" width="100%">
+  <rect width="340" height="220" rx="6" fill="#F1F0ED"/>
+  {#each Array.from({length:7},(_,i)=>i) as x}
+    {#each Array.from({length:4},(_,i)=>i) as y}
+      <circle cx={35+x*45} cy={42+y*45} r="13" fill={x===4&&y===1?"#E74735":"#B9B9B5"}/>
+    {/each}
+  {/each}
+</svg>
+
+我想，你很可能第一眼就注意到了红色圆形。
+
+为什么？
+
+所有圆形的大小、形状都相同，也没有任何文字告诉你应该看哪个圆形，但红色圆形仍然容易吸引你的注意力。
+
+这是因为它与周围元素形成了明显的视觉差异。
+
+我们再来看第二张图。
+
+<svg viewBox="0 0 340 220" width="100%">
+  <rect width="340" height="220" rx="6" fill="#F1F0ED"/>
+  {#each Array.from({length:7},(_,i)=>i) as x}
+    {#each Array.from({length:4},(_,i)=>i) as y}
+      <circle cx={35+x*45} cy={42+y*45} r={x===4&&y===1?25:9} fill="#666963"/>
+    {/each}
+  {/each}
+</svg>
+
+这次没有使用不同的颜色，但最大的圆形仍然容易被你优先注意到。
+
+最后再看一张。
+
+<svg viewBox="0 0 340 220" width="100%">
+  <rect width="340" height="220" rx="6" fill="#F1F0ED"/>
+  {#each Array.from({length:5},(_,i)=>i) as x}
+    {#each Array.from({length:4},(_,i)=>i) as y}
+      <circle cx={35+x*28} cy={65+y*28} r="9" fill="#666963"/>
+    {/each}
+  {/each}
+  <circle cx="270" cy="107" r="9" fill="#666963"/>
+</svg>
+
+这次所有圆形的大小、颜色、形状都相同，但是右侧独立的圆形也可能吸引你的注意力。
+
+它与其他圆形之间存在明显的空间差异。
+
+以上三张图都是简化的课堂实验，目的是帮助你认识一个视觉现象：
+
+**设计师可以通过有意识地改变视觉元素之间的关系，影响观众的注意力。**
+
+---
+
+## 二、什么是视觉注意力？
+
+视觉注意力（Visual Attention），简单理解就是人在观看画面时，对某些视觉信息进行优先选择和处理的过程。
+
+人的视觉系统并不会平均地关注画面中的每一个元素。
+
+当你看到一张海报、一张照片或者一个视频画面时，某些元素会更容易吸引你的注意，其他元素则可能暂时被忽略。
+
+<box border radius="lg" padding={3} gap={2}>
+  <svg viewBox="0 0 320 210" width="100%">
+    <rect width="320" height="210" rx="6" fill="#EDEAE1"/>
+    <g fill="#33382F" fontFamily="Arial">
+      <text x="22" y="27" fontSize="9" letterSpacing="3">SPECIALTY COFFEE</text>
+      <text x="18" y="78" fontSize="43" fontWeight="bold" letterSpacing="-2">COFFEE.</text>
+      <text x="23" y="102" fontSize="11">A better way to start your day.</text>
+      <text x="23" y="188" fontSize="8" letterSpacing="1">FRESHLY ROASTED / 2026</text>
+    </g>
+    <ellipse cx="240" cy="161" rx="43" ry="9" fill="#C6C0B2"/>
+    <rect x="209" y="107" width="56" height="54" rx="12" fill="#798574"/>
+    <path d="M264 119 C296 115 292 151 265 147" fill="none" stroke="#798574" strokeWidth="8"/>
+    <ellipse cx="237" cy="109" rx="27" ry="7" fill="#9BA594"/>
+    <ellipse cx="237" cy="109" rx="20" ry="4" fill="#5A3F30"/>
+  </svg>
+  <caption>课堂示意：一张咖啡品牌宣传图</caption>
+</box>
+
+当你看到这张图片时，你可能先注意到巨大的 COFFEE 标题，然后注意到咖啡杯，最后才阅读其他小字。
+
+也有人可能先看到咖啡杯。
+
+这并不矛盾。视觉注意力还会受到个人兴趣、观看任务、生活经验等因素影响。
+
+设计师无法完全控制每一个观众的视线，但可以通过设计，**提高重要元素被优先注意到的可能性。**
+
+这就是视觉注意力在设计中的价值。
+
+## 三、为什么视觉注意力如此重要？
+
+假设一家咖啡店要举办促销活动。
+
+海报需要传达以下信息：
+
+- 咖啡促销活动。
+- 全场五折。
+- 活动时间。
+- 门店地址。
+- 品牌名称。
+
+现在有两种设计方案。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <svg viewBox="0 0 170 240" width="100%">
+      <rect width="170" height="240" rx="4" fill="#EEE6D9"/>
+      <g fill="#4A372A" textAnchor="middle" fontSize="14" fontWeight="bold">
+        <text x="85" y="36">晨光咖啡</text>
+        <text x="85" y="69">咖啡促销活动</text>
+        <text x="85" y="102">全场五折</text>
+        <text x="85" y="135">12月1日—3日</text>
+        <text x="85" y="168">阳光路18号</text>
+        <text x="85" y="201">欢迎光临</text>
+      </g>
+    </svg>
+    **方案 A**
+  </grid-item>
+  <grid-item>
+    <svg viewBox="0 0 170 240" width="100%">
+      <rect width="170" height="240" rx="4" fill="#EEE6D9"/>
+      <g fill="#4A372A">
+        <text x="15" y="25" fontSize="10" letterSpacing="2">晨光咖啡</text>
+        <text x="15" y="57" fontSize="14" fontWeight="bold">咖啡促销活动</text>
+        <text x="10" y="117" fontSize="67" fontWeight="bold" fill="#A4452D">5</text>
+        <text x="54" y="117" fontSize="37" fontWeight="bold" fill="#A4452D">折</text>
+        <text x="15" y="143" fontSize="11">全场咖啡</text>
+        <path d="M15 158 H155" stroke="#4A372A" opacity=".35"/>
+        <text x="15" y="181" fontSize="13" fontWeight="bold">12月1日—3日</text>
+        <text x="15" y="202" fontSize="10">阳光路18号</text>
+        <text x="15" y="222" fontSize="8">欢迎光临</text>
+      </g>
+    </svg>
+    **方案 B**
+  </grid-item>
+</grid>
+<caption>两张海报采用相同的核心信息，但使用不同的视觉组织方式。</caption>
+
+现在想象一下，你正在街上行走，经过咖啡店门口，只有两秒钟的时间看海报。
+
+方案 A 中，所有文字的视觉重要程度几乎相同，你可能需要逐行阅读才能获取核心信息。
+
+方案 B 中，五折优惠被明显突出，你即使没有阅读完整张海报，也有较大机会获取最重要的信息。
+
+两张海报传递的信息基本相同，但获取信息的效率可能不同。
+
+这就是视觉注意力的重要性。
+
+**设计不仅要考虑画面里有什么，还要考虑观众会先注意到什么。**
+
+---
+
+# 四、认识三个容易混淆的概念
+
+在继续之前，我需要帮助你区分三个概念。
+
+这是本节课的重点。
+
+<box border radius="lg" padding={3} gap={3}>
+  <row align="start" gap={3}>
+    <icon name="eye" size="2xl"/>
+    <box flex="1" gap={1}>
+      **1. 视觉注意力（Visual Attention）**
+
+      观众的注意力被什么吸引。
+
+      <text color="secondary" size="sm">例如：我第一眼看到了红色文字。</text>
+    </box>
+  </row>
+  <divider/>
+  <row align="start" gap={3}>
+    <icon name="focus" size="2xl"/>
+    <box flex="1" gap={1}>
+      **2. 视觉焦点（Focal Point）**
+
+      画面中容易集中观众注意力的元素或区域。
+
+      <text color="secondary" size="sm">例如：海报中巨大的五折优惠文字。</text>
+    </box>
+  </row>
+  <divider/>
+  <row align="start" gap={3}>
+    <icon name="target" size="2xl"/>
+    <box flex="1" gap={1}>
+      **3. 信息重点（Key Message）**
+
+      设计者最希望观众获取的信息。
+
+      <text color="secondary" size="sm">例如：咖啡店正在举行全场五折的促销活动。</text>
+    </box>
+  </row>
+</box>
+
+为什么要区分这三个概念？
+
+因为一张设计作品的视觉焦点，不一定就是它应该传达的信息重点。
+
+我们来看一个反面案例。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <svg viewBox="0 0 170 230" width="100%">
+      <rect width="170" height="230" rx="4" fill="#F4EBDC"/>
+      <path d="M85 12 L99 49 L138 34 L124 70 L162 89 L123 103 L139 143 L99 128 L85 168 L70 128 L31 143 L45 103 L8 89 L45 70 L31 34 L70 49Z" fill="#D94333"/>
+      <text x="85" y="98" fill="#FFFFFF" fontSize="20" textAnchor="middle" fontWeight="bold">WOW!</text>
+      <g fill="#52443C" fontSize="10" textAnchor="middle">
+        <text x="85" y="186">咖啡全场五折</text>
+        <text x="85" y="204">12月1日—3日</text>
+        <text x="85" y="220">晨光咖啡</text>
+      </g>
+    </svg>
+    **案例 A**
+  </grid-item>
+  <grid-item>
+    <svg viewBox="0 0 170 230" width="100%">
+      <rect width="170" height="230" rx="4" fill="#F4EBDC"/>
+      <text x="16" y="25" fontSize="10" fill="#52443C" letterSpacing="2">晨光咖啡</text>
+      <path d="M140 13 L145 24 L157 27 L147 35 L149 47 L140 41 L130 47 L132 35 L123 27 L135 24Z" fill="#D94333"/>
+      <g fill="#52443C">
+        <text x="16" y="64" fontSize="16" fontWeight="bold">全场咖啡</text>
+        <text x="10" y="142" fontSize="82" fill="#D94333" fontWeight="bold">5</text>
+        <text x="65" y="142" fontSize="40" fill="#D94333" fontWeight="bold">折</text>
+        <path d="M16 165 H154" stroke="#52443C" opacity=".4"/>
+        <text x="16" y="188" fontSize="12">12月1日—3日</text>
+        <text x="16" y="211" fontSize="9">限时优惠 · 欢迎光临</text>
+      </g>
+    </svg>
+    **案例 B**
+  </grid-item>
+</grid>
+
+案例 A 的视觉焦点是巨大的红色装饰图形和 WOW 字样。
+
+它确实吸引了注意力，但观众第一眼获取的信息并不是咖啡五折。
+
+案例 B 则将视觉焦点放在优惠信息本身。
+
+所以，吸引注意力只是手段，不是最终目的。
+
+**好的设计不仅要吸引注意力，还要尽可能将注意力引向正确的信息。**
+
+这与第一课学习的「设计需要服务于目的」是一脉相承的。
+
+---
+
+# 五、课堂实验：体验视觉注意力的变化
+
+下面是我为你设计的一个交互式教学实验。
+
+你可以通过调整一个元素的大小、颜色和周围空间，观察自己注意力的变化。
+
+{@body const [sz,setSz]=DIL.useState(13)}
+{@body const [clr,setClr]=DIL.useState("same")}
+{@body const [space,setSpace]=DIL.useState(0)}
+<box border radius="xl" padding={3} gap={3}>
+  <title size="lg">视觉注意力实验室</title>
+  <svg viewBox="0 0 340 210" width="100%">
+    <rect width="340" height="210" rx="5" fill="#EFEEE9"/>
+    {#each Array.from({length:7},(_,i)=>i) as x}
+      {#each Array.from({length:3},(_,i)=>i) as y}
+        {#if !(x===3&&y===1)}
+          <circle cx={35+x*45+(x<3?-space:x>3?space:0)} cy={55+y*50+(y<1?-space:y>1?space:0)} r="13" fill="#92948E"/>
+        {/if}
+      {/each}
+    {/each}
+    <circle cx="170" cy="105" r={sz} fill={clr==="same"?"#92948E":clr==="red"?"#DD4334":"#333630"}/>
+  </svg>
+  <box gap={1}>
+    <row justify="between">
+      <label>中央圆形的大小</label>
+      <caption>{sz}</caption>
+    </row>
+    <slider min={5} max={31} step={1} value={sz} onChange={setSz}/>
+  </box>
+  <box gap={1}>
+    <label>中央圆形的颜色</label>
+    <segmented-control options={[{label:"相同灰色",value:"same"},{label:"鲜艳红色",value:"red"},{label:"深灰色",value:"dark"}]} value={clr} onChange={setClr}/>
+  </box>
+  <box gap={1}>
+    <row justify="between">
+      <label>中央圆形周围的空间</label>
+      <caption>{space}</caption>
+    </row>
+    <slider min={0} max={20} step={1} value={space} onChange={setSpace}/>
+  </box>
+  <button block variant="outline" color="secondary" onClick={()=>{setSz(13);setClr("same");setSpace(0)}}>恢复初始状态</button>
+  <caption>每次只调整一个因素，观察中央圆形吸引注意力的能力是否发生变化。</caption>
+</box>
+
+实验时，请注意以下几个问题：
+
+- 圆形变大以后，是否更容易被注意到？
+- 圆形变小以后，是否也可能因为与众不同而吸引注意力？
+- 不改变大小，只改变颜色，是否同样有效？
+- 不改变颜色和大小，只改变周围空间，画面发生了什么变化？
+
+你在第一课已经学习了控制变量法，这次我们继续使用这个方法观察视觉现象。
+
+现阶段不需要研究复杂的色彩理论和构图原理。
+
+---
+
+# 六、课堂作业 02-01
+
+这次练习分为三个部分，考察你能否理解视觉注意力、识别视觉焦点，以及判断视觉焦点是否符合设计目的。
+
+## 第一题：视觉观察
+
+请观察下面这张教学海报。
+
+<box border radius="lg" padding={2}>
+  <svg viewBox="0 0 340 310" width="100%">
+    <rect width="340" height="310" rx="4" fill="#EBE8DF"/>
+    <g fill="#353A36">
+      <text x="25" y="28" fontSize="9" letterSpacing="3">OUTDOOR / 2026</text>
+      <text x="22" y="83" fontSize="44" fontWeight="bold" letterSpacing="-2">EXPLORE</text>
+      <text x="25" y="109" fontSize="12" letterSpacing="2">BEYOND THE CITY</text>
+    </g>
+    <circle cx="255" cy="158" r="44" fill="#C96A3E"/>
+    <path d="M0 247 L105 124 L192 218 L248 157 L340 247 V277 H0Z" fill="#89978C"/>
+    <path d="M0 267 L80 181 L156 245 L216 198 L340 277 V284 H0Z" fill="#465C51"/>
+    <rect y="283" width="340" height="27" fill="#EBE8DF"/>
+    <text x="25" y="300" fontSize="9" fill="#353A36" letterSpacing="1">WEEKEND HIKING EXPERIENCE</text>
+  </svg>
+  <caption>户外徒步活动宣传海报 · 课堂示意图</caption>
+</box>
+
+请回答：
+
+1. 你第一眼注意到了什么？
+2. 接下来又注意到了什么？
+3. 为什么这些元素会优先吸引你的注意力？
+
+请结合第一课学习的视觉证据分析方法，不要只描述感受。
+
+## 第二题：视觉焦点与设计目的
+
+某咖啡品牌推出一款新产品，叫作「橙香美式」，宣传图最主要的目的是让消费者认识这款新产品。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <svg viewBox="0 0 170 240" width="100%">
+      <rect width="170" height="240" rx="4" fill="#F4E6CB"/>
+      <text x="12" y="25" fontSize="8" letterSpacing="2" fill="#574633">SUMMER COFFEE</text>
+      <circle cx="85" cy="99" r="62" fill="#EC8F28"/>
+      <circle cx="85" cy="99" r="50" fill="#F6B74D" stroke="#FFDB8B" strokeWidth="3"/>
+      {#each Array.from({length:8},(_,i)=>i) as i}
+        <line x1="85" y1="99" x2={85+Math.cos(i*Math.PI/4)*49} y2={99+Math.sin(i*Math.PI/4)*49} stroke="#FFF0B5" strokeWidth="2"/>
+      {/each}
+      <path d="M68 165 H102 L97 209 H73Z" fill="#88603E"/>
+      <rect x="67" y="162" width="36" height="6" rx="2" fill="#6B4F39"/>
+      <text x="85" y="227" fontSize="11" fill="#574633" textAnchor="middle">橙香美式</text>
+    </svg>
+    **方案 A**
+  </grid-item>
+  <grid-item>
+    <svg viewBox="0 0 170 240" width="100%">
+      <rect width="170" height="240" rx="4" fill="#F4E6CB"/>
+      <text x="14" y="24" fontSize="8" letterSpacing="2" fill="#574633">SUMMER COFFEE</text>
+      <text x="13" y="55" fontSize="25" fontWeight="bold" fill="#574633">橙香美式</text>
+      <circle cx="128" cy="168" r="26" fill="#EC8F28"/>
+      <circle cx="128" cy="168" r="20" fill="#F6B74D" stroke="#FFE1A1" strokeWidth="2"/>
+      {#each Array.from({length:8},(_,i)=>i) as i}
+        <line x1="128" y1="168" x2={128+Math.cos(i*Math.PI/4)*19} y2={168+Math.sin(i*Math.PI/4)*19} stroke="#FFF0B5" strokeWidth="1.3"/>
+      {/each}
+      <path d="M34 88 H112 L102 213 H44Z" fill="#C18448" stroke="#916139" strokeWidth="1"/>
+      <path d="M36 95 H110 L106 147 H40Z" fill="#6F4025"/>
+      <rect x="31" y="82" width="84" height="9" rx="3" fill="#785235"/>
+      <g fill="#F0D5AA" opacity=".7">
+        <rect x="45" y="102" width="17" height="16" rx="3" transform="rotate(-12 53 110)"/>
+        <rect x="84" y="110" width="16" height="18" rx="3" transform="rotate(9 92 119)"/>
+      </g>
+      <text x="74" y="170" fontSize="10" fill="#FFF0D5" fontWeight="bold" textAnchor="middle">COFFEE</text>
+      <text x="15" y="231" fontSize="8" fill="#574633">清新果香 · 咖啡新品</text>
+    </svg>
+    **方案 B**
+  </grid-item>
+</grid>
+
+请回答：
+
+1. 方案 A 和方案 B 的视觉焦点分别是什么？
+2. 哪个方案更符合品牌本次的宣传目的？为什么？
+3. 另一个方案是否存在值得保留的设计优点？
+
+第三个问题特意考察你第一课的薄弱知识点：不要因为一个设计存在不足，就完全否定它。
+
+## 第三题：知识理解
+
+请用自己的话解释以下两个问题：
+
+1. 吸引观众注意力，是否就意味着设计成功了？为什么？
+2. 一张图片的视觉焦点，是否一定是画面中最大的元素？为什么？
+
+---
+
+# 七、本次作业评分标准
+
+| 考核维度 | 分值 |
+|---|---:|
+| 视觉注意力的识别 | 20 |
+| 具体视觉证据的观察 | 20 |
+| 视觉焦点的理解 | 20 |
+| 视觉焦点与设计目的的关联 | 25 |
+| 独立思考与综合判断 | 15 |
+| **总分** | **100** |
+
+通过标准仍然是 80 分，并且核心知识点不能存在明显理解错误。
+
+<box border radius="lg" padding={3} gap={2}>
+  **当前学习档案**
+  <caption>第一阶段 · 第二课《视觉层级与视觉注意力》</caption>
+  {#each ["认识视觉注意力","认识视觉层级","影响视觉注意力的因素","建立合理的信息主次关系","识别视觉层级中的常见错误","独立分析与综合考核"] as item,i}
+    <row align="center" gap={2}>
+      <icon name={i===0?"book-open":"lock"} color={i===0?"info":"secondary"}/>
+      <text size="sm" color={i===0?"default":"secondary"}>{item}</text>
+      <spacer/>
+      <caption>{i===0?"学习中":"待学习"}</caption>
+    </row>
+  {/each}
+  <divider/>
+  <caption>前置课程成绩：85 分</caption>
+  <caption>本次作业：待提交</caption>
+</box>
+
+## 老师的课堂寄语
+
+第一课，我训练你如何看懂一张图片。
+
+第二课，我将训练你如何理解一张图片是怎样引导别人观看的。
+
+这两种能力看似相近，但有很大的区别。
+
+今天最重要的一句话是：
+
+**作为观众，你关注自己看到了什么；作为设计者，你还需要考虑希望别人看到什么。**
+
+请独立完成本次课堂作业。提交后，我会逐题批改、给出参考答案，并判断你是否可以进入第二个知识点。

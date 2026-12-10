@@ -1,0 +1,8 @@
+<svg viewBox="0 0 180 190" width="100%" xmlns="http://www.w3.org/2000/svg" color="#192338">
+      <rect width="180" height="190" rx="4" fill="#1A1916" />
+      <path d="M90 10 V180" stroke="#FFFFFF" opacity=".2" stroke-dasharray="4 4" />
+      <rect x="72" y="48" width="36" height="27" rx="2" fill="#C3A16B" />
+      <rect x="53" y="75" width="74" height="88" rx="4" fill="#94723D" />
+      <rect x="66" y="98" width="48" height="36" fill="#26221C" />
+      <text x="90" y="119" text-anchor="middle" font-size="10" fill="#D9BF89">NOIR</text>
+    </svg>

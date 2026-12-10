@@ -1,0 +1,554 @@
+这次补充作业相比上一次有明显进步。尤其是第一题，你已经能够根据不同的宣传目的，调整同一个产品的信息优先级。
+
+但是，第二题暴露出你对设计目的的理解还不够稳定，第三题也反映出你对信息层级与视觉层级之间的关系尚未完全掌握。
+
+因此，我暂时不会让你进入下一节。不过，已经掌握的内容不需要重复训练。
+
+# 一、补充作业 02-02-A 批改
+
+<box border radius="xl" padding={3} gap={3}>
+  <caption>第二课 · 第二节 · 针对性补充考核</caption>
+  <row align="center" justify="between">
+    <title size="2xl" tabularNums>72 / 100</title>
+    <badge color="warning">暂未达标</badge>
+  </row>
+  {#each [{name:"信息层级规划",s:44,m:50},{name:"设计目的变化与设计判断",s:7,m:25},{name:"核心概念理解",s:21,m:25}] as x}
+    <box gap={1}>
+      <row justify="between">
+        <text size="sm">{x.name}</text>
+        <text size="sm" color="secondary">{x.s}/{x.m}</text>
+      </row>
+      <box background="surface-tertiary" height="7px" radius="full" clip>
+        <box background={x.s/x.m>=.8?"#388D73":"#C69947"} width={`${100*x.s/x.m}%`} height="7px" radius="full"/>
+      </box>
+    </box>
+  {/each}
+  <divider/>
+  <text size="sm">本次补充作业采用独立评分，三个部分分别占50、25、25分，不与上次63分直接取平均值。</text>
+  **教学决定：继续针对性巩固。**
+</box>
+
+# 二、逐题批改
+
+## 第一题：信息层级规划
+
+<text color="secondary" size="sm">得分：44 / 50</text>
+
+你的答案整理如下：
+
+| 海报 | 第一层 | 第二层 | 第三层 |
+|---|---|---|---|
+| A：影像宣传 | 摄影功能、产品名 | 电池容量 | 品牌、上市日期 |
+| B：续航宣传 | 电池容量、产品名 | 摄影功能、电池容量 | 品牌、上市日期 |
+| C：价格宣传 | 价格、产品名 | 电池容量、摄影功能 | 品牌、上市日期 |
+
+这一次，你准确地将不同的宣传重点放到了第一信息层级。
+
+与之前耳机案例中不论宣传目的如何，都优先考虑价格的做法相比，你已经纠正了主要问题。
+
+不过，你存在两个小疏漏：
+
+- 海报 A 遗漏了价格信息。
+- 海报 B 重复安排了电池容量，同时遗漏了价格信息。
+
+题目要求对已有信息进行层级划分，而不是删除信息。除非设计需求允许删减，否则所有要求传达的信息都应该得到合理安排。
+
+### 老师的参考答案
+
+| 信息层级 | 海报 A | 海报 B | 海报 C |
+|---|---|---|---|
+| 第一层 | 摄影功能、产品名 | 电池容量、产品名 | 价格、产品名 |
+| 第二层 | 电池容量、价格 | 摄影功能、价格 | 摄影功能、电池容量 |
+| 第三层 | 品牌、上市日期 | 品牌、上市日期 | 品牌、上市日期 |
+
+我们将这三种信息规划转化为简化的视觉设计示意。
+
+<grid columns={3} gap={2}>
+  <grid-item>
+    <svg viewBox="0 0 120 205" width="100%">
+      <defs>
+        <linearGradient id="phoneA" x1="0" y1="0" x2="1" y2="1"><stop stopColor="#777F87"/><stop offset="1" stopColor="#343B44"/></linearGradient>
+      </defs>
+      <rect width="120" height="205" rx="3" fill="#1D252E"/>
+      <text x="10" y="16" fontSize="7" letterSpacing="2" fill="#ACB7C3">NOVA</text>
+      <text x="9" y="40" fontSize="19" fontWeight="bold" fill="#F2F3F5">1英寸</text>
+      <text x="10" y="56" fontSize="12" fontWeight="bold" fill="#F2F3F5">大底主摄</text>
+      <text x="10" y="69" fontSize="8" fill="#B5C3D1">Nova X Pro</text>
+      <rect x="25" y="79" width="70" height="77" rx="9" fill="url(#phoneA)"/>
+      <rect x="30" y="84" width="60" height="54" rx="9" fill="#232A32"/>
+      <circle cx="60" cy="111" r="22" fill="#697785" stroke="#A3ADB5"/>
+      <circle cx="60" cy="111" r="17" fill="#101820"/>
+      <circle cx="60" cy="111" r="11" fill="#344B60"/>
+      <circle cx="55" cy="106" r="4" fill="#8AA3B8" opacity=".8"/>
+      <text x="10" y="174" fontSize="8" fill="#E0E4E7">6000mAh · ¥3999</text>
+      <path d="M10 182 H110" stroke="#87939E" opacity=".4"/>
+      <text x="10" y="195" fontSize="7" fill="#ACB7C3">12月20日上市</text>
+    </svg>
+    **影像宣传**
+  </grid-item>
+  <grid-item>
+    <svg viewBox="0 0 120 205" width="100%">
+      <rect width="120" height="205" rx="3" fill="#1D252E"/>
+      <text x="10" y="16" fontSize="7" letterSpacing="2" fill="#ACB7C3">NOVA</text>
+      <text x="8" y="42" fontSize="23" fontWeight="bold" fill="#B4E6BF">6000</text>
+      <text x="68" y="42" fontSize="10" fontWeight="bold" fill="#B4E6BF">mAh</text>
+      <text x="10" y="57" fontSize="12" fill="#F2F3F5">持久续航</text>
+      <text x="10" y="69" fontSize="8" fill="#B5C3D1">Nova X Pro</text>
+      <rect x="36" y="79" width="48" height="80" rx="7" fill="#75838C"/>
+      <rect x="39" y="82" width="42" height="74" rx="5" fill="#293B38"/>
+      <rect x="48" y="101" width="24" height="37" rx="3" fill="none" stroke="#B4E6BF" strokeWidth="2"/>
+      <rect x="55" y="97" width="10" height="4" rx="1" fill="#B4E6BF"/>
+      <rect x="51" y="105" width="18" height="30" rx="1" fill="#B4E6BF"/>
+      <text x="10" y="174" fontSize="8" fill="#E0E4E7">1英寸主摄 · ¥3999</text>
+      <path d="M10 182 H110" stroke="#87939E" opacity=".4"/>
+      <text x="10" y="195" fontSize="7" fill="#ACB7C3">12月20日上市</text>
+    </svg>
+    **续航宣传**
+  </grid-item>
+  <grid-item>
+    <svg viewBox="0 0 120 205" width="100%">
+      <rect width="120" height="205" rx="3" fill="#1D252E"/>
+      <text x="10" y="16" fontSize="7" letterSpacing="2" fill="#ACB7C3">NOVA</text>
+      <text x="10" y="36" fontSize="10" fill="#F2F3F5">Nova X Pro</text>
+      <text x="8" y="65" fontSize="29" fontWeight="bold" fill="#F2D09D">3999</text>
+      <text x="87" y="65" fontSize="11" fill="#F2D09D">元</text>
+      <g transform="translate(21 80) rotate(-7 24 39)">
+        <rect width="48" height="78" rx="6" fill="#85919D"/>
+        <rect x="4" y="4" width="23" height="27" rx="5" fill="#343C44"/>
+        <circle cx="11" cy="12" r="5" fill="#131B23"/>
+        <circle cx="20" cy="23" r="5" fill="#131B23"/>
+      </g>
+      <g transform="translate(57 82) rotate(8 23 39)">
+        <rect width="44" height="78" rx="6" fill="#8D9AA5"/>
+        <rect x="2" y="2" width="40" height="74" rx="5" fill="#34495B"/>
+        <path d="M2 63 Q20 8 42 32 V76 H2Z" fill="#65828D"/>
+      </g>
+      <text x="10" y="174" fontSize="8" fill="#E0E4E7">1英寸主摄 · 6000mAh</text>
+      <path d="M10 182 H110" stroke="#87939E" opacity=".4"/>
+      <text x="10" y="195" fontSize="7" fill="#ACB7C3">12月20日上市</text>
+    </svg>
+    **价格宣传**
+  </grid-item>
+</grid>
+<caption>根据本题虚构产品制作的教学示意图，具体视觉表现是老师选择的一种实现方式。</caption>
+
+你可以看到，同一个产品、相同的产品参数，仅仅改变信息的重要程度，就能够形成三种不同的设计表达。
+
+**这一知识点基本达标，不再安排重复练习。**
+
+---
+
+## 第二题：设计目的改变后的选择
+
+<text color="secondary" size="sm">得分：7 / 25</text>
+
+你的回答：
+
+> 会，即使已经知道了日期，作为一份完整的活动宣传海报，日期元素是不能缺少的。
+
+这里你可能读错了题目。
+
+题目中的观众是**已经知道这个展览，但需要被提醒展览日期的人**，而不是已经知道日期的人。
+
+我们重新观察两张海报。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <svg viewBox="0 0 180 270" width="100%">
+      <rect width="180" height="270" rx="3" fill="#EBE6DA"/>
+      <text x="90" y="22" textAnchor="middle" fontSize="9" fill="#625A4D">城市历史博物馆</text>
+      <text x="90" y="58" textAnchor="middle" fontSize="26" fill="#51493C" fontWeight="bold">12.12</text>
+      <text x="90" y="85" textAnchor="middle" fontSize="26" fill="#51493C" fontWeight="bold">— 01.20</text>
+      <ellipse cx="90" cy="209" rx="36" ry="5" fill="#C3BAA9"/>
+      <path d="M78 115 H102 V131 C102 143 124 153 126 177 C128 201 112 207 90 207 C68 207 52 201 54 177 C56 153 78 143 78 131Z" fill="#A2AF9A" stroke="#7F8F7C"/>
+      <path d="M67 160 Q90 149 113 160 M61 176 Q90 164 119 176 M64 189 Q90 180 116 189" fill="none" stroke="#D2D9C6" strokeWidth="2"/>
+      <ellipse cx="90" cy="115" rx="12" ry="3" fill="#71836D"/>
+      <text x="90" y="230" fontSize="13" textAnchor="middle" fill="#51493C">千年瓷韵</text>
+      <text x="90" y="245" fontSize="9" textAnchor="middle" fill="#625A4D">古代陶瓷艺术展</text>
+      <text x="90" y="259" fontSize="8" textAnchor="middle" fill="#625A4D">博物馆二楼展厅</text>
+    </svg>
+    **方案 A**
+    <caption>突出展览日期</caption>
+  </grid-item>
+  <grid-item>
+    <svg viewBox="0 0 180 270" width="100%">
+      <rect width="180" height="270" rx="3" fill="#EBE6DA"/>
+      <text x="13" y="22" fontSize="9" fill="#625A4D">城市历史博物馆</text>
+      <text x="12" y="61" fontSize="30" fill="#51493C" fontWeight="bold">千年瓷韵</text>
+      <text x="14" y="83" fontSize="12" fill="#625A4D">古代陶瓷艺术展</text>
+      <ellipse cx="90" cy="217" rx="50" ry="6" fill="#C3BAA9"/>
+      <path d="M73 99 H107 V118 C107 136 141 151 142 180 C144 207 121 216 90 216 C59 216 36 207 38 180 C39 151 73 136 73 118Z" fill="#A2AF9A" stroke="#7F8F7C"/>
+      <path d="M54 157 Q90 145 126 157 M43 176 Q90 161 137 176 M47 195 Q90 181 133 195" fill="none" stroke="#D2D9C6" strokeWidth="2"/>
+      <ellipse cx="90" cy="99" rx="17" ry="4" fill="#71836D"/>
+      <path d="M14 230 H166" stroke="#625A4D" opacity=".4"/>
+      <text x="14" y="248" fontSize="13" fontWeight="bold" fill="#51493C">12.12 — 01.20</text>
+      <text x="14" y="261" fontSize="9" fill="#625A4D">博物馆二楼展厅</text>
+    </svg>
+    **方案 B**
+    <caption>突出展览主题</caption>
+  </grid-item>
+</grid>
+
+你说日期元素不能缺少，这一点没有问题。
+
+但是，两张海报都包含日期。
+
+我们讨论的不是日期是否应该存在，而是日期应该获得多少视觉注意力。
+
+### 信息的完整性与信息的优先级
+
+这是两个不同的概念。
+
+| 概念 | 解决的问题 |
+|---|---|
+| 信息完整性 | 哪些信息必须存在？ |
+| 信息层级 | 哪些信息更加重要？ |
+| 视觉层级 | 哪些信息应该更加醒目？ |
+
+一张海报可以信息非常完整，却没有合理的视觉层级。
+
+### 换位思考
+
+假设你是博物馆的一名潜在参观者。
+
+<box gap={3}>
+  <row align="start" gap={3}>
+    <icon name="user" size="2xl" color="secondary"/>
+    <box flex="1" gap={1}>
+      **观众甲：从未听说过这个展览**
+
+      他需要了解：
+
+      这是什么活动？展览什么东西？我有没有兴趣？
+
+      **适合方案 B。**
+    </box>
+  </row>
+  <divider/>
+  <row align="start" gap={3}>
+    <icon name="calendar-days" size="2xl" color="secondary"/>
+    <box flex="1" gap={1}>
+      **观众乙：已经知道展览，并且有参观意愿**
+
+      他现在需要了解：
+
+      什么时候开始？什么时候结束？我什么时候可以去？
+
+      **更适合方案 A。**
+    </box>
+  </row>
+</box>
+
+两类观众面对的是同一个展览，但是他们的信息需求不同。
+
+设计师应该根据观众当前的信息需求，决定优先传达什么。
+
+### 老师的参考答案
+
+> 我会改为选择方案 A。因为目标观众已经了解展览主题，本次宣传不再以介绍展览内容为主要目的，而是提醒观众展览日期。
+>
+> 方案 A 将日期作为主要视觉焦点，更有利于观众获取当前最需要的信息。展览名称和陶瓷图片仍然需要保留，但可以作为辅助信息，帮助观众确认是哪一场展览。
+
+考虑到你可能是读错了题目，我不会仅凭这一题就认定你没有理解设计目的。
+
+后面会通过一个新的案例重新验证。
+
+---
+
+## 第三题：核心概念理解
+
+<text color="secondary" size="sm">得分：21 / 25</text>
+
+### 3.1 有视觉焦点就一定有清晰的视觉层级吗？
+
+你的回答：
+
+> 不一定，元素通过不同的方式抢夺焦点，但它们可能处于同一视觉层级。
+
+结论正确，解释基本合理。
+
+我们再看三个例子。
+
+<box gap={2}>
+  <svg viewBox="0 0 320 85" width="100%">
+    <rect width="320" height="85" rx="4" fill="#EEEDE8"/>
+    {#each [40,100,160,220,280] as x,i}
+      <circle cx={x} cy="42" r="19" fill={i===2?"#D54C38":"#AAAAA5"}/>
+    {/each}
+  </svg>
+  **情况 A：一个明显焦点，两个视觉层级。**
+  <caption>红色圆形最突出，其余四个圆形处于同一层级。</caption>
+  <svg viewBox="0 0 320 85" width="100%">
+    <rect width="320" height="85" rx="4" fill="#EEEDE8"/>
+    <circle cx="42" cy="42" r="12" fill="#B9BAB5"/>
+    <circle cx="101" cy="42" r="25" fill="#D54C38"/>
+    <circle cx="160" cy="42" r="12" fill="#B9BAB5"/>
+    <rect x="194" y="17" width="50" height="50" rx="2" fill="#D54C38"/>
+    <circle cx="280" cy="42" r="12" fill="#B9BAB5"/>
+  </svg>
+  **情况 B：多个焦点，可以处于同一层级。**
+  <caption>红色圆形与红色方形都比较突出，但彼此没有明确的优先级。</caption>
+  <svg viewBox="0 0 320 85" width="100%">
+    <rect width="320" height="85" rx="4" fill="#EEEDE8"/>
+    <circle cx="40" cy="42" r="9" fill="#B9BAB5"/>
+    <circle cx="100" cy="42" r="17" fill="#777B73"/>
+    <circle cx="160" cy="42" r="30" fill="#D54C38"/>
+    <circle cx="220" cy="42" r="17" fill="#777B73"/>
+    <circle cx="280" cy="42" r="9" fill="#B9BAB5"/>
+  </svg>
+  **情况 C：具有三个相对清晰的视觉层级。**
+  <caption>不同视觉突出程度的元素形成主次关系。</caption>
+</box>
+
+你的回答描述的就是情况 B。
+
+不过，需要注意，情况 A 和情况 B 也可以具有清晰的两级视觉层级。如果设计需求只需要区分两级信息，它们完全可能是合理的设计。
+
+真正需要判断的是，**现有的视觉层级是否足以表达画面所需要的主次关系。**
+
+这一小题通过。
+
+### 3.2 信息层级与视觉层级的区别和关系
+
+你的回答：
+
+> 信息层级是信息的主次关系，视觉层级是先看到什么后看到什么。
+
+你已经理解了两者的基本区别，但遗漏了两者之间的关系。
+
+另外，「先看到什么后看到什么」更准确地说是观看顺序，而视觉层级是影响这种观看顺序的视觉组织关系。
+
+我希望你能够区分以下三个概念。
+
+<box border radius="lg" padding={3} gap={2}>
+  <box align="center" gap={1}>
+    <caption>设计需求层面</caption>
+    <title size="lg">信息层级</title>
+    什么信息应该更重要？
+  </box>
+  <box align="center" gap={1}>
+    <icon name="arrow-down" color="secondary"/>
+    <caption>指导设计</caption>
+  </box>
+  <box align="center" gap={1}>
+    <caption>视觉实现层面</caption>
+    <title size="lg">视觉层级</title>
+    什么元素在画面中更加突出？
+  </box>
+  <box align="center" gap={1}>
+    <icon name="arrow-down" color="secondary"/>
+    <caption>影响观众</caption>
+  </box>
+  <box align="center" gap={1}>
+    <caption>实际观看层面</caption>
+    <title size="lg">观看顺序</title>
+    观众实际先看到什么、后看到什么？
+  </box>
+</box>
+
+举个例子，假设你设计了一张咖啡促销海报。
+
+信息层级决定五折优惠最重要；视觉层级通过较大的红色文字突出五折；观看顺序则是消费者实际先看到五折，还是先看到咖啡图片。
+
+前两者是设计师可以规划的，最后一个是设计师可以影响，但不能完全控制的。
+
+### 老师的参考答案
+
+> 信息层级是根据设计目的，对信息重要程度进行划分。
+>
+> 视觉层级是通过大小、颜色、位置等视觉表现，使画面中的元素形成主次关系。
+>
+> 信息层级指导视觉层级的建立，而视觉层级帮助观众识别和获取重要信息。合理的视觉层级应该服务于信息层级和设计目的。
+
+---
+
+# 三、补充知识：重要不等于醒目
+
+我想再通过一个例子，帮助你彻底理解这两个概念。
+
+下面是两张具有相同信息的海报。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <svg viewBox="0 0 160 210" width="100%">
+      <rect width="160" height="210" rx="3" fill="#EEE8DA"/>
+      <text x="80" y="22" textAnchor="middle" fontSize="10" fill="#554338">晨光咖啡</text>
+      <text x="80" y="67" textAnchor="middle" fontSize="26" fontWeight="bold" fill="#554338">美好生活</text>
+      <text x="80" y="94" textAnchor="middle" fontSize="21" fontWeight="bold" fill="#554338">从咖啡开始</text>
+      <ellipse cx="75" cy="157" rx="32" ry="5" fill="#C5B7A3"/>
+      <rect x="48" y="116" width="54" height="39" rx="8" fill="#92765D"/>
+      <path d="M102 122 C124 116 124 147 102 145" stroke="#92765D" strokeWidth="6" fill="none"/>
+      <ellipse cx="75" cy="117" rx="26" ry="5" fill="#5C4030"/>
+      <text x="80" y="181" textAnchor="middle" fontSize="10" fill="#554338">全场咖啡五折</text>
+      <text x="80" y="197" textAnchor="middle" fontSize="8" fill="#554338">仅限本周末</text>
+    </svg>
+    **海报 A**
+  </grid-item>
+  <grid-item>
+    <svg viewBox="0 0 160 210" width="100%">
+      <rect width="160" height="210" rx="3" fill="#EEE8DA"/>
+      <text x="13" y="22" fontSize="10" fill="#554338">晨光咖啡</text>
+      <text x="13" y="47" fontSize="13" fontWeight="bold" fill="#554338">全场咖啡</text>
+      <text x="10" y="111" fontSize="75" fontWeight="bold" fill="#A34D35">5</text>
+      <text x="59" y="110" fontSize="35" fontWeight="bold" fill="#A34D35">折</text>
+      <ellipse cx="119" cy="153" rx="25" ry="4" fill="#C5B7A3"/>
+      <rect x="100" y="120" width="35" height="31" rx="6" fill="#92765D"/>
+      <path d="M135 124 C151 120 151 145 135 143" stroke="#92765D" strokeWidth="4" fill="none"/>
+      <ellipse cx="117" cy="121" rx="17" ry="4" fill="#5C4030"/>
+      <text x="13" y="143" fontSize="11" fontWeight="bold" fill="#554338">仅限本周末</text>
+      <path d="M13 169 H147" stroke="#554338" opacity=".4"/>
+      <text x="13" y="190" fontSize="10" fill="#554338">美好生活，从咖啡开始</text>
+    </svg>
+    **海报 B**
+  </grid-item>
+</grid>
+
+假设宣传目的是推广五折优惠。
+
+在两张海报中，五折优惠的信息重要程度实际上是一样的，因为设计需求没有改变。
+
+改变的是它们的视觉突出程度。
+
+| 对比 | 海报 A | 海报 B |
+|---|---|---|
+| 最重要的信息 | 五折优惠 | 五折优惠 |
+| 最醒目的元素 | 品牌宣传语 | 五折优惠 |
+| 信息层级与视觉层级 | 不匹配 | 较为匹配 |
+
+这就是为什么我们不能只判断一张图片是否具有清晰的视觉层级，还要判断它的视觉层级是否合理。
+
+---
+
+# 四、最终巩固练习 02-02-B
+
+这次我只安排两道题，不再重复你已经掌握的内容。
+
+## 第一题：根据受众需求调整信息层级
+
+某歌手即将举办演唱会，宣传海报包含以下六项信息：
+
+| 信息类型 | 内容 |
+|---|---|
+| 歌手 | 陈奕迅 |
+| 活动名称 | 巡回演唱会 |
+| 演出日期 | 12月26日 |
+| 演出地点 | 城市体育馆 |
+| 门票价格 | 680元起 |
+| 开票时间 | 12月10日上午10点 |
+
+现在需要制作两张海报。
+
+<row align="start" gap={3}>
+  <AsyncImage query="concert stage silhouette singer microphone dramatic blue purple stage lighting concert promotional photography" aspectRatio="3:4" maxWidth="108px"/>
+  <box flex="1" gap={1}>
+    **海报 A：演唱会首次官宣**
+
+    目标受众：还不知道陈奕迅即将举办这场演唱会的人。
+
+    宣传目的：让观众知道这场演唱会的存在，并产生关注兴趣。
+  </box>
+</row>
+<divider/>
+<row align="start" gap={3}>
+  <AsyncImage query="minimal concert ticket announcement poster clock countdown ticket graphic typography dark blue" aspectRatio="3:4" maxWidth="108px"/>
+  <box flex="1" gap={1}>
+    **海报 B：开票提醒**
+
+    目标受众：已经知道演唱会信息，并且有购票意愿的歌迷。
+
+    宣传目的：避免歌迷错过开票时间。
+  </box>
+</row>
+<caption>以上为虚构的课堂案例，日期、票价及演出信息均不代表真实活动。</caption>
+
+请回答：
+
+1. 分别为海报 A、B 划分三个信息层级，确保六项信息都被安排进去。
+2. 为什么两张海报的第一信息层级应该相同或不同？
+3. 海报 B 是否还需要保留歌手名称和演唱会名称？保留它们是否意味着必须将它们设计得最醒目？
+
+## 第二题：独立综合判断
+
+某品牌推出一款主打长续航的智能手表，设计师制作了下面这张宣传图。
+
+<box border radius="lg" padding={2}>
+  <svg viewBox="0 0 320 340" width="100%">
+    <defs>
+      <linearGradient id="watchcase022b" x1="0" y1="0" x2="1" y2="1">
+        <stop stopColor="#D6DDE0"/>
+        <stop offset=".5" stopColor="#88949D"/>
+        <stop offset="1" stopColor="#515F69"/>
+      </linearGradient>
+      <linearGradient id="watchbg022b" x1="0" y1="0" x2="1" y2="1">
+        <stop stopColor="#273642"/>
+        <stop offset="1" stopColor="#101B23"/>
+      </linearGradient>
+    </defs>
+    <rect width="320" height="340" rx="4" fill="url(#watchbg022b)"/>
+    <text x="20" y="26" fontSize="10" letterSpacing="3" fill="#A8B7C0">NOVA WATCH PRO</text>
+    <text x="16" y="95" fontSize="65" fontWeight="bold" letterSpacing="-3" fill="#E4C89D">1299</text>
+    <text x="185" y="95" fontSize="22" fill="#E4C89D">元</text>
+    <g transform="translate(160 201) rotate(-12)">
+      <rect x="-29" y="-91" width="58" height="182" rx="16" fill="#667680"/>
+      {#each [60,70,80] as y}
+        <circle cx="0" cy={y} r="3" fill="#26343E"/>
+      {/each}
+      <rect x="-53" y="-56" width="106" height="112" rx="27" fill="url(#watchcase022b)"/>
+      <rect x="-46" y="-49" width="92" height="98" rx="22" fill="#10171D"/>
+      <rect x="53" y="-15" width="7" height="25" rx="3" fill="#A6B0B7"/>
+      <circle r="33" stroke="#627B85" strokeWidth="2" fill="none"/>
+      {#each Array.from({length:12},(_,i)=>i) as i}
+        <line x1={Math.sin(i*Math.PI/6)*26} y1={Math.cos(i*Math.PI/6)*26} x2={Math.sin(i*Math.PI/6)*30} y2={Math.cos(i*Math.PI/6)*30} stroke="#B3C0C8" strokeWidth="1.5"/>
+      {/each}
+      <path d="M-14 -17 L0 0 L22 -13" stroke="#E1E8EB" strokeWidth="2.5" fill="none" strokeLinecap="round"/>
+      <circle r="3" fill="#E4C89D"/>
+    </g>
+    <text x="20" y="307" fontSize="12" fill="#CBD5DC">14天超长续航 · 全天健康监测</text>
+    <text x="20" y="326" fontSize="9" fill="#9BAAB5">12月20日正式上市</text>
+  </svg>
+  <caption>智能手表新品宣传图 · 教学示意</caption>
+</box>
+
+已知宣传目的：让消费者认识这款智能手表，并重点了解其14天超长续航能力。
+
+请回答：
+
+1. 这张图片目前的信息层级应该是什么？
+2. 这张图片实际呈现出来的视觉层级是什么？
+3. 两者是否匹配？如果不匹配，你会如何调整视觉层级？
+
+本题不需要具体设计图片，只需要说明哪些元素应该突出、哪些元素应该弱化，以及原因。
+
+---
+
+# 五、当前学习档案
+
+<box border radius="lg" padding={3} gap={2}>
+  <caption>第二课 · 第二节</caption>
+  {#each [{t:"识别视觉焦点",s:"已掌握",ok:true},{t:"识别视觉层级",s:"基本掌握",ok:true},{t:"根据设计目的划分信息层级",s:"基本掌握",ok:true},{t:"根据信息需求变化调整优先级",s:"待验证",ok:false},{t:"理解信息层级与视觉层级的关系",s:"待验证",ok:false}] as x}
+    <row align="center" gap={2}>
+      <icon name={x.ok?"check-circle":"book-open"} color={x.ok?"success":"warning"}/>
+      <text size="sm">{x.t}</text>
+      <spacer/>
+      <caption>{x.s}</caption>
+    </row>
+  {/each}
+  <divider/>
+  <text size="sm" color="secondary">首次课堂作业：63分</text>
+  <text size="sm" color="secondary">第一次补充作业：72分</text>
+  **当前状态：继续巩固，暂不晋级。**
+</box>
+
+## 老师的课堂寄语
+
+你是一名后端开发者，可以尝试用需求分析、技术实现、运行结果这三个阶段来理解今天的知识。
+
+设计需求决定信息层级，信息层级指导视觉层级，视觉层级影响实际观看效果。
+
+不要将这三个阶段混为一谈。
+
+尤其需要记住：
+
+**信息必须存在，不代表信息必须突出；信息是否应该突出，取决于设计目的和受众需求。**
+
+这也是今天最需要你消化的一句话。

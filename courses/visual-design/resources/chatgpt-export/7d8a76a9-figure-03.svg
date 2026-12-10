@@ -1,0 +1,9 @@
+<svg viewBox="0 0 180 210" width="100%" xmlns="http://www.w3.org/2000/svg" color="#192338">
+      <rect width="180" height="210" rx="4" fill="#E9E4DA" />
+      <ellipse cx="90" cy="180" rx="46" ry="7" fill="#C9BFAE" />
+      <rect x="70" y="45" width="40" height="30" rx="2" fill="#BB9A61" />
+      <rect x="53" y="75" width="74" height="104" rx="4" fill="#B08D52" stroke="#D7BA83" />
+      <rect x="61" y="82" width="5" height="90" fill="#E4C992" opacity=".7" />
+      <rect x="67" y="108" width="46" height="38" fill="#29251F" />
+      <text x="90" y="130" text-anchor="middle" font-size="10" fill="#D9BD88" font-family="Georgia" letter-spacing="2">NOIR</text>
+    </svg>

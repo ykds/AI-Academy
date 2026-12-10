@@ -1,0 +1,10 @@
+[
+  {
+    "id": "shot-01-keyframe",
+    "status": "awaiting_confirmation",
+    "required": true,
+    "evidence": [
+      "assignments/first-keyframe.md"
+    ]
+  }
+]

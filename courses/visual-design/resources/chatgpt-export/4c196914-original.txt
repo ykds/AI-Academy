@@ -1,0 +1,260 @@
+没关系，这道题先不急着回答。
+
+从教学角度来看，你现在遇到的困难可能是：**能够理解我讲解的设计知识，但还不知道如何独立运用这些知识分析一个新的场景。**
+
+理解知识和应用知识是两个不同的阶段。所以我们先降低练习难度，由我带着你一步一步分析。
+
+暂时不进入新的知识点。
+
+# 一、先重新认识这道题
+
+假设下面是一张儿童积木产品的宣传海报。
+
+<AsyncImage query="professional playful kids building blocks toy advertising poster bright primary red yellow blue geometric shapes colorful creative graphic design" aspectRatio="4:3" maxWidth="420px"/>
+
+有人评价：
+
+> 这张海报颜色太鲜艳、元素太多，所以设计不够高级。
+
+我们先不要急着判断这个人说得对不对，而是把问题拆开。
+
+# 二、老师带你一步步分析
+
+## 第一步：暂时忘掉好不好看，先思考设计目的
+
+假设你是这张海报的设计师，客户是一家儿童玩具品牌。
+
+你设计这张海报是为了什么？
+
+可能是为了吸引儿童的注意力，让他们对积木产生兴趣，同时让家长感受到产品的趣味性和创造性。
+
+因此，这张海报需要传递的视觉感受可能是：
+
+快乐、活泼、有趣、充满想象力。
+
+到这里，我们还没有讨论颜色，也没有讨论高级感。
+
+**先明确目的，再评价设计。**
+
+## 第二步：观察设计师用了什么视觉手段
+
+题目已经告诉我们两个事实：
+
+- 使用了大量鲜艳的红、黄、蓝颜色。
+- 使用了许多几何图形。
+
+那么，为什么设计师可能选择这些元素？
+
+我们分别观察。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <svg viewBox="0 0 160 110" width="100%">
+      <rect width="160" height="110" rx="6" fill="#F4F4F1"/>
+      <circle cx="40" cy="55" r="23" fill="#ED3936"/>
+      <circle cx="80" cy="55" r="23" fill="#F6CF29"/>
+      <circle cx="120" cy="55" r="23" fill="#2563D9"/>
+    </svg>
+    **鲜艳的色彩**
+
+    容易形成鲜明的视觉感受，传递活力与趣味。
+  </grid-item>
+  <grid-item>
+    <svg viewBox="0 0 160 110" width="100%">
+      <rect width="160" height="110" rx="6" fill="#F4F4F1"/>
+      <rect x="18" y="53" width="40" height="40" rx="3" fill="#2563D9"/>
+      <path d="M18 53 L38 22 L58 53Z" fill="#ED3936"/>
+      <circle cx="100" cy="34" r="20" fill="#F6CF29"/>
+      <rect x="67" y="59" width="73" height="34" rx="3" fill="#42A66C"/>
+    </svg>
+    **丰富的几何图形**
+
+    与积木的形状、拼搭、组合和创造性形成联系。
+  </grid-item>
+</grid>
+
+你看，这些颜色和图形不一定是随意添加的，它们可能具有明确的设计作用。
+
+## 第三步：判断视觉手段与设计目的是否匹配
+
+为了帮助你理解，我们再看两种不同的视觉方向。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <AsyncImage query="minimalist luxury wooden building blocks toys product photography muted beige cream editorial advertisement" aspectRatio="4:5"/>
+    **方案 A**
+
+    <text color="secondary" size="sm">低饱和、安静、克制、自然。</text>
+  </grid-item>
+  <grid-item>
+    <AsyncImage query="colorful playful children building blocks toy advertising creative primary colors red yellow blue geometric poster" aspectRatio="4:5"/>
+    **方案 B**
+
+    <text color="secondary" size="sm">高饱和、活泼、热闹、有趣。</text>
+  </grid-item>
+</grid>
+
+两种方案都可以成为好设计，但是它们所传递的情绪不同。
+
+假如品牌希望突出天然木材、环保理念和产品品质，方案 A 可能更合适。
+
+假如品牌希望突出拼搭乐趣、创造力和童真，方案 B 可能更合适。
+
+所以，我们不能脱离设计目的，直接评价一种视觉风格的好坏。
+
+## 第四步：判断画面是否存在真正的问题
+
+现在假设两张海报都使用鲜艳的颜色，也都有很多几何图形。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <svg viewBox="0 0 200 240" width="100%">
+      <rect width="200" height="240" rx="5" fill="#FFF6DB"/>
+      {#each [{x:12,y:12,c:"#EF4444",w:44,h:47,r:20},{x:117,y:9,c:"#2563EB",w:67,h:49,r:-12},{x:11,y:100,c:"#22C55E",w:45,h:63,r:-20},{x:130,y:126,c:"#EF4444",w:55,h:72,r:20},{x:70,y:170,c:"#2563EB",w:56,h:55,r:10},{x:60,y:65,c:"#EAB308",w:70,h:70,r:14},{x:11,y:190,c:"#A855F7",w:48,h:30,r:-10}] as s}
+        <rect x={s.x} y={s.y} width={s.w} height={s.h} rx="3" fill={s.c} transform={`rotate(${s.r} ${s.x+s.w/2} ${s.y+s.h/2})`}/>
+      {/each}
+      <g fontWeight="bold" fontFamily="Arial" textAnchor="middle">
+        <text x="99" y="57" fontSize="31" fill="#B81E86" transform="rotate(-10 99 57)">FUN!</text>
+        <text x="100" y="109" fontSize="25" fill="#FFFFFF" stroke="#A84000" strokeWidth=".8">BUILD!</text>
+        <text x="98" y="155" fontSize="24" fill="#5917C4" transform="rotate(8 98 155)">PLAY!</text>
+        <text x="120" y="220" fontSize="18" fill="#D92823">CREATE!</text>
+      </g>
+      <circle cx="170" cy="86" r="23" fill="#EC4899"/>
+      <path d="M5 85 L24 60 L47 89Z" fill="#F97316"/>
+    </svg>
+    **海报 A：缺少秩序**
+
+    <text color="secondary" size="sm">多个元素同时争夺注意力，主体不明确。</text>
+  </grid-item>
+  <grid-item>
+    <svg viewBox="0 0 200 240" width="100%">
+      <rect width="200" height="240" rx="5" fill="#FFF6DB"/>
+      <g fontFamily="Arial" fontWeight="bold">
+        <text x="17" y="25" fontSize="9" letterSpacing="2" fill="#23489B">LITTLE BUILDERS</text>
+        <text x="15" y="65" fontSize="34" fill="#23489B">BUILD.</text>
+        <text x="15" y="101" fontSize="34" fill="#23489B">PLAY.</text>
+      </g>
+      <circle cx="164" cy="29" r="17" fill="#EFC431"/>
+      <rect x="29" y="156" width="60" height="46" rx="2" fill="#2563D9"/>
+      <path d="M29 156 L59 112 L89 156Z" fill="#EB3937"/>
+      <rect x="93" y="170" width="78" height="32" rx="2" fill="#EB3937"/>
+      <rect x="93" y="131" width="38" height="38" rx="2" fill="#EFC431"/>
+      <circle cx="151" cy="150" r="19" fill="#2563D9"/>
+      <rect x="46" y="178" width="16" height="24" rx="8" fill="#FFF6DB"/>
+      <text x="17" y="225" fontSize="9" fontFamily="Arial" fontWeight="bold" letterSpacing="1" fill="#23489B">IMAGINE. CREATE. EXPLORE.</text>
+    </svg>
+    **海报 B：有明确的秩序**
+
+    <text color="secondary" size="sm">同样使用鲜艳色彩和几何图形，但信息有主次。</text>
+  </grid-item>
+</grid>
+
+这两张是我特意制作的简化教学示意，不是实际商业作品。
+
+请注意，我们评价它们时，重点已经不再是颜色鲜不鲜艳、元素多不多，而是这些元素有没有被合理组织。
+
+这就是本节课需要建立的核心认知。
+
+---
+
+# 三、如果由老师回答这道题
+
+我会这样回答：
+
+> 我不完全认同这个观点。
+>
+> 首先，这是一张儿童积木产品的宣传海报，其设计目的可能是传递趣味性、活力和创造力。
+>
+> 鲜艳的红、黄、蓝颜色能够帮助表达活泼的情绪，丰富的几何图形也与积木产品本身具有一定的关联。因此，这些视觉元素的使用具有合理性。
+>
+> 但是，这并不意味着这张海报一定是优秀的设计。我还需要观察画面是否有明确的主体、合理的主次关系，以及是否能够清晰传递产品信息。
+>
+> 所以，不能仅凭颜色鲜艳、元素丰富就判断一张海报不够高级，而应该结合设计目的和视觉组织进行综合评价。
+
+你不需要背诵这段答案。
+
+我更希望你掌握下面这个思考顺序。
+
+<box border radius="lg" padding={3} gap={2}>
+  <box align="center" gap={1}>
+    **设计目的**
+    <text color="secondary" size="sm">为什么要做这张图？</text>
+  </box>
+  <box align="center">
+    <icon name="arrow-down" color="secondary"/>
+  </box>
+  <box align="center" gap={1}>
+    **视觉观察**
+    <text color="secondary" size="sm">画面中使用了什么元素？</text>
+  </box>
+  <box align="center">
+    <icon name="arrow-down" color="secondary"/>
+  </box>
+  <box align="center" gap={1}>
+    **关联分析**
+    <text color="secondary" size="sm">这些元素为什么适合或不适合这个目的？</text>
+  </box>
+  <box align="center">
+    <icon name="arrow-down" color="secondary"/>
+  </box>
+  <box align="center" gap={1}>
+    **综合评价**
+    <text color="secondary" size="sm">视觉表达是否合理，还存在什么问题？</text>
+  </box>
+</box>
+
+# 四、借助你的后端开发经验来理解
+
+作为后端开发者，你应该很熟悉技术选型。
+
+假设有人说：
+
+> 这个系统没有使用微服务，所以架构不够高级。
+
+你应该不会直接认同。
+
+你可能会先考虑业务规模、并发量、团队规模、维护成本，然后再判断单体架构是否合适。
+
+设计也是一样。
+
+| 软件开发 | 视觉设计 |
+|---|---|
+| 业务需求 | 设计目的 |
+| 系统用户 | 目标受众 |
+| 技术选型 | 视觉风格选择 |
+| 架构组织 | 视觉元素组织 |
+| 系统是否满足需求 | 设计是否有效传达信息 |
+
+微服务不一定比单体架构好。
+
+同样，极简设计不一定比繁复设计好，低饱和度也不一定比高饱和度高级。
+
+**脱离实际需求讨论技术优劣，与脱离设计目的讨论审美优劣，存在相似的问题。**
+
+# 五、重新进行课堂练习
+
+这次我们不做完整的分析题，而是采用逐步引导的方式，一次只回答一个问题。
+
+<box border radius="xl" padding={3} gap={2}>
+  <caption>第一课 · 引导式练习 01</caption>
+  <AsyncImage query="luxury mechanical wristwatch black background dark gold premium cinematic commercial product photography" aspectRatio="16:9"/>
+  **案例背景**
+
+  某高端机械手表品牌要制作一张宣传海报，主要面向成年消费者，希望突出手表的精致工艺和高端品质。
+
+  设计师使用了深色背景、少量金色、大面积留白，并把手表作为画面主体。
+</box>
+
+**现在，你只需要回答一个问题：**
+
+这张海报希望给消费者传递怎样的感受？
+
+先不用分析为什么使用黑色，不用分析为什么留白，也不用判断它是否高级。
+
+只需要结合它的品牌定位和宣传目的，说出你认为它希望传递的感受。
+
+等你回答后，我再带你分析第二步。
+
+我们先练习每一个独立的分析步骤，等你熟练以后，再尝试将它们串联起来。
+
+**当前学习状态：第一课继续巩固，暂不晋级。本次引导练习不计分。**

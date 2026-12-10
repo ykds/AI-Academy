@@ -1,0 +1,20 @@
+{
+  "schema_version": "2.0",
+  "course_id": "agent-development",
+  "revision": 0,
+  "learning_mode": "project",
+  "current_stage": "L2",
+  "current_lesson": "05",
+  "current_section": "05",
+  "lesson_title": "生产级 Agentic RAG",
+  "status": "learning",
+  "assessment": null,
+  "pending_assignment": "chapter-05-checkpoint",
+  "next_section": "06",
+  "next_action": "复盘候选排名与回答证据，再进入 BM25 与向量召回融合",
+  "advancement_allowed": false,
+  "updated_at": "2026-12-09",
+  "evidence": [
+    "learning-progress.md"
+  ]
+}

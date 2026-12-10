@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>巨沼怪攻击能力值实验</title>
+<style>body{max-width:52rem;margin:2rem auto;padding:0 1rem;font:16px/1.65 system-ui;color:#192338;background:#fafaf7} label{display:block;margin:.75rem 0} button,select,input{font:inherit} output{font-weight:700} aside{border-left:3px solid #60847b;padding-left:.65rem;color:#43564e}</style>
+<h1>巨沼怪攻击能力值实验</h1><aside>依据第01课导出源码重制，保留初始参数、公式及滑条范围。原课堂画面与样式见消息原文。</aside>
+
+<p>固定等级 50，攻击种族值 110。</p>
+<label>攻击 IV <input id="iv" type="range" min="0" max="31" step="1" value="31"> <output id="iv-value"></output></label>
+<label>攻击 EV <input id="ev" type="range" min="0" max="252" step="4" value="0"> <output id="ev-value"></output></label>
+<label>性格 <select id="nature"><option value="1.1">固执 ×1.1</option><option value="1" selected>勤奋 ×1</option><option value="0.9">内敛 ×0.9</option></select></label>
+<p>最终攻击能力值 <output id="attack" aria-live="polite"></output></p>
+<script>
+const iv = document.getElementById("iv");
+const ev = document.getElementById("ev");
+const nature = document.getElementById("nature");
+function render() {
+  const individual = Number(iv.value);
+  const effort = Number(ev.value);
+  document.getElementById("iv-value").value = individual;
+  document.getElementById("ev-value").value = effort;
+  document.getElementById("attack").value = Math.floor((Math.floor((220 + individual + Math.floor(effort / 4)) * 50 / 100) + 5) * Number(nature.value));
+}
+[iv, ev, nature].forEach(control => control.addEventListener("input", render));
+render();
+</script>
+</html>

@@ -1,0 +1,20 @@
+{
+  "schema_version": "2.0",
+  "course_id": "ai-content-creation",
+  "revision": 0,
+  "learning_mode": "project",
+  "current_stage": null,
+  "current_lesson": "01",
+  "current_section": "01",
+  "lesson_title": "自媒体底层逻辑与商业本质",
+  "status": "awaiting_submission",
+  "assessment": null,
+  "pending_assignment": "lesson-01-first-three",
+  "next_section": "02",
+  "next_action": "核对第01课前三题实际完成情况，再继续需求采样",
+  "advancement_allowed": false,
+  "updated_at": "2026-12-09",
+  "evidence": [
+    "learning-progress.md"
+  ]
+}

@@ -1,0 +1,19 @@
+<svg viewBox="0 0 120 205" width="100%" xmlns="http://www.w3.org/2000/svg" color="#192338">
+      <defs>
+        <linearGradient id="phoneA" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#777F87" /><stop offset="1" stop-color="#343B44" /></linearGradient>
+      </defs>
+      <rect width="120" height="205" rx="3" fill="#1D252E" />
+      <text x="10" y="16" font-size="7" letter-spacing="2" fill="#ACB7C3">NOVA</text>
+      <text x="9" y="40" font-size="19" font-weight="bold" fill="#F2F3F5">1英寸</text>
+      <text x="10" y="56" font-size="12" font-weight="bold" fill="#F2F3F5">大底主摄</text>
+      <text x="10" y="69" font-size="8" fill="#B5C3D1">Nova X Pro</text>
+      <rect x="25" y="79" width="70" height="77" rx="9" fill="url(#phoneA)" />
+      <rect x="30" y="84" width="60" height="54" rx="9" fill="#232A32" />
+      <circle cx="60" cy="111" r="22" fill="#697785" stroke="#A3ADB5" />
+      <circle cx="60" cy="111" r="17" fill="#101820" />
+      <circle cx="60" cy="111" r="11" fill="#344B60" />
+      <circle cx="55" cy="106" r="4" fill="#8AA3B8" opacity=".8" />
+      <text x="10" y="174" font-size="8" fill="#E0E4E7">6000mAh · ¥3999</text>
+      <path d="M10 182 H110" stroke="#87939E" opacity=".4" />
+      <text x="10" y="195" font-size="7" fill="#ACB7C3">12月20日上市</text>
+    </svg>

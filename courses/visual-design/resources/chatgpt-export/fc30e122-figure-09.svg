@@ -1,0 +1,9 @@
+<svg viewBox="0 0 160 160" width="100%" xmlns="http://www.w3.org/2000/svg" color="#192338">
+      <rect width="160" height="160" rx="4" fill="#EDE9DF" />
+      <g font-size="19" font-weight="bold" text-anchor="middle" fill="#3F423A">
+        <text x="80" y="35">COFFEE</text>
+        <text x="80" y="68">50% OFF</text>
+        <text x="80" y="101">DEC 1–3</text>
+        <text x="80" y="134">WELCOME</text>
+      </g>
+    </svg>

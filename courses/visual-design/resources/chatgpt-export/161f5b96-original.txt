@@ -1,0 +1,318 @@
+我已经认真看完了你的三道题。
+
+先给出批改结论：**你已经具备初步的视觉审美意识，尤其能够注意到色彩协调、主体突出和信息清晰这三个重要因素。**
+
+但你的回答目前主要停留在「视觉感受」层面，还没有建立完整的「设计分析」思维。
+
+这很正常，也是我们第一课需要解决的问题。
+
+# 第一课 · 课堂作业批改
+
+<box border radius="xl" padding={3} gap={2}>
+  <row align="center" justify="between">
+    <box gap={1}>
+      <text color="secondary" weight="medium" size="xs">课程 01-01 · 第一次作业</text>
+      <title size="xl">审美认知基础评估</title>
+    </box>
+    <badge color="warning">需要巩固</badge>
+  </row>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <box background="surface-secondary" radius="lg" padding={3} gap={1}>
+        <text color="secondary" size="xs">综合成绩</text>
+        <row align="baseline" gap={1}>
+          <title size="2xl" color="default" tabularNums>76</title>
+          <text color="secondary" size="sm">/ 100</text>
+        </row>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="surface-secondary" radius="lg" padding={3} gap={1}>
+        <text color="secondary" size="xs">当前学习状态</text>
+        **继续第一课**
+        <text color="secondary" size="xs">暂不进入下一知识点</text>
+      </box>
+    </grid-item>
+  </grid>
+  <box gap={2}>
+    {#each [{name:"知识理解",score:16},{name:"视觉观察",score:17},{name:"分析能力",score:13},{name:"审美判断",score:16},{name:"表达与应用",score:14}] as item}
+      <row align="center" gap={2}>
+        <box width="85px">
+          <text size="xs">{item.name}</text>
+        </box>
+        <box flex="1" background="surface-tertiary" height="7px" radius="full" clip>
+          <box background={item.score>=16?"#309D78":"#D69B3D"} width={`${item.score/20*100}%`} height="100%" radius="full"/>
+        </box>
+        <text color="secondary" size="xs" tabularNums>{item.score}/20</text>
+      </row>
+    {/each}
+  </box>
+  <caption>这是基于三道文字题的初步教学评估，不代表实际设计作品的综合能力。</caption>
+</box>
+
+## 一、逐题批改
+
+### 第一题：什么让一张设计作品好看？
+
+你的回答：
+
+> 我觉得最重要的是整体让人感觉是舒服的，色彩搭配合理，能一眼看得主体是什么。
+
+<badge color="success">评价：理解较好</badge>
+
+你提到了三个很重要的概念：
+
+- **舒服**：开始关注整体视觉体验。
+- **色彩搭配合理**：能够意识到色彩之间需要协调。
+- **主体清晰**：已经理解视觉信息应该有重点。
+
+尤其是最后一点，非常重要。
+
+不过，你说的「舒服」是一个主观感受，还不是具体的设计标准。
+
+例如：
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <AsyncImage query="minimalist quiet Japanese interior editorial architecture photography neutral beige soft light" aspectRatio="4:5"/>
+    <text weight="medium" size="sm">作品 A：安静、舒适</text>
+    <text color="secondary" size="xs">色彩柔和，视觉秩序稳定。</text>
+  </grid-item>
+  <grid-item>
+    <AsyncImage query="Swiss brutalist experimental typography poster high contrast red black bold graphic design" aspectRatio="4:5"/>
+    <text weight="medium" size="sm">作品 B：强烈、冲击</text>
+    <text color="secondary" size="xs">对比强烈，故意制造视觉张力。</text>
+  </grid-item>
+</grid>
+
+思考一下：
+
+作品 B 可能让你感觉不舒服，但它一定是差设计吗？
+
+不一定。
+
+因为有些设计本来就是为了制造紧张、刺激、冲击力。
+
+**需要修正的知识点：设计得好，不一定等于看起来舒服，而是视觉表达与设计目的相匹配。**
+
+### 第二题：为什么有些元素很多的作品显得廉价？
+
+你的回答：
+
+> 饱和度太高显得不真实，元素太多，不知道主体是什么，形成混乱。
+
+<badge color="success">评价：抓住了关键</badge>
+
+这道题是你回答得最好的一道。
+
+你已经发现两个问题：
+
+- 元素过多，容易产生视觉混乱。
+- 没有明确主体，观众不知道该看哪里。
+
+不过有个观点需要纠正：
+
+**高饱和度不等于廉价，元素多也不等于廉价。**
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <AsyncImage query="vibrant colorful Memphis design graphic poster professional geometric bold saturated colors" aspectRatio="4:5"/>
+    <text weight="medium" size="sm">高饱和度设计</text>
+    <text color="secondary" size="xs">可以活泼、鲜明，并且很有设计感。</text>
+  </grid-item>
+  <grid-item>
+    <AsyncImage query="maximalist editorial graphic design typography colorful layered poster professional visual hierarchy" aspectRatio="4:5"/>
+    <text weight="medium" size="sm">繁复主义设计</text>
+    <text color="secondary" size="xs">元素很多，但仍然可以有清晰的视觉秩序。</text>
+  </grid-item>
+</grid>
+
+真正的问题往往不是元素数量，而是**元素之间没有建立合理的关系**。
+
+例如，没有主次、缺少对比、布局混乱、色彩相互争夺注意力。
+
+### 第三题：为什么极简设计会显得高级？
+
+你的回答：
+
+> 元素越少，人容易从图片中获取主要信息，主体是什么，表达什么信息。
+
+<badge color="warning">评价：方向正确，但不够完整</badge>
+
+你的回答已经触及一个重要原则：减少干扰，让信息更容易被理解。
+
+但你目前还把「少」与「高级」联系得比较紧密。
+
+这里需要建立一个非常重要的认知：
+
+**极简不是简单地删除元素，而是让保留下来的每个元素都发挥作用。**
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <box background="#F1F0EC" theme="light" aspectRatio="4/3" radius="lg" align="center" justify="center" gap={1}>
+      <text color="#454545" size="sm">COFFEE</text>
+      <text color="#777777" size="3xs">GOOD COFFEE</text>
+    </box>
+    **只是元素少**
+
+    <text color="secondary" size="xs">信息简单，但缺少鲜明的视觉关系。</text>
+  </grid-item>
+  <grid-item>
+    <box background="#E7DFCF" theme="light" aspectRatio="4/3" radius="lg" padding={3} justify="between">
+      <row justify="between">
+        <text size="3xs" color="#514537">ROAST / 01</text>
+        <icon name="coffee" size="sm" color="#514537"/>
+      </row>
+      <box gap="0">
+        <title size="2xl" color="#473A2D">COFFEE.</title>
+        <row justify="between" align="end">
+          <text size="3xs" color="#514537">SLOW MORNINGS</text>
+          <text size="3xs" color="#514537">EST. 2026</text>
+        </row>
+      </box>
+    </box>
+    **有意识的极简**
+
+    <text color="secondary" size="xs">通过字号、对齐、留白建立视觉关系。</text>
+  </grid-item>
+</grid>
+
+这两种设计的元素都很少，但第二种更注重排版、比例、留白和视觉层次。
+
+因此，真正要学习的不是「尽量减少元素」，而是「如何合理组织元素」。
+
+---
+
+# 二、老师对你当前水平的判断
+
+你目前已经形成了一种初步的审美判断方式：
+
+<box border radius="lg" padding={3} gap={2}>
+  <row align="center" gap={2}>
+    <icon name="check-circle" color="success"/>
+    **已经初步掌握**
+  </row>
+  能够意识到色彩协调、主体清晰和信息简洁对设计的重要性。
+  <divider color="subtle"/>
+  <row align="center" gap={2}>
+    <icon name="alert-circle" color="warning"/>
+    **需要继续巩固**
+  </row>
+  尚未充分区分个人喜好与设计质量，也容易把高饱和度、复杂、极简等表面特征直接与设计好坏联系起来。
+  <divider color="subtle"/>
+  <row align="center" gap={2}>
+    <icon name="target" color="default"/>
+    **本次补强目标**
+  </row>
+  从「我觉得好不好看」，进步到「它为什么这样设计，这样设计是否有效」。
+</box>
+
+这也是我们第一课最重要的知识点。
+
+# 三、课堂补充：学习区分三个概念
+
+以后你评价一张图片时，先尝试从三个不同角度观察。
+
+<box gap={2}>
+  <row align="start" gap={3}>
+    <box background="surface-secondary" radius="lg" size="44px" align="center" justify="center">
+      <icon name="heart" size="lg"/>
+    </box>
+    <box flex="1" gap={1}>
+      **第一：我是否喜欢它？**
+
+      这是个人审美偏好。比如你喜欢低饱和度、极简风格。
+    </box>
+  </row>
+  <row align="start" gap={3}>
+    <box background="surface-secondary" radius="lg" size="44px" align="center" justify="center">
+      <icon name="eye" size="lg"/>
+    </box>
+    <box flex="1" gap={1}>
+      **第二：它的视觉组织是否合理？**
+
+      这是设计分析。比如主体是否突出、层级是否清楚、元素是否协调。
+    </box>
+  </row>
+  <row align="start" gap={3}>
+    <box background="surface-secondary" radius="lg" size="44px" align="center" justify="center">
+      <icon name="target" size="lg"/>
+    </box>
+    <box flex="1" gap={1}>
+      **第三：它是否实现了设计目的？**
+
+      这是设计效果判断。比如促销海报有没有吸引注意力，品牌海报有没有传递预期的气质。
+    </box>
+  </row>
+</box>
+
+你可以不喜欢某张设计作品，但仍然承认它的设计有效。
+
+这是从普通观众走向设计学习者的重要一步。
+
+---
+
+# 四、补充练习 01：判断设计是否有效
+
+这次先不要求你掌握专业术语，而是训练你区分个人偏好和设计目的。
+
+**情境：** 某个年轻潮流服装品牌要举办一场限时促销活动，目标是吸引年轻人注意，并传达热烈、活跃的活动气氛。
+
+下面是两个视觉方向。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <AsyncImage query="quiet luxury neutral beige minimalist fashion editorial campaign poster muted colors elegant whitespace" aspectRatio="4:5"/>
+    <box gap={1}>
+      **方案 A**
+      <text color="secondary" size="xs">低饱和、极简、安静、克制。</text>
+    </box>
+  </grid-item>
+  <grid-item>
+    <AsyncImage query="youth streetwear fashion sale graphic design poster bold saturated red yellow black dynamic typography energetic" aspectRatio="4:5"/>
+    <box gap={1}>
+      **方案 B**
+      <text color="secondary" size="xs">高对比、强烈、动感、活跃。</text>
+    </box>
+  </grid-item>
+</grid>
+
+{@body const [preference,setPreference]=DIL.useState("A")}
+{@body const [choice,setChoice]=DIL.useState("B")}
+{@body const [reason,setReason]=DIL.useState("")}
+{@body const [reflection,setReflection]=DIL.useState("")}
+<box border radius="xl" padding={3} gap={3}>
+  <box gap={2}>
+    **问题 1：从个人喜好来说，你更喜欢哪种风格？**
+    <radio-group direction="col" value={preference} onChange={setPreference}>
+      <radio value="A">方案 A</radio>
+      <radio value="B">方案 B</radio>
+    </radio-group>
+  </box>
+  <divider color="subtle"/>
+  <box gap={2}>
+    **问题 2：哪种方案更符合这次促销活动的目标？**
+    <radio-group direction="col" value={choice} onChange={setChoice}>
+      <radio value="A">方案 A</radio>
+      <radio value="B">方案 B</radio>
+    </radio-group>
+    <label>请解释你的判断理由</label>
+    <textarea rows={3} value={reason} onChange={setReason} placeholder="结合品牌受众和活动目的，说明为什么……"/>
+  </box>
+  <divider color="subtle"/>
+  <box gap={2}>
+    **问题 3：如果一张作品你不喜欢，但它很好地实现了宣传目的，你认为它算好设计吗？为什么？**
+    <textarea rows={3} value={reflection} onChange={setReflection} placeholder="我认为……因为……"/>
+  </box>
+  <button block disabled={!reason.trim()||!reflection.trim()} onClick={()=>GenUI.issueNewTurn("提交第一课补充练习01，请老师批改并判断我是否真正理解个人偏好、视觉组织和设计目的之间的区别。不要自动进入下一课。\n\n问题1：个人喜好："+preference+"\n问题2：更符合活动目的："+choice+"\n理由："+reason+"\n问题3："+reflection)}>
+    提交补充练习
+  </button>
+</box>
+
+完成后，我会重点检查你是否真正理解了**个人审美偏好与设计有效性的区别**。
+
+如果掌握了，我们就继续完成第一课的下一项训练；如果还没有，我会换一组案例带你练习。
+
+目前我们的学习进度保持在 **第一阶段 · 第一课：什么是设计审美？**
+
+不跳课，不赶进度。

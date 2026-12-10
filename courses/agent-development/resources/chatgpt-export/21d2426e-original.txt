@@ -1,0 +1,93 @@
+**Agent Harness 属于 Agent 核心运行架构与工程化层。** 在上一份学习路线中，它位于第三阶段的模块 18，但实际上它贯穿第二、第三、第四阶段。
+
+它不是单一功能，也不是某个特定框架，而是围绕 LLM 构建的一整套智能体运行机制。
+
+## 1. Harness 在 Agent 架构中的位置
+
+<box border radius="xl" padding={3} gap={2}>
+  <box background="surface-secondary" radius="md" padding={2} align="center">
+    **应用层（Application）**
+
+    <caption>Coding Agent、运维 Agent、Research Agent</caption>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box border={{size:2,color:"#5085cc"}} radius="lg" padding={3} gap={2}>
+    <title size="lg" textAlign="center" color="#5085cc">Agent Harness</title>
+    <caption textAlign="center">智能体运行与控制系统</caption>
+    <grid columns={2} gap={2}>
+      {#each ["Agent Loop 执行循环","Context 上下文管理","Memory 记忆管理","Planning 任务规划","Tool Calling 工具调用","Skills 技能管理","Workflow 流程编排","State 状态管理","Sandbox 沙箱隔离","Permission 权限控制","Recovery 故障恢复","Evaluation 执行评估"] as item}
+        <grid-item>
+          <box background="surface" border radius="md" padding={2} align="center">
+            <text size="sm">{item}</text>
+          </box>
+        </grid-item>
+      {/each}
+    </grid>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box background="surface-secondary" radius="md" padding={3} align="center">
+        **LLM 模型**
+        <caption>理解、推理、决策</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="surface-secondary" radius="md" padding={3} align="center">
+        **外部环境**
+        <caption>MCP、API、文件、终端</caption>
+      </box>
+    </grid-item>
+  </grid>
+</box>
+
+## 2. Harness Engineering 需要学习哪些内容
+
+| 子模块 | 学习内容 |
+|---|---|
+| Agent Loop | 执行循环、终止条件、反馈机制 |
+| Context Engineering | 上下文构建、压缩、裁剪、动态注入 |
+| Memory Engineering | 记忆存储、检索、更新 |
+| Tool Engineering | 工具注册、发现、选择、执行 |
+| Skill Engineering | 技能组织、按需加载、复用 |
+| Planning | 任务拆解、动态规划、重新规划 |
+| Orchestration | 流程编排、子 Agent 调度 |
+| Runtime | 执行环境、生命周期、资源管理 |
+| State Management | 状态持久化、Checkpoint、断点恢复 |
+| Security | 沙箱、权限、人工审批 |
+| Reliability | 重试、容错、异常恢复 |
+| Evaluation | 结果验证、执行轨迹评估 |
+| Observability | 日志、Tracing、成本监控 |
+
+## 3. 几个概念之间的关系
+
+| 概念 | 主要解决的问题 |
+|---|---|
+| Prompt Engineering | 如何让模型正确理解任务 |
+| Context Engineering | 如何让模型获得正确的信息 |
+| Harness Engineering | 如何让模型可靠地完成任务 |
+| Agent Framework | 如何利用现成组件快速构建 Agent |
+| Agent Application | 如何利用 Agent 解决实际业务问题 |
+
+例如 Claude Code、Codex 这类 Coding Agent，其能力不仅取决于底层模型，还取决于模型之外的 Harness 设计。
+
+## 4. 学习路线调整建议
+
+如果你的目标是深入掌握 Agent 开发，我建议将 **Harness Engineering 单独划分为一个核心学习阶段**，而不是放在框架与生态下面。
+
+调整后的学习顺序：
+
+1. 编程与 LLM 基础
+2. Prompt Engineering
+3. Context Engineering
+4. Agent 核心原理
+5. **Harness Engineering**
+6. Agent Framework
+7. MCP、Skills、A2A
+8. Multi-Agent
+9. 生产级工程化
+10. 综合项目实战
+
+先学习如何自己设计和实现 Harness，再学习如何使用现成框架。
+
+**Harness Engineering 是 Agent 开发的核心知识体系之一，而不是一个可有可无的进阶知识点。**

@@ -1,0 +1,491 @@
+我认真看完了你的第一课综合考核。这次我特意将你的答案与最初的课堂作业进行了对比。
+
+你的进步主要体现在：**已经能够独立观察画面中的具体视觉元素，并结合现实生活经验解释视觉感受的来源。**
+
+尤其是第三题，你没有依赖我的提示，就主动分析了色彩、光线、材质、形状、主体位置和空间关系。
+
+不过，你目前还存在两个需要纠正的认知问题：
+
+- 容易将视觉联想直接等同于产品的实际属性。
+- 容易将视觉风格直接等同于产品的价值和设计质量。
+
+下面进行正式考核批改。
+
+# 一、第一课综合考核成绩
+
+<box border radius="xl" padding={4} gap={3}>
+  <caption>考核编号：01-01-FINAL</caption>
+  <title size="lg">第一课 · 什么是设计审美</title>
+  <row align="center" justify="between">
+    <row align="baseline" gap={1}>
+      <title size="2xl" tabularNums>85</title>
+      <text color="secondary">/ 100</text>
+    </row>
+    <badge color="success">考核通过</badge>
+  </row>
+  {#each [{name:"理解设计目的",s:12,m:15},{name:"识别视觉感受",s:13,m:15},{name:"准确观察视觉特征",s:23,m:25},{name:"解释视觉特征与感受的关系",s:26,m:30},{name:"综合设计判断",s:11,m:15}] as x}
+    <box gap={1}>
+      <row align="center" justify="between">
+        <text size="sm">{x.name}</text>
+        <text size="sm" color="secondary" tabularNums>{x.s}/{x.m}</text>
+      </row>
+      <box background="surface-tertiary" height="7px" radius="full" clip>
+        <box background="#388D73" height="7px" width={`${100*x.s/x.m}%`} radius="full"/>
+      </box>
+    </box>
+  {/each}
+  <divider/>
+  <row justify="between">
+    <text size="sm">总分要求：80 分</text>
+    <text color="success" weight="medium" size="sm">85 分 · 达标</text>
+  </row>
+  <row justify="between">
+    <text size="sm">核心能力要求：42/55 分</text>
+    <text color="success" weight="medium" size="sm">49/55 分 · 达标</text>
+  </row>
+  <caption>根据你的文字作答及其中描述的画面特征进行教学评分，不代表实际商业设计的专业评级。</caption>
+</box>
+
+# 二、逐题批改
+
+## 问题一：设计目的
+
+<text color="secondary" size="sm">得分：12 / 15</text>
+
+你的回答：
+
+> 要向消费者传达这款护肤产品是绿色天然无害，给消费者一种放心使用的想法。
+
+你准确理解了品牌希望建立消费者信任的目的。
+
+但这里有一个词需要特别注意：**无害。**
+
+绿色、植物、自然光等视觉元素，可以让消费者产生天然、健康、温和的联想，但不能证明产品确实无害。
+
+这是视觉印象与客观事实之间的区别。
+
+| 视觉可以表达 | 视觉不能单独证明 |
+|---|---|
+| 自然感 | 成分确实天然 |
+| 温和感 | 不会刺激皮肤 |
+| 安全感 | 产品绝对安全 |
+| 品质感 | 产品实际质量优秀 |
+
+另外，你遗漏了题目中品牌希望传递的品质感。
+
+### 老师的参考答案
+
+> 这张宣传图希望向消费者传递自然、温和的护肤理念，同时塑造值得信赖、具有品质感的品牌形象，降低消费者对产品使用的顾虑，并建立对产品的初步好感。
+
+这里的重点是「塑造印象」，而不是「证明产品属性」。
+
+---
+
+## 问题二：视觉感受
+
+<text color="secondary" size="sm">得分：13 / 15</text>
+
+你的回答：
+
+> 柔和、天然、温暖、沉稳、平价。
+
+前四个词都比较合理。
+
+第五个词「平价」值得我们单独讨论。
+
+我不会因为你认为它平价，就否定你的个人感受。但是，「平价」已经包含了对产品价格定位的推测，而不完全是纯粹的视觉感受。
+
+我们来看一组参考案例。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <AsyncImage query="affordable natural botanical skincare green white packaging product advertisement simple leaves" aspectRatio="4:5"/>
+    **大众自然护肤品牌方向**
+    <caption>自然、亲切、清新</caption>
+  </grid-item>
+  <grid-item>
+    <AsyncImage query="luxury high end botanical skincare sage green packaging limestone linen leaves sophisticated soft sunlight editorial campaign" aspectRatio="4:5"/>
+    **高端自然护肤品牌方向**
+    <caption>自然、克制、精致</caption>
+  </grid-item>
+</grid>
+
+这两种设计方向都可以使用米白色、绿色和植物元素，但它们可以塑造不同的品牌定位。
+
+这些参考图仅用于说明视觉语言的可能性，并非对实际产品价格的判断。
+
+因此，我建议你尝试将「平价」进一步拆解：
+
+你真正感受到的，究竟是亲切、朴素、日常、不张扬，还是材质粗糙、缺乏精致感？
+
+这些词背后的含义是不同的。
+
+### 老师的参考答案
+
+> 自然、柔和、宁静、清新、亲和。
+
+你不需要与我的答案一致，但要尽量使用准确的词汇描述视觉感受。
+
+---
+
+## 问题三：视觉分析
+
+<text color="secondary" size="sm">得分：49 / 55</text>
+
+**这是本次考核最重要的一题，也是你进步最大的一题。**
+
+### ① 柔和感分析
+
+你的回答：
+
+> 画面采用柔和白光，背景元素的弯曲、褶皱、像是柔软的白布。
+
+评价：优秀。
+
+你不再只从颜色出发，而是同时关注了光线、形状和材质。
+
+<row align="start" gap={3}>
+  <AsyncImage query="soft ivory linen fabric folds diffused natural sunlight delicate shadows photography" aspectRatio="1:1" maxWidth="136px"/>
+  <box flex="1" gap={1}>
+    **你的分析逻辑**
+
+    柔和的光线、自然弯曲的褶皱 → 联想到柔软的织物 → 产生柔和感。
+  </box>
+</row>
+
+这已经是完整的视觉分析过程。
+
+### ② 自然感分析
+
+你的回答：
+
+> 瓶身主题采用绿色，搭配绿叶，让人将瓶身的绿色与自然绿叶的绿色关联，绿叶代表天然、无害。
+
+评价：视觉关联分析优秀，但结论需要修正。
+
+<row align="start" gap={3}>
+  <AsyncImage query="sage green skincare cosmetic bottle matching natural green botanical leaves minimalist product photography" aspectRatio="1:1" maxWidth="136px"/>
+  <box flex="1" gap={1}>
+    **你的分析逻辑**
+
+    绿色瓶身与绿叶形成色彩呼应，使产品与植物、自然环境建立视觉联系。
+  </box>
+</row>
+
+我特别认可你发现了瓶身绿色与植物绿色之间的联系。
+
+你开始观察不同元素之间的关系，而不只是孤立地分析某个元素。
+
+不过，绿叶能够唤起天然、温和的联想，但不代表无害。自然界中也存在具有毒性或刺激性的植物。
+
+### ③ 温暖感分析
+
+你的回答：
+
+> 前景阳光落在石板上，映出叶子的阴影，背后阳光打在白布上形成阴影，且光线不强烈，透出温暖柔和。
+
+评价：优秀。
+
+<row align="start" gap={3}>
+  <AsyncImage query="gentle warm morning sunlight botanical leaf shadows on beige linen and natural limestone still life photography" aspectRatio="1:1" maxWidth="136px"/>
+  <box flex="1" gap={1}>
+    **你的观察涉及多个空间区域**
+
+    前景石板、植物投影、背景白布以及整体光线。
+  </box>
+</row>
+
+你已经开始关注光线与画面中不同物体之间的关系。
+
+相比之前只说「红黄色彩搭配」，这次的观察具体了很多。
+
+需要注意的是，光线不强烈主要有助于解释柔和感；温暖感则更多地与光线的色调、周围环境以及阳光带来的生活经验有关。
+
+### ④ 沉稳感分析
+
+你的回答：
+
+> 瓶子以垂直正中摆放在平整的小石板上，给人平稳感觉。
+
+评价：优秀。
+
+<svg viewBox="0 0 320 190" width="100%">
+  <rect width="320" height="190" rx="5" fill="#E9E5D8"/>
+  <rect x="64" y="150" width="192" height="20" rx="2" fill="#C9C3B1"/>
+  <path d="M64 150 L88 141 H235 L256 150Z" fill="#DCD5C6"/>
+  <rect x="139" y="27" width="42" height="27" rx="3" fill="#BEC4AC"/>
+  <rect x="126" y="54" width="68" height="87" rx="7" fill="#839476"/>
+  <rect x="137" y="80" width="46" height="35" rx="1" fill="#E3E6D9"/>
+  <path d="M160 8 V181" stroke="#525D47" strokeWidth="1" strokeDasharray="5 4" opacity=".65"/>
+  <path d="M64 171 H256" stroke="#525D47" strokeWidth="2"/>
+  <g fontSize="11" fill="#525D47">
+    <text x="178" y="18">垂直中轴</text>
+    <text x="160" y="184" textAnchor="middle">水平支撑</text>
+    <text x="64" y="83" textAnchor="middle">左侧空间</text>
+    <text x="256" y="83" textAnchor="middle">右侧空间</text>
+  </g>
+</svg>
+<caption>根据你的文字描述绘制的构图教学示意图。</caption>
+
+这道题证明了你能够将之前香水实验中学到的知识，迁移到一个新的设计场景。
+
+这是我非常看重的能力。
+
+你不是简单记住了香水瓶垂直摆放会显得沉稳，而是能够在新的护肤产品图片中主动发现相似的视觉关系。
+
+**能够迁移知识，才是真正开始掌握知识。**
+
+### ⑤ 平价感分析
+
+你的回答：
+
+> 色彩搭配是米白色、绿色，接地气，绿叶是非常平常之物，不会跟奢侈进行关联。
+
+评价：分析逻辑完整，但判断依据存在局限。
+
+这与上一次实验中，你认为银色相比金色有掉价感，是相似的认知问题。
+
+我发现你目前容易建立这样的联系：
+
+| 视觉元素 | 你倾向产生的联想 |
+|---|---|
+| 黄金、黑金色 | 高贵、高端 |
+| 银色、灰色 | 价值降低 |
+| 米白色、绿色 | 接地气、平价 |
+| 普通自然物品 | 非奢侈 |
+
+这些联想并不是完全错误，但不能作为固定的设计判断规律。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <AsyncImage query="luxury aesthetic still life product photography ordinary smooth stones on linen sculptural arrangement soft daylight" aspectRatio="4:5"/>
+    **普通的石头与织物**
+    <caption>也可以呈现精致、艺术化的视觉效果。</caption>
+  </grid-item>
+  <grid-item>
+    <AsyncImage query="high end botanical cosmetics luxury advertising campaign green leaves cream background elegant glass bottle natural materials" aspectRatio="4:5"/>
+    **常见的绿叶与植物**
+    <caption>也可以成为高端品牌的视觉语言。</caption>
+  </grid-item>
+</grid>
+
+**物品本身的价值，不等于它在设计中能够产生的视觉价值。**
+
+这是你现阶段需要记住的一个重要原则。
+
+---
+
+## 问题四：综合评价
+
+<text color="secondary" size="sm">得分：11 / 15</text>
+
+你的回答：
+
+> 没有达到宣传目的，最主要宣传图上没有文字传递产品信息，瓶身标签空白，无法得知这是什么产品，按照瓶身的一贯设计，消费者可能知道这是护肤品，但不知道使用场景和功效。
+
+这个回答让我比较欣赏的一点是，你没有因为图片看起来漂亮，就直接认定它是一张优秀的宣传图。
+
+你能够主动发现信息传达方面的不足。
+
+但是，你的最终结论有些绝对。
+
+### 一张图片可能完成了部分设计目的
+
+我们需要将题目中的宣传目的拆开评价。
+
+| 设计目标 | 根据你的描述进行判断 |
+|---|---|
+| 传递自然理念 | 基本达到 |
+| 传递温和感 | 基本达到 |
+| 塑造品质感 | 有一定表现空间 |
+| 建立信任感 | 可以建立初步印象，但不足以证明产品可信 |
+| 明确产品身份 | 信息不足 |
+| 传递使用方式与功效 | 信息不足 |
+
+因此，更合理的结论不是「完全达到了」或者「完全没有达到」，而是：
+
+**品牌气质表达比较成功，但产品信息传达不够完整。**
+
+另外，我们还需要考虑图片的使用场景。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <AsyncImage query="luxury natural skincare brand campaign hero image botanical product photography minimal no text elegant green cream" aspectRatio="4:5"/>
+    **品牌氛围宣传图**
+
+    主要建立品牌印象和视觉气质，不一定需要包含大量产品信息。
+  </grid-item>
+  <grid-item>
+    <AsyncImage query="natural skincare moisturizer ecommerce product advertisement poster typography product benefits ingredients information green cream design" aspectRatio="4:5"/>
+    **产品销售宣传图**
+
+    通常需要明确产品名称、核心卖点及必要的产品信息。
+  </grid-item>
+</grid>
+
+同一张图片，在不同使用场景下，可能得到不同的设计评价。
+
+### 老师的参考答案
+
+> 我认为这张图片在视觉气质方面基本符合品牌的宣传目的。绿色瓶身、自然植物、柔和光线和织物材质共同营造了自然、温和、亲切的视觉感受。
+>
+> 但如果作为独立的产品推广海报，图片的信息传达仍然存在不足。瓶身标签和画面文字没有清楚说明产品名称、类别和核心卖点，消费者可能无法准确理解产品用途。
+>
+> 因此，如果用于品牌氛围展示，它具有一定的合理性；如果用于独立的产品销售宣传，则需要补充必要的信息。
+
+你已经能够发现问题，下一步需要提升的是判断问题的全面性和严谨性。
+
+---
+
+# 三、老师对你第一课学习情况的总结
+
+我们回顾整个学习过程。
+
+<box border radius="lg" padding={3} gap={3}>
+  <title size="lg">第一课学习成绩记录</title>
+  <Chart content={{"chartType":"line","xKey":"name","series":[{"dataKey":"score","label":"练习成绩","axisLabel":"分"}],"yAxisMin":60,"yAxisMax":100,"data":[{"name":"课堂作业","score":76},{"name":"补充练习","score":88},{"name":"视觉证据","score":78},{"name":"对比实验","score":87},{"name":"综合考核","score":85}]}}/>
+  <caption>不同练习的考察重点有所不同，分数不能直接等同于能力升降。</caption>
+</box>
+
+比起成绩，我更加关注你的思维方式发生了什么变化。
+
+| 能力 | 学习前 | 现在 |
+|---|---|---|
+| 审美判断 | 舒服就是好看 | 开始结合设计目的 |
+| 视觉感知 | 好看、高级 | 能描述具体视觉气质 |
+| 视觉观察 | 主体、颜色 | 光影、材质、形状、位置 |
+| 分析能力 | 罗列视觉元素 | 能解释视觉感受的来源 |
+| 综合评价 | 依靠个人感受 | 开始考虑信息传达 |
+| 知识迁移 | 尚未验证 | 已能运用于新案例 |
+
+## 你目前最大的两个薄弱点
+
+**第一，容易给视觉元素贴上固定标签。**
+
+例如，绿色代表天然无害，金色代表高端，银色代表掉价，普通植物代表平价。
+
+以后要提醒自己：视觉元素的含义会随着组合关系、使用场景和表达方式发生变化。
+
+**第二，综合评价容易走向二元判断。**
+
+例如，因为宣传图缺少产品信息，就认为它完全没有达到宣传目的。
+
+以后要尝试分别评价一个作品做得好的部分和不足的部分，而不是急于给出整体的好坏结论。
+
+这两个问题会在后续课程中持续训练，不需要现在提前深入学习其他模块。
+
+---
+
+# 四、第一课知识总结
+
+这一课结束后，我希望你真正记住以下五条原则，而不是背诵我的参考答案。
+
+<box border radius="lg" padding={3} gap={3}>
+  <row align="start" gap={3}>
+    <title size="xl" color="secondary">01</title>
+    <box flex="1" gap={1}>
+      **个人喜好不等于设计质量。**
+
+      不喜欢的作品，也可能具有优秀的设计表达。
+    </box>
+  </row>
+  <divider/>
+  <row align="start" gap={3}>
+    <title size="xl" color="secondary">02</title>
+    <box flex="1" gap={1}>
+      **评价设计必须结合设计目的。**
+
+      不脱离受众、场景和需求谈好坏。
+    </box>
+  </row>
+  <divider/>
+  <row align="start" gap={3}>
+    <title size="xl" color="secondary">03</title>
+    <box flex="1" gap={1}>
+      **视觉感受需要具体的视觉证据。**
+
+      不仅要说出感受，还要解释感受从何而来。
+    </box>
+  </row>
+  <divider/>
+  <row align="start" gap={3}>
+    <title size="xl" color="secondary">04</title>
+    <box flex="1" gap={1}>
+      **视觉元素没有固定的价值等级。**
+
+      复杂不等于廉价，极简不等于高级，金色也不一定比银色更有品质感。
+    </box>
+  </row>
+  <divider/>
+  <row align="start" gap={3}>
+    <title size="xl" color="secondary">05</title>
+    <box flex="1" gap={1}>
+      **区分观察、联想和事实。**
+
+      绿色可以让人联想到自然，但不能证明产品天然无害。
+    </box>
+  </row>
+</box>
+
+# 五、最终教学决定
+
+<box border radius="xl" padding={3} gap={3}>
+  <row align="center" gap={2}>
+    <icon name="graduation-cap" size="3xl" color="success"/>
+    <box flex="1" gap={1}>
+      <title size="xl">第一课正式结课</title>
+      <text color="success" weight="medium">综合考核：85 分 · 准予晋级</text>
+    </box>
+  </row>
+  <divider/>
+  {#each ["区分个人偏好与设计质量","理解设计目的","识别与描述视觉感受","寻找具体视觉证据","解释视觉证据与感受的关系","独立完成综合设计分析"] as item}
+    <row align="center" gap={2}>
+      <icon name="check-circle" color="success"/>
+      <text size="sm">{item}</text>
+      <spacer/>
+      <caption>达标</caption>
+    </row>
+  {/each}
+  <divider/>
+  <row justify="between">
+    **第一课学习进度**
+    **6 / 6**
+  </row>
+  <box height="8px" background="#368D70" radius="full"/>
+</box>
+
+## 下一课课程预告
+
+<box border radius="lg" padding={3} gap={2}>
+  <caption>第一阶段 · 第二课 · 01-02</caption>
+  <title size="lg">视觉层级与视觉注意力</title>
+  <svg viewBox="0 0 320 142" width="100%">
+    <rect width="154" height="142" rx="4" fill="#EAE7DF"/>
+    <rect x="166" width="154" height="142" rx="4" fill="#EAE7DF"/>
+    <g fill="#423E36" fontSize="16" fontWeight="bold" textAnchor="middle">
+      <text x="77" y="35">COFFEE</text>
+      <text x="77" y="60">FRESH</text>
+      <text x="77" y="85">DAILY</text>
+      <text x="77" y="110">SINCE 2020</text>
+    </g>
+    <g fill="#423E36" textAnchor="start">
+      <text x="179" y="22" fontSize="7" letterSpacing="2">FRESH / DAILY</text>
+      <text x="177" y="69" fontSize="32" fontWeight="bold" letterSpacing="-1.5">COFFEE</text>
+      <path d="M180 82 H305" stroke="#423E36" strokeWidth=".7"/>
+      <text x="180" y="98" fontSize="10">Good mornings</text>
+      <text x="180" y="110" fontSize="10">start here.</text>
+      <text x="180" y="130" fontSize="7" letterSpacing="1">SINCE 2020</text>
+    </g>
+  </svg>
+  <text size="sm" color="secondary">为什么有的图片让人一眼就知道应该看哪里，而有的图片却需要花很长时间才能理解？</text>
+  **下一课学习目标：** 理解设计师如何引导观众的视线，以及如何建立画面的信息主次关系。
+  <caption>课程状态：待开始</caption>
+</box>
+
+今天不自动进入第二课。
+
+第一课我们花了多次练习，解决的其实是一个基础却非常重要的问题：如何从普通观众的感性欣赏，转变为设计学习者的理性分析。
+
+这个基础你已经基本建立起来了。
+
+等你准备好，告诉我 **「老师，开始第二课」**，我们再正式上课。

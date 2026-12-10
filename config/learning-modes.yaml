@@ -1,0 +1,27 @@
+modes:
+  mastery:
+    name: 掌握式学习
+    workflow: workflows/mastery-learning.md
+    assignment_required: true
+    assessment_required: true
+    grading_enabled: true
+    advancement_gate: true
+    remedial_enabled: true
+    reveal_answer_before_submission: false
+  casual:
+    name: 兴趣学习
+    state_id: interest
+    workflow: workflows/casual-learning.md
+    assignment_required: false
+    assessment_required: false
+    grading_enabled: false
+    advancement_gate: false
+    remedial_enabled: false
+    reveal_answer_before_submission: true
+  project_based:
+    name: 项目实战学习
+    state_id: project
+    workflow: workflows/project-based-learning.md
+    grading_enabled: configurable
+    assessment_type: project_outcome
+    advancement_gate: configurable

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>交互式音高钢琴</title>
+<style>body{max-width:52rem;margin:2rem auto;padding:0 1rem;font:16px/1.65 system-ui;color:#192338;background:#fafaf7} label{display:block;margin:.75rem 0} button,select,input{font:inherit} output{font-weight:700} aside{border-left:3px solid #60847b;padding-left:.65rem;color:#43564e}</style>
+<h1>交互式音高钢琴</h1><aside>从导出包的 AppBlock 提取原 HTML 与 JavaScript，在本页离线运行。音频需在浏览器中点击播放。</aside>
+
+    <div style="font-family:inherit">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px">
+        <div><div style="font-size:12px;opacity:.65">当前音符</div><div id="nt" style="font-size:28px;font-weight:600">C4</div></div>
+        <div style="text-align:right"><div style="font-size:12px;opacity:.65">基频</div><div id="hz" style="font-size:22px;font-weight:500">261.63 Hz</div></div>
+      </div>
+      <div id="keys" style="position:relative;height:150px;user-select:none;touch-action:manipulation"></div>
+      <div style="display:flex;justify-content:space-around;font-size:11px;opacity:.7;margin-top:8px"><span>第2组</span><span>第3组</span><span>第4组</span><span>第5组</span></div>
+    </div>
+    <script>
+    const root=document.getElementById('keys'),names=['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B'];let ctx,active;
+    const white=[];for(let m=36;m<=84;m++){if(!names[m%12].includes('♯'))white.push(m);}
+    const w=100/white.length;
+    function play(m,el){let f=440*2**((m-69)/12);document.getElementById('nt').textContent=names[m%12]+(Math.floor(m/12)-1);document.getElementById('hz').textContent=f.toFixed(2)+' Hz';if(active)active.style.boxShadow='none';active=el;el.style.boxShadow='inset 0 -7px #60A697';try{ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();ctx.resume();let t=ctx.currentTime;[1,2,3].forEach((h,i)=>{let o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=f*h;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.12/(h*h),t+.015);g.gain.exponentialRampToValueAtTime(.0001,t+1.3-i*.2);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+1.4);});}catch(e){}}
+    white.forEach((m,i)=>{let b=document.createElement('button');b.style.cssText=`position:absolute;left:${i*w}%;width:${w}%;height:100%;border:1px solid #aaa;border-radius:0 0 3px 3px;background:${m===60?'#d6ebe4':'#fafafa'};color:#333;padding:0;cursor:pointer;display:flex;align-items:flex-end;justify-content:center;font-size:9px;padding-bottom:8px`;b.textContent=m%12===0?'C'+(Math.floor(m/12)-1):'';b.setAttribute('aria-label',names[m%12]+(Math.floor(m/12)-1));b.onclick=()=>play(m,b);root.appendChild(b);if(names[(m+1)%12].includes('♯')&&m<84){let k=document.createElement('button');k.style.cssText=`position:absolute;z-index:2;left:${(i+1)*w-w*.31}%;width:${w*.62}%;height:61%;background:#282828;border:1px solid #111;border-radius:0 0 3px 3px;cursor:pointer;padding:0`;k.setAttribute('aria-label',names[(m+1)%12]+(Math.floor((m+1)/12)-1));k.onclick=()=>play(m+1,k);root.appendChild(k);}});
+    </script>
+  
+</html>

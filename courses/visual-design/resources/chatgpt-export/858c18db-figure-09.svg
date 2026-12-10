@@ -1,0 +1,12 @@
+<svg viewBox="0 0 160 210" width="100%" xmlns="http://www.w3.org/2000/svg" color="#192338">
+      <rect width="160" height="210" rx="3" fill="#EEE8DA" />
+      <text x="80" y="22" text-anchor="middle" font-size="10" fill="#554338">晨光咖啡</text>
+      <text x="80" y="67" text-anchor="middle" font-size="26" font-weight="bold" fill="#554338">美好生活</text>
+      <text x="80" y="94" text-anchor="middle" font-size="21" font-weight="bold" fill="#554338">从咖啡开始</text>
+      <ellipse cx="75" cy="157" rx="32" ry="5" fill="#C5B7A3" />
+      <rect x="48" y="116" width="54" height="39" rx="8" fill="#92765D" />
+      <path d="M102 122 C124 116 124 147 102 145" stroke="#92765D" stroke-width="6" fill="none" />
+      <ellipse cx="75" cy="117" rx="26" ry="5" fill="#5C4030" />
+      <text x="80" y="181" text-anchor="middle" font-size="10" fill="#554338">全场咖啡五折</text>
+      <text x="80" y="197" text-anchor="middle" font-size="8" fill="#554338">仅限本周末</text>
+    </svg>

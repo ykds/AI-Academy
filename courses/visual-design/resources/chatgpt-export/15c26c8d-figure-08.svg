@@ -1,0 +1,13 @@
+<svg viewBox="0 0 170 230" width="100%" xmlns="http://www.w3.org/2000/svg" color="#192338">
+      <rect width="170" height="230" rx="4" fill="#F4EBDC" />
+      <text x="16" y="25" font-size="10" fill="#52443C" letter-spacing="2">晨光咖啡</text>
+      <path d="M140 13 L145 24 L157 27 L147 35 L149 47 L140 41 L130 47 L132 35 L123 27 L135 24Z" fill="#D94333" />
+      <g fill="#52443C">
+        <text x="16" y="64" font-size="16" font-weight="bold">全场咖啡</text>
+        <text x="10" y="142" font-size="82" fill="#D94333" font-weight="bold">5</text>
+        <text x="65" y="142" font-size="40" fill="#D94333" font-weight="bold">折</text>
+        <path d="M16 165 H154" stroke="#52443C" opacity=".4" />
+        <text x="16" y="188" font-size="12">12月1日—3日</text>
+        <text x="16" y="211" font-size="9">限时优惠 · 欢迎光临</text>
+      </g>
+    </svg>

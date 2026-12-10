@@ -1,0 +1,373 @@
+这次作业相比上一次有一个明显的进步：**你开始主动观察颜色、形状、字体和产品的呈现方式，而不仅仅是关注画面中的主体是什么。**
+
+尤其是第三题，你已经能够从多个视觉特征出发解释一种感受。
+
+不过，三个问题的回答质量存在一定差异。我们逐题分析。
+
+# 一、课堂作业批改
+
+<box border radius="lg" padding={3} gap={2}>
+  <caption>课程 01-01 · 引导式练习第二步 · 补充训练</caption>
+  <title size="xl">视觉证据与感受分析</title>
+  <row align="center" justify="between">
+    <title size="2xl" tabularNums>78 / 100</title>
+    <badge color="warning">继续巩固</badge>
+  </row>
+  {#each [{name:"视觉观察准确性",s:26,m:30},{name:"视觉描述具体性",s:22,m:25},{name:"感受与证据的关联",s:18,m:25},{name:"分析逻辑完整性",s:12,m:20}] as x}
+    <box gap={1}>
+      <row justify="between" align="center">
+        <text size="sm">{x.name}</text>
+        <text size="sm" color="secondary" tabularNums>{x.s}/{x.m}</text>
+      </row>
+      <box height="6px" background="surface-tertiary" radius="full" clip>
+        <box height="6px" background={x.s/x.m>=.8?"#369578":"#CB994A"} width={`${x.s/x.m*100}%`} radius="full"/>
+      </box>
+    </box>
+  {/each}
+  <caption>本次为专项能力评估，不计入阶段正式成绩。</caption>
+</box>
+
+## 问题一：哪些视觉元素让你感受到高贵？为什么？
+
+你的回答：
+
+> 黑色背景搭配金色字体和瓶身设计。
+
+**评价：观察准确，但没有完成原因分析。**
+
+你已经找到了正确的视觉证据，不过你只回答了「哪些元素」，没有回答「为什么」。
+
+我们通过一个对比来理解。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <svg viewBox="0 0 180 190" width="100%">
+      <rect width="180" height="190" rx="4" fill="#171717"/>
+      <rect x="71" y="50" width="38" height="27" rx="2" fill="#C7A46A"/>
+      <rect x="53" y="77" width="74" height="80" rx="4" fill="#B08D52"/>
+      <rect x="66" y="101" width="48" height="30" fill="#22201C"/>
+      <text x="90" y="119" textAnchor="middle" fill="#D5BD88" fontSize="9" letterSpacing="2" fontFamily="Georgia">NOIR</text>
+      <text x="90" y="25" textAnchor="middle" fill="#D5BD88" fontSize="13" letterSpacing="3" fontFamily="Georgia">ÉLÉGANCE</text>
+    </svg>
+    **方案 A**
+
+    <caption>黑色与柔和金色</caption>
+  </grid-item>
+  <grid-item>
+    <svg viewBox="0 0 180 190" width="100%">
+      <rect width="180" height="190" rx="4" fill="#171717"/>
+      <rect x="71" y="50" width="38" height="27" rx="2" fill="#FFE000"/>
+      <rect x="53" y="77" width="74" height="80" rx="4" fill="#FFE000"/>
+      <rect x="66" y="101" width="48" height="30" fill="#22201C"/>
+      <text x="90" y="119" textAnchor="middle" fill="#FFE000" fontSize="9" letterSpacing="2" fontFamily="Georgia">NOIR</text>
+      <text x="90" y="25" textAnchor="middle" fill="#FFE000" fontSize="13" letterSpacing="3" fontFamily="Georgia">ÉLÉGANCE</text>
+    </svg>
+    **方案 B**
+
+    <caption>黑色与鲜亮黄色</caption>
+  </grid-item>
+</grid>
+
+两张图的构图、文字和瓶身形状完全相同，仅改变了颜色。
+
+方案 A 的颜色更接近黄金、黄铜等金属的色泽，因此更容易让人联想到珠宝、贵重物品和精致工艺。
+
+方案 B 的黄色更加鲜亮醒目，带来的视觉感受有所不同。
+
+### 老师的参考答案
+
+> 画面以黑色为背景，搭配柔和的金色字体和具有金属光泽的瓶身。金色让我联想到黄金、珠宝等贵重物品，而黑色背景减少了其他色彩的干扰，使金色更加突出，从而产生高贵、精致的视觉感受。
+
+对比一下我们的答案：
+
+| 分析步骤 | 你的回答 | 老师的回答 |
+|---|---|---|
+| 观察 | 黑色、金色 | 黑色、柔和的金色、金属光泽 |
+| 联想 | 未说明 | 黄金、珠宝、贵重物品 |
+| 感受 | 未说明 | 高贵、精致 |
+
+你的观察没有问题，主要是缺少后面的解释过程。
+
+---
+
+## 问题二：哪些视觉元素让你感受到神秘？为什么？
+
+你的回答：
+
+> 香水瓶身外观用平面简单设计，隐藏真实产品原样。
+
+**评价：有独立思考，但视觉证据不够充分。**
+
+你注意到了一个很有意思的方向：当画面没有完整呈现某些细节时，可能会产生神秘感和探索欲。
+
+这个分析思路是有价值的。
+
+但是，原图是我制作的简化教学示意图，瓶身采用平面绘制本身并不能说明设计师有意隐藏产品的真实外观。这一点需要区分。
+
+我们可以通过另一组对比来理解神秘感。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <svg viewBox="0 0 180 210" width="100%">
+      <rect width="180" height="210" rx="4" fill="#E9E4DA"/>
+      <ellipse cx="90" cy="180" rx="46" ry="7" fill="#C9BFAE"/>
+      <rect x="70" y="45" width="40" height="30" rx="2" fill="#BB9A61"/>
+      <rect x="53" y="75" width="74" height="104" rx="4" fill="#B08D52" stroke="#D7BA83"/>
+      <rect x="61" y="82" width="5" height="90" fill="#E4C992" opacity=".7"/>
+      <rect x="67" y="108" width="46" height="38" fill="#29251F"/>
+      <text x="90" y="130" textAnchor="middle" fontSize="10" fill="#D9BD88" fontFamily="Georgia" letterSpacing="2">NOIR</text>
+    </svg>
+    **方案 A**
+
+    <caption>明亮、清晰、细节完整</caption>
+  </grid-item>
+  <grid-item>
+    <svg viewBox="0 0 180 210" width="100%">
+      <defs>
+        <linearGradient id="mysteryBottle">
+          <stop offset="0%" stopColor="#96713B"/>
+          <stop offset="40%" stopColor="#554026"/>
+          <stop offset="100%" stopColor="#151411"/>
+        </linearGradient>
+      </defs>
+      <rect width="180" height="210" rx="4" fill="#11110F"/>
+      <ellipse cx="90" cy="180" rx="46" ry="7" fill="#080807"/>
+      <rect x="70" y="45" width="40" height="30" rx="2" fill="url(#mysteryBottle)"/>
+      <rect x="53" y="75" width="74" height="104" rx="4" fill="url(#mysteryBottle)"/>
+      <path d="M56 81 V173" stroke="#C6A166" strokeWidth="2" opacity=".8"/>
+      <rect x="67" y="108" width="46" height="38" fill="#1B1915"/>
+      <text x="90" y="130" textAnchor="middle" fontSize="10" fill="#947E54" fontFamily="Georgia" letterSpacing="2">NOIR</text>
+    </svg>
+    **方案 B**
+
+    <caption>昏暗、部分细节融入阴影</caption>
+  </grid-item>
+</grid>
+
+同样一款香水，为什么右边更容易让人感受到神秘？
+
+因为右边没有让我们清晰地看到所有细节，部分瓶身融入黑暗之中，画面更容易让人联想到夜晚和未知事物。
+
+### 老师的参考答案
+
+> 画面采用大面积深色背景，瓶身部分区域较暗，只有少量金色高光突出轮廓。这种明暗关系让我联想到夜晚、未知的空间以及没有完全显露的事物，从而产生神秘感。
+
+你的思考方向其实与我的答案有相似之处，都是关注信息没有被完全展示。
+
+但我的分析建立在更具体的视觉证据上：背景明暗、瓶身阴影、局部高光。
+
+**不要急于推测设计师的意图，先准确描述自己看到了什么。**
+
+---
+
+## 问题三：哪些视觉元素让你感受到沉稳？为什么？
+
+你的回答：
+
+> 颜色饱和度相对低，只有黑、金两种，视觉冲击不强，图形设计采用圆角，柔和。
+
+**评价：本次回答最好的一题。**
+
+你已经能够从四个方面进行观察：
+
+- 色彩的饱和程度。
+- 色彩的数量。
+- 整体视觉冲击力。
+- 图形边缘的形状。
+
+特别是「视觉冲击不强」这句话，你已经开始解释视觉特征产生的效果，而不只是罗列元素。
+
+不过，你遗漏了一个非常明显的视觉特征。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <svg viewBox="0 0 180 190" width="100%">
+      <rect width="180" height="190" rx="4" fill="#1A1916"/>
+      <g transform="rotate(-24 90 110)">
+        <rect x="72" y="48" width="36" height="27" rx="2" fill="#C3A16B"/>
+        <rect x="53" y="75" width="74" height="88" rx="4" fill="#94723D"/>
+        <rect x="66" y="98" width="48" height="36" fill="#26221C"/>
+        <text x="90" y="119" textAnchor="middle" fontSize="10" fill="#D9BF89">NOIR</text>
+      </g>
+    </svg>
+    **倾斜摆放**
+
+    <caption>动感、不稳定、具有方向性</caption>
+  </grid-item>
+  <grid-item>
+    <svg viewBox="0 0 180 190" width="100%">
+      <rect width="180" height="190" rx="4" fill="#1A1916"/>
+      <path d="M90 10 V180" stroke="#FFFFFF" opacity=".2" strokeDasharray="4 4"/>
+      <rect x="72" y="48" width="36" height="27" rx="2" fill="#C3A16B"/>
+      <rect x="53" y="75" width="74" height="88" rx="4" fill="#94723D"/>
+      <rect x="66" y="98" width="48" height="36" fill="#26221C"/>
+      <text x="90" y="119" textAnchor="middle" fontSize="10" fill="#D9BF89">NOIR</text>
+    </svg>
+    **垂直居中摆放**
+
+    <caption>平衡、稳定、具有秩序感</caption>
+  </grid-item>
+</grid>
+
+原图的香水瓶垂直摆放在画面中央，文字也基本沿着中轴线排列。
+
+这种相对对称、平衡的视觉关系，也是沉稳感的重要来源。
+
+另外，圆角更直接的作用是产生柔和感，不一定能单独解释沉稳感。你需要学会判断哪些视觉证据是主要原因，哪些是辅助原因。
+
+### 老师的参考答案
+
+> 画面主要采用黑色和柔和的金色，色彩数量较少，整体表达比较克制。同时，香水瓶垂直居中摆放，文字沿中轴排列，左右空间相对平衡，没有明显的倾斜和运动元素，因此画面呈现出稳定、有序、沉稳的视觉感受。
+
+这里涉及的对称构图原理属于第四阶段，我们目前只需要认识这种视觉现象，不深入学习。
+
+---
+
+# 二、老师发现了你目前的一个学习瓶颈
+
+经过几次作业，我发现你并不是缺乏视觉感受能力，而是还没有形成完整的视觉分析习惯。
+
+你通常能够找到视觉元素，但容易在找到元素之后就停止思考。
+
+<box border radius="lg" padding={3} gap={3}>
+  **你目前的分析方式**
+  <box background="surface-secondary" radius="md" padding={2} align="center">
+    黑色 + 金色
+  </box>
+  <box align="center">
+    <icon name="arrow-down" color="secondary"/>
+  </box>
+  <box background="surface-secondary" radius="md" padding={2} align="center">
+    高贵
+  </box>
+  <divider/>
+  **我希望你建立的分析方式**
+  <box background="surface-secondary" radius="md" padding={2} align="center" gap={1}>
+    <caption>观察视觉特征</caption>
+    黑色背景、柔和的金色、金属光泽
+  </box>
+  <box align="center">
+    <icon name="arrow-down" color="secondary"/>
+  </box>
+  <box border radius="md" padding={2} align="center" gap={1}>
+    <caption>解释视觉作用</caption>
+    联想到贵重金属，深色背景突出金色质感
+    <text color="warning" size="xs">这是你目前需要重点训练的环节</text>
+  </box>
+  <box align="center">
+    <icon name="arrow-down" color="secondary"/>
+  </box>
+  <box background="surface-secondary" radius="md" padding={2} align="center" gap={1}>
+    <caption>形成视觉感受</caption>
+    高贵、精致
+  </box>
+</box>
+
+这个中间环节非常重要。
+
+如果你只是记住黑金配色代表高贵，那么以后可能会机械地要求 AI 使用黑金配色。
+
+但如果你理解了这种感受产生的原因，以后即使不使用黑金配色，也有机会通过其他视觉手段表达高贵。
+
+**记住设计规律与理解设计规律，是两种不同的能力。**
+
+# 三、教你一个新的辅助分析方法：对比法
+
+这个方法仍然属于第一课的学习范围。
+
+刚才批改作业时，你可能发现我反复使用了对比图。
+
+当你不知道某个视觉感受来自哪里时，可以尝试在脑海中改变画面的一个特征，观察感受会不会发生变化。
+
+例如：
+
+{@body const [dark,setDark]=DIL.useState(true)}
+{@body const [gold,setGold]=DIL.useState(true)}
+{@body const [tilt,setTilt]=DIL.useState(false)}
+<box border radius="xl" padding={3} gap={3}>
+  <title size="lg">视觉感受实验室</title>
+  <caption>尝试每次只改变一个变量，观察画面气质的变化。</caption>
+  <svg viewBox="0 0 320 250" width="100%">
+    <defs>
+      <linearGradient id="testBottle">
+        <stop offset="0%" stopColor={gold?"#6D512F":"#929BA5"}/>
+        <stop offset="25%" stopColor={gold?"#C1A36A":"#E2E6EA"}/>
+        <stop offset="60%" stopColor={gold?"#92723D":"#B2BDC7"}/>
+        <stop offset="100%" stopColor={gold?"#6D512F":"#84919E"}/>
+      </linearGradient>
+    </defs>
+    <rect width="320" height="250" rx="5" fill={dark?"#171613":"#F0EDE7"}/>
+    <text x="160" y="30" textAnchor="middle" fontFamily="Georgia" fontSize="16" letterSpacing="5" fill={dark?(gold?"#C9AF7A":"#C8CED4"):"#48443E"}>ÉLÉGANCE</text>
+    <ellipse cx="160" cy="219" rx="72" ry="8" fill={dark?"#050505":"#CCC7BF"} opacity=".6"/>
+    <g transform={`rotate(${tilt?-25:0} 160 140)`}>
+      <rect x="133" y="55" width="54" height="36" rx="2" fill="url(#testBottle)"/>
+      <rect x="112" y="91" width="96" height="121" rx="5" fill="url(#testBottle)"/>
+      <rect x="119" y="97" width="4" height="109" rx="2" fill="#FFFFFF" opacity=".25"/>
+      <rect x="130" y="126" width="60" height="54" fill={gold?"#23201A":"#353E46"}/>
+      <text x="160" y="146" textAnchor="middle" fill={gold?"#D9BD84":"#E0E6EB"} fontFamily="Georgia" fontSize="12" letterSpacing="2">NOIR</text>
+      <path d="M142 154 H178" stroke={gold?"#D9BD84":"#E0E6EB"} strokeWidth=".7"/>
+      <text x="160" y="166" textAnchor="middle" fill={gold?"#D9BD84":"#E0E6EB"} fontSize="6" letterSpacing="1">EAU DE PARFUM</text>
+    </g>
+    <text x="160" y="238" fontSize="7" letterSpacing="3" textAnchor="middle" fill={dark?"#B7AA92":"#625D55"}>THE ESSENCE OF NIGHT</text>
+  </svg>
+  <box gap={1}>
+    <label>背景颜色</label>
+    <segmented-control options={[{label:"深色背景",value:"dark"},{label:"浅色背景",value:"light"}]} value={dark?"dark":"light"} onChange={v=>setDark(v==="dark")}/>
+  </box>
+  <box gap={1}>
+    <label>瓶身与材质色彩</label>
+    <segmented-control options={[{label:"金色",value:"gold"},{label:"银灰色",value:"silver"}]} value={gold?"gold":"silver"} onChange={v=>setGold(v==="gold")}/>
+  </box>
+  <box gap={1}>
+    <label>主体摆放角度</label>
+    <segmented-control options={[{label:"垂直",value:"straight"},{label:"倾斜",value:"tilt"}]} value={tilt?"tilt":"straight"} onChange={v=>setTilt(v==="tilt")}/>
+  </box>
+  <button block variant="outline" color="secondary" onClick={()=>{setDark(true);setGold(true);setTilt(false)}}>恢复初始设计</button>
+</box>
+
+你是后端开发者，可以把这种方法理解为**控制变量实验**。
+
+保持其他视觉条件不变，每次只改变一个因素，观察视觉感受的差异。
+
+这种方法能够帮助你从凭感觉判断，逐渐过渡到有依据地分析。
+
+# 四、本次补充作业
+
+这一次不换新的案例，而是使用上面的视觉感受实验室进行练习。
+
+请分别完成三个实验。
+
+| 实验 | 操作 | 思考问题 |
+|---|---|---|
+| 实验一 | 深色背景切换为浅色背景 | 神秘感发生了什么变化？为什么？ |
+| 实验二 | 金色切换为银灰色 | 画面的气质发生了什么变化？为什么？ |
+| 实验三 | 垂直摆放切换为倾斜摆放 | 沉稳感发生了什么变化？为什么？ |
+
+每次实验前先恢复初始设计，只改变一个变量。
+
+回答时使用下面的结构：
+
+> 我将______改成______，观察到______，这让我产生了______的视觉感受，因为______。
+
+不需要刻意迎合老师的观点。如果你认为银灰色同样高贵，或者浅色背景也具有神秘感，只要能够给出合理的视觉依据，同样可以获得认可。
+
+---
+
+<box border radius="lg" padding={3} gap={2}>
+  **当前学习档案**
+  <caption>第一阶段 · 第一课《什么是设计审美》</caption>
+  {#each [{name:"区分个人偏好与设计质量",status:2},{name:"理解设计目的",status:2},{name:"识别与描述视觉感受",status:2},{name:"寻找具体视觉证据",status:1},{name:"解释视觉证据与感受的关系",status:1},{name:"独立完成综合设计分析",status:0}] as x}
+    <row align="center" gap={2}>
+      <icon name={x.status===2?"check-circle":x.status===1?"book-open":"lock"} color={x.status===2?"success":x.status===1?"warning":"secondary"}/>
+      <text color={x.status===0?"secondary":"default"} size="sm">{x.name}</text>
+      <spacer/>
+      <caption>{x.status===2?"已通过":x.status===1?"巩固中":"未开始"}</caption>
+    </row>
+  {/each}
+  <divider/>
+  **教学决定：暂不晋级。**
+</box>
+
+你现在不缺新的知识，而是需要把已经学过的知识转化为自己的能力。
+
+接下来，我们重点训练的不是增加审美词汇，而是建立**视觉特征与视觉感受之间的因果联系**。等你能够独立解释这种联系，我们再进入下一步。

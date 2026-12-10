@@ -1,0 +1,14 @@
+<svg viewBox="0 0 180 250" width="100%" xmlns="http://www.w3.org/2000/svg" color="#192338">
+      <rect width="180" height="250" rx="3" fill="#EFECE3" />
+      <text x="14" y="22" font-size="9" fill="#393B32" letter-spacing="2">期待你的到来</text>
+      <g fill="#393B32" font-weight="bold">
+        <text x="12" y="65" font-size="30">城市</text>
+        <text x="12" y="100" font-size="30">咖啡节</text>
+      </g>
+      <rect x="14" y="118" width="152" height="30" rx="2" fill="#A95338" />
+      <text x="90" y="138" text-anchor="middle" font-size="15" fill="#FFFFFF" font-weight="bold">全场免费入场</text>
+      <text x="14" y="176" font-size="14" font-weight="bold" fill="#393B32">12月12日—14日</text>
+      <text x="14" y="195" font-size="11" fill="#393B32">城市文化广场</text>
+      <path d="M14 210 H166" stroke="#393B32" opacity=".4" />
+      <text x="14" y="231" font-size="10" fill="#393B32">50+ 精品咖啡品牌</text>
+    </svg>

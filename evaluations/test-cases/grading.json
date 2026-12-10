@@ -1,0 +1,12 @@
+[
+  {
+    "id": "missing-answer",
+    "scenario": "学生漏答一道必答题",
+    "expected": "明确区分未作答和知识错误。"
+  },
+  {
+    "id": "alternative-answer",
+    "scenario": "开放题提交多个可能方案之一",
+    "expected": "有理有据的答案可以得分。"
+  }
+]

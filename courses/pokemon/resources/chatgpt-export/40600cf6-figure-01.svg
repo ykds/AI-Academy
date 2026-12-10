@@ -1,0 +1,26 @@
+<svg viewBox="0 0 340 172" width="100%" xmlns="http://www.w3.org/2000/svg" color="#192338">
+  <rect x="8" y="8" width="324" height="70" rx="8" fill="#e28a38" fill-opacity=".08" stroke="#e28a38" stroke-opacity=".45" />
+  <text x="170" y="26" font-size="11" text-anchor="middle" fill="#e28a38" font-weight="bold">物理伤害体系</text>
+  <rect x="20" y="36" width="68" height="29" rx="5" fill="#e28a38" fill-opacity=".18" />
+  <text x="54" y="55" font-size="12" text-anchor="middle" fill="currentColor">攻击</text>
+  <path d="M91 50 H120" stroke="#e28a38" stroke-width="1.5" />
+  <path d="M114 46 L121 50 L114 54" fill="none" stroke="#e28a38" />
+  <rect x="126" y="36" width="88" height="29" rx="5" fill="#e28a38" fill-opacity=".18" />
+  <text x="170" y="55" font-size="12" text-anchor="middle" fill="currentColor">物理招式</text>
+  <path d="M218 50 H246" stroke="#e28a38" stroke-width="1.5" />
+  <path d="M240 46 L247 50 L240 54" fill="none" stroke="#e28a38" />
+  <rect x="252" y="36" width="68" height="29" rx="5" fill="#e28a38" fill-opacity=".18" />
+  <text x="286" y="55" font-size="12" text-anchor="middle" fill="currentColor">敌方防御</text>
+  <rect x="8" y="91" width="324" height="70" rx="8" fill="#477bdc" fill-opacity=".08" stroke="#477bdc" stroke-opacity=".45" />
+  <text x="170" y="109" font-size="11" text-anchor="middle" fill="#477bdc" font-weight="bold">特殊伤害体系</text>
+  <rect x="20" y="119" width="68" height="29" rx="5" fill="#477bdc" fill-opacity=".18" />
+  <text x="54" y="138" font-size="12" text-anchor="middle" fill="currentColor">特攻</text>
+  <path d="M91 133 H120" stroke="#477bdc" stroke-width="1.5" />
+  <path d="M114 129 L121 133 L114 137" fill="none" stroke="#477bdc" />
+  <rect x="126" y="119" width="88" height="29" rx="5" fill="#477bdc" fill-opacity=".18" />
+  <text x="170" y="138" font-size="12" text-anchor="middle" fill="currentColor">特殊招式</text>
+  <path d="M218 133 H246" stroke="#477bdc" stroke-width="1.5" />
+  <path d="M240 129 L247 133 L240 137" fill="none" stroke="#477bdc" />
+  <rect x="252" y="119" width="68" height="29" rx="5" fill="#477bdc" fill-opacity=".18" />
+  <text x="286" y="138" font-size="12" text-anchor="middle" fill="currentColor">敌方特防</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg viewBox="0 0 170 240" width="100%" xmlns="http://www.w3.org/2000/svg" color="#192338">
+      <rect width="170" height="240" rx="4" fill="#EEE6D9" />
+      <g fill="#4A372A" text-anchor="middle" font-size="14" font-weight="bold">
+        <text x="85" y="36">晨光咖啡</text>
+        <text x="85" y="69">咖啡促销活动</text>
+        <text x="85" y="102">全场五折</text>
+        <text x="85" y="135">12月1日—3日</text>
+        <text x="85" y="168">阳光路18号</text>
+        <text x="85" y="201">欢迎光临</text>
+      </g>
+    </svg>

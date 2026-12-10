@@ -1,0 +1,12 @@
+<svg viewBox="0 0 180 260" width="100%" xmlns="http://www.w3.org/2000/svg" color="#192338">
+      <rect width="180" height="260" rx="3" fill="#212332" />
+      <text x="14" y="26" font-size="11" fill="#E4DCCA">星光电影院</text>
+      <text x="14" y="58" font-size="14" font-weight="bold" fill="#FFFFFF">周末电影票</text>
+      <text x="9" y="117" font-size="60" font-weight="bold" letter-spacing="-3" fill="#F3D080">19.9</text>
+      <text x="143" y="117" font-size="18" fill="#F3D080">元</text>
+      <path d="M14 134 H166" stroke="#F3D080" opacity=".5" />
+      <text x="14" y="157" font-size="15" font-weight="bold" fill="#FFFFFF">周六至周日</text>
+      <text x="14" y="178" font-size="11" fill="#E4DCCA">星光广场</text>
+      <text x="14" y="199" font-size="10" fill="#E4DCCA">部分影片及场次适用</text>
+      <text x="14" y="244" font-size="10" letter-spacing="2" fill="#F3D080">周末 · 观影时光</text>
+    </svg>

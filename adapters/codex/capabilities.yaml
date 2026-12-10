@@ -1,0 +1,7 @@
+platform: codex
+entrypoint: AGENTS.md
+shared_instructions: harness/instructions.md
+instruction_loading: explicit_read
+skills_loading: project_router
+state_backend: scripts/state_manager.py
+interactive_fallback: local_html

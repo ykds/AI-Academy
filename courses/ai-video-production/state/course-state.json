@@ -1,0 +1,20 @@
+{
+  "schema_version": "2.0",
+  "course_id": "ai-video-production",
+  "revision": 0,
+  "learning_mode": "project",
+  "current_stage": null,
+  "current_lesson": "01",
+  "current_section": "01",
+  "lesson_title": "慢一点，也没关系",
+  "status": "awaiting_confirmation",
+  "assessment": null,
+  "pending_assignment": "shot-01-keyframe",
+  "next_section": null,
+  "next_action": "核对镜头 01 的关键帧是否已经生成",
+  "advancement_allowed": false,
+  "updated_at": "2026-12-09",
+  "evidence": [
+    "learning-progress.md"
+  ]
+}

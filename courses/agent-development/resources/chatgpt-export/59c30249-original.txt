@@ -1,0 +1,54 @@
+**包含，而且已经覆盖了 Harness 的大部分核心内容。** 只是我刚才的学习路线在模块归类上不够严谨，将 Harness 单独列为模块 18，同时又将它的组成部分分散到了其他模块中。
+
+具体对应关系如下：
+
+| Harness 核心内容 | 原学习路线对应模块 |
+|---|---|
+| Agent Loop（执行循环） | 05. Agent 基础原理 |
+| Tool Engineering（工具工程） | 06. Tool Calling |
+| Context Engineering（上下文工程） | 07. Context Engineering |
+| Memory（记忆管理） | 08. Memory |
+| 知识检索 | 09. RAG |
+| Planning（任务规划） | 10. Planning |
+| Reflection（反思机制） | 11. Reflection |
+| Orchestration（流程编排） | 12. Workflow |
+| 外部工具接入 | 14. MCP |
+| Skill Engineering（技能工程） | 15. Agent Skills |
+| 子 Agent 调度与协作 | 16. Multi-Agent |
+| Runtime（运行时） | 18. Agent Harness |
+| 状态持久化与任务恢复 | 20. 状态与任务管理 |
+| 容错与异常处理 | 21. 可靠性设计 |
+| 沙箱与权限管理 | 22. Agent 安全 |
+| Evaluation（评估） | 23. Agent Evaluation |
+| Observability（可观测性） | 24. 可观测性 |
+| 性能与成本控制 | 25. 性能与成本优化 |
+
+## 原学习路线还需要补充什么？
+
+主要是以下几个没有充分展开的内容：
+
+- **环境工程（Environment Engineering）**：文件系统、终端、工作空间、环境反馈。
+- **任务约束（Guardrails）**：行为约束、执行边界、循环终止条件。
+- **反馈闭环（Feedback Loop）**：自动测试、结果验证、失败修正。
+- **上下文生命周期**：上下文隔离、上下文污染、长任务上下文管理。
+- **长期任务执行**：跨会话执行、进度记录、任务交接。
+- **Harness 整体设计**：如何将各个独立模块整合成完整的智能体运行系统。
+
+## 更合理的知识体系划分
+
+<box border radius="lg" padding={3} gap={2}>
+  {#each [{n:"01",t:"基础知识",d:"编程、LLM、模型 API"},{n:"02",t:"Prompt Engineering",d:"指令设计、结构化输出"},{n:"03",t:"Context Engineering",d:"上下文、Memory、RAG"},{n:"04",t:"Harness Engineering",d:"执行循环、工具、规划、反馈、状态、运行环境、安全、可靠性、评估"},{n:"05",t:"Agent 协议与生态",d:"MCP、Skills、A2A"},{n:"06",t:"Agent 框架",d:"LangGraph、Agents SDK 等"},{n:"07",t:"Multi-Agent",d:"多智能体架构与协作"},{n:"08",t:"生产级系统工程",d:"服务架构、部署、扩缩容、运维"},{n:"09",t:"应用开发与项目实战",d:"Coding Agent、Research Agent、企业级 Agent"}] as item}
+    <row align="start" gap={3}>
+      <text color="secondary" weight="medium" tabularNums>{item.n}</text>
+      <box flex={1} gap=1>
+        **{item.t}**
+        <caption>{item.d}</caption>
+      </box>
+    </row>
+    {#if item.n!=="09"}<divider color="subtle"/>{/if}
+  {/each}
+</box>
+
+这里的划分是为了方便学习，各模块并非完全独立。例如 Context Engineering 本身也是 Harness Engineering 的重要组成部分，但值得单独深入学习。
+
+**所以，不需要推翻原来的学习内容，而是需要重新组织知识体系。** 将 Harness Engineering 作为 Agent 开发的核心主线，而不是与 Tool Calling、Planning 等知识点并列的普通模块。

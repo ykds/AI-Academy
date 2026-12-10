@@ -1,0 +1,679 @@
+# 第01课：声音是如何产生的
+
+<row align="center">
+  <badge>第一阶段 · 认识声音与自然发声</badge>
+  <spacer/>
+  <caption>课程 01 / 36</caption>
+</row>
+<box background="surface-tertiary" height="6px" radius="full" clip={true}>
+  <box background="#508F80" width="2.78%" height="6px" radius="full"/>
+</box>
+
+本节课是整个声乐课程的理论基础。我们暂时不追求高音、混声、腹式呼吸，也不刻意改变自己的音色，而是先弄清楚人体这件乐器究竟是如何工作的。
+
+很多声乐技巧看似复杂，本质上都是对人体发声系统不同环节的调节。
+
+## 一、本节课学习目标
+
+完成本节课后，你需要能够：
+
+- 理解声音产生的物理原理。
+- 认识人体发声系统及各器官的作用。
+- 理解气流、声带振动、声道之间的关系。
+- 理解音高、音量、音色的本质及区别。
+- 初步感知自己的发声过程，而不是刻意控制发声器官。
+
+建议理论学习时间为30分钟，实践训练时间为20分钟。理论和实践可以分开完成。
+
+---
+
+# 二、理论知识
+
+## 2.1 声音的本质是什么？
+
+**声音是一种由物体振动产生，并通过介质传播的机械波。**
+
+你有电钢琴，我们先借助熟悉的乐器理解这个概念。
+
+传统钢琴通过琴槌敲击琴弦，使琴弦振动产生声音；电钢琴则通过电子系统生成音频信号，再由扬声器振动产生声音。
+
+人体唱歌时，主要的声源来自声带振动。
+
+<box border radius="lg" padding={3} gap={2}>
+  <svg viewBox="0 0 340 180" width="100%">
+    <rect x="12" y="42" width="8" height="96" rx="2" fill="#888888"/>
+    <rect x="135" y="42" width="8" height="96" rx="2" fill="#888888"/>
+    <path d="M20 90 Q77 28 135 90" fill="none" stroke="#3985BD" strokeWidth="2.5"/>
+    <path d="M20 90 Q77 152 135 90" fill="none" stroke="#3985BD" strokeWidth="2" strokeDasharray="4 4" opacity=".6"/>
+    <path d="M20 90 H135" stroke="currentColor" opacity=".25" strokeDasharray="3 3"/>
+    {#each [165,180,195,210,225,240,255,270,285,300,315] as x,i}
+      {#each [62,76,90,104,118] as y}
+        <circle cx={x+5*Math.sin(i*1.5)} cy={y} r="2.4" fill="#3985BD" opacity={.45+.4*Math.cos(i*1.5)}/>
+      {/each}
+    {/each}
+    <path d="M165 38 H314 M307 33 L314 38 L307 43" fill="none" stroke="currentColor" strokeWidth="1.4"/>
+    <text x="240" y="26" textAnchor="middle" fontSize="11" fill="currentColor">声波传播方向</text>
+    <text x="77" y="159" textAnchor="middle" fontSize="12" fill="currentColor">振动的物体</text>
+    <text x="240" y="159" textAnchor="middle" fontSize="12" fill="currentColor">空气中的疏密变化</text>
+  </svg>
+  <caption textAlign="center">物体振动引起周围空气的压力变化，形成向外传播的声波。</caption>
+</box>
+
+整个过程可以概括为：
+
+振动源 → 介质传播 → 耳朵接收 → 大脑感知
+
+注意，振动和声音并不是完全相同的概念。物体可以发生振动，但如果振动频率超出人耳听觉范围，我们就可能听不到它。
+
+### 声音的三个基本属性
+
+| 属性 | 通俗理解 | 主要物理因素 |
+|---|---|---|
+| 音高 | 声音高不高 | 振动频率 |
+| 音量 | 声音响不响 | 声压及听觉感知 |
+| 音色 | 声音是什么样的 | 频谱、谐波、时间变化等 |
+
+这三个属性是后续声乐学习中非常重要的基础概念。
+
+---
+
+## 2.2 音高：为什么声音有高有低？
+
+音高主要取决于声音的基频。
+
+频率的单位是赫兹（Hz），表示每秒振动的周期数。
+
+例如：
+
+- A3：220 Hz，每秒振动220个周期。
+- A4：440 Hz，每秒振动440个周期。
+- A5：880 Hz，每秒振动880个周期。
+
+频率翻倍，音高就升高一个八度。
+
+下面是一个交互式声音波形模型，你可以切换音符，观察相同时间内振动次数的变化。
+
+{@body const [note,setNote]=DIL.useState("A3")}
+{@body const [amp,setAmp]=DIL.useState(60)}
+{@body const freq=({A2:110,A3:220,A4:440,A5:880})[note]}
+<card gap={3}>
+  <title>音高与振动频率实验</title>
+  <segmented-control options={[{"label":"A2","value":"A2"},{"label":"A3","value":"A3"},{"label":"A4","value":"A4"},{"label":"A5","value":"A5"}]} value={note} onChange={setNote}/>
+  <row align="center">
+    <box gap=0>
+      <caption>当前频率</caption>
+      <title size="2xl" tabularNums={true}>{freq} Hz</title>
+    </box>
+    <spacer/>
+    <box gap=0>
+      <caption>每10毫秒振动次数</caption>
+      <title size="xl" tabularNums={true}>{(freq/100).toFixed(1)} 次</title>
+    </box>
+  </row>
+  <svg viewBox="0 0 340 165" width="100%">
+    {#each [0,1,2,3,4] as i}
+      <line x1={24+i*76} x2={24+i*76} y1="10" y2="132" stroke="currentColor" opacity=".1"/>
+      <text x={24+i*76} y="149" fontSize="10" fill="currentColor" textAnchor="middle">{i*2.5}</text>
+    {/each}
+    {#each [22,72,122] as y}
+      <line x1="24" x2="328" y1={y} y2={y} stroke="currentColor" opacity=".15"/>
+    {/each}
+    <path d={Array.from({length:501},(_,i)=>`${i===0?"M":"L"}${24+i/500*304},${72-Math.sin(2*Math.PI*freq*.01*i/500)*amp*.8}`).join(" ")} stroke="#3985BD" strokeWidth="2" fill="none"/>
+    <text x="176" y="163" fontSize="10" fill="currentColor" textAnchor="middle">时间（毫秒）</text>
+  </svg>
+  <row>
+    <label>相对振幅</label>
+    <spacer/>
+    <text tabularNums={true}>{amp}%</text>
+  </row>
+  <slider min={10} max={100} step={5} value={amp} onChange={setAmp}/>
+  <caption>调整音符会改变振动频率；调整振幅会改变波形高度，但不会改变频率。</caption>
+  <AppBlock title="音高试听" app_block_id="pitch_lesson01" bind={{freq,amp}}>
+    <div style="display:flex;align-items:center;gap:12px;padding:4px 0;font-family:inherit"><button id="play" style="background:#3985BD;color:white;border:0;border-radius:8px;padding:10px 18px;cursor:pointer;font-size:14px">▶ 播放当前音符</button><span id="hint" style="font-size:12px;opacity:.7">220 Hz · 纯音</span></div>
+    <script>
+    let f=220,a=60,ctx;
+    globalThis.__effect?.(()=>{f=globalThis.__bindings?.freq??220;a=globalThis.__bindings?.amp??60;document.getElementById('hint').textContent=f+' Hz · 纯音';});
+    document.getElementById('play').onclick=async()=>{try{ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();await ctx.resume();const o=ctx.createOscillator(),g=ctx.createGain(),t=ctx.currentTime;o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(a/100*.12,t+.05);g.gain.setValueAtTime(a/100*.12,t+.7);g.gain.linearRampToValueAtTime(0,t+.9);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+.95);}catch(e){document.getElementById('hint').textContent='当前环境无法播放，请使用电钢琴';}};
+    </script>
+  </AppBlock>
+</card>
+
+### 那么，人是如何改变音高的？
+
+人体通过喉部肌肉协调，改变声带的长度、张力、有效振动质量等因素，从而改变振动频率。
+
+一般而言，较高的音需要声带以更高的频率振动，较低的音则需要更低的振动频率。
+
+这里需要纠正一个常见误区：
+
+**唱高音不是简单地增加气流、增加音量或者增加喉咙的力量。**
+
+大声喊叫和提高音高是不同的事情，虽然实际演唱中两者可能同时发生。
+
+---
+
+## 2.3 人体的发声系统
+
+人体不像钢琴一样拥有固定的琴键，而是一件能够动态调节的乐器。
+
+从声乐教学的角度，我们可以将发声系统划分为四个部分。
+
+<card gap={3}>
+  <svg viewBox="0 0 340 385" width="100%">
+    <defs>
+      <marker id="air01" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#3985BD"/></marker>
+    </defs>
+    <path d="M111 151 L111 125 Q83 108 85 69 Q88 17 143 15 Q190 13 204 52 L218 77 L204 83 L207 98 L194 102 L192 119 Q178 133 160 130 L160 164 Q204 171 224 194 L245 313 Q165 354 56 313 L77 194 Q90 173 111 151Z" fill="#BFA28C" fillOpacity=".13" stroke="#BFA28C" strokeWidth="1.5"/>
+    <path d="M204 65 Q177 51 155 63 L150 79 L194 79" fill="#C59BC4" fillOpacity=".55" stroke="#A477A6"/>
+    <path d="M203 98 Q177 88 155 94 L150 111 L192 106" fill="#C59BC4" fillOpacity=".55" stroke="#A477A6"/>
+    <path d="M155 71 Q139 88 145 118 L145 166" fill="none" stroke="#A477A6" strokeWidth="13" opacity=".5"/>
+    <rect x="133" y="145" width="25" height="24" rx="7" fill="#D88A76" stroke="#B76352"/>
+    <path d="M135 151 L145 157 L156 151 M135 163 L145 157 L156 163" stroke="#A04B43" strokeWidth="2" fill="none"/>
+    <path d="M145 169 L145 217 M145 217 L113 241 M145 217 L180 241" stroke="#80A9C3" strokeWidth="14" strokeLinecap="round" fill="none"/>
+    <path d="M128 209 Q99 197 82 241 Q62 289 85 302 Q106 316 133 290 L133 230Z" fill="#80A9C3" fillOpacity=".55" stroke="#6496B8"/>
+    <path d="M161 209 Q190 197 207 241 Q227 289 204 302 Q183 316 156 290 L156 230Z" fill="#80A9C3" fillOpacity=".55" stroke="#6496B8"/>
+    <path d="M70 319 Q145 278 219 319" stroke="#47998C" strokeWidth="7" fill="none" strokeLinecap="round"/>
+    <path d="M145 260 L145 181" stroke="#3985BD" strokeWidth="2" markerEnd="url(#air01)" strokeDasharray="5 4"/>
+    <path d="M145 141 L145 106 Q153 99 190 100" stroke="#3985BD" strokeWidth="2" fill="none" markerEnd="url(#air01)" strokeDasharray="5 4"/>
+    {#each [{x:174,y:65,tx:237,ty:51,t:"鼻腔"},{x:174,y:100,tx:237,ty:104,t:"口腔"},{x:143,y:122,tx:35,ty:119,t:"咽腔"},{x:155,y:156,tx:237,ty:159,t:"喉与声带"},{x:151,y:190,tx:237,ty:194,t:"气管"},{x:199,y:265,tx:251,ty:267,t:"肺"},{x:183,y:305,tx:237,ty:335,t:"横膈膜"}] as p}
+      <path d={`M${p.x} ${p.y} L${p.tx>p.x?p.tx-7:p.tx+30} ${p.ty-4}`} stroke="currentColor" opacity=".55" fill="none"/>
+      <circle cx={p.x} cy={p.y} r="2.5" fill="currentColor"/>
+      <text x={p.tx} y={p.ty} fontSize="12" fill="currentColor">{p.t}</text>
+    {/each}
+    <text x="170" y="371" fontSize="11" fill="currentColor" opacity=".65" textAnchor="middle">人体发声系统简化示意图（非精确解剖比例）</text>
+  </svg>
+  <divider/>
+  <row align="start">
+    <box background="#80A9C3" size="12px" radius="sm"/>
+    <box flex={1} gap={1}>
+      **动力系统：肺与呼吸肌群**
+
+      提供发声所需的气流和压力。
+    </box>
+  </row>
+  <row align="start">
+    <box background="#D88A76" size="12px" radius="sm"/>
+    <box flex={1} gap={1}>
+      **声源系统：喉与声带**
+
+      通过声带振动产生有声的声源信号。
+    </box>
+  </row>
+  <row align="start">
+    <box background="#C59BC4" size="12px" radius="sm"/>
+    <box flex={1} gap={1}>
+      **共鸣系统：声道**
+
+      通过咽腔、口腔及参与耦合的鼻腔等结构，对声源进行声学修饰。
+    </box>
+  </row>
+  <row align="start">
+    <box background="surface-tertiary" size="12px" radius="sm"/>
+    <box flex={1} gap={1}>
+      **构音系统：舌、唇、下颌、软腭等**
+
+      改变声道形状及气流通路，形成不同的元音、辅音和语言。
+    </box>
+  </row>
+</card>
+
+这四个系统是相互协调的，并不是彼此独立工作的。
+
+例如，当你唱出一个“啊”时，呼吸系统提供动力，声带产生声源，声道改变声音的频谱，舌头和嘴巴共同形成“啊”的元音。
+
+---
+
+## 2.4 声带是如何振动的？
+
+声带是位于喉部的两片具有弹性的组织，并不是两根像吉他弦一样的细线。
+
+正常呼吸时，声带分开，让空气通过；进行有声发音时，声带靠近，在适当的气流压力、组织弹性和空气动力作用下产生周期性振动。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <box border radius="lg" padding={2} gap={1}>
+      <svg viewBox="0 0 160 155" width="100%">
+        <ellipse cx="80" cy="75" rx="65" ry="68" fill="#E7B2A4" fillOpacity=".65" stroke="#BC857B"/>
+        <ellipse cx="80" cy="77" rx="43" ry="52" fill="#824C48"/>
+        <path d="M80 25 Q30 55 36 117 L80 128 L55 111 Q52 64 80 25" fill="#F8E5DB" stroke="#D2B4AA"/>
+        <path d="M80 25 Q130 55 124 117 L80 128 L105 111 Q108 64 80 25" fill="#F8E5DB" stroke="#D2B4AA"/>
+        <path d="M80 44 L55 111 L105 111Z" fill="#40373B"/>
+        <path d="M80 70 V100" stroke="#78B6DB" strokeWidth="2" strokeDasharray="4 3"/>
+      </svg>
+      **呼吸状态**
+      <caption>声门打开，空气自由通过。</caption>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border radius="lg" padding={2} gap={1}>
+      <svg viewBox="0 0 160 155" width="100%">
+        <ellipse cx="80" cy="75" rx="65" ry="68" fill="#E7B2A4" fillOpacity=".65" stroke="#BC857B"/>
+        <ellipse cx="80" cy="77" rx="43" ry="52" fill="#824C48"/>
+        <path d="M80 25 Q30 55 36 117 L80 128 L77 111 Q73 64 80 25" fill="#F8E5DB" stroke="#D2B4AA"/>
+        <path d="M80 25 Q130 55 124 117 L80 128 L83 111 Q87 64 80 25" fill="#F8E5DB" stroke="#D2B4AA"/>
+        <path d="M80 42 Q70 79 80 117 Q90 79 80 42" fill="#40373B"/>
+      </svg>
+      **发声状态**
+      <caption>声带靠近并快速振动。</caption>
+    </box>
+  </grid-item>
+</grid>
+<caption textAlign="center">从喉部上方观察声带的简化示意图。</caption>
+
+### 声带振动的动态过程
+
+<card gap={2}>
+  <AppBlock title="声带振动慢动作模型" app_block_id="vocal_fold_lesson01">
+    <div style="font-family:inherit">
+    <svg viewBox="0 0 320 240" style="width:100%;max-height:260px">
+    <defs><marker id="ar" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#3985BD"/></marker></defs>
+    <rect x="72" y="18" width="176" height="192" rx="26" fill="#C3A397" opacity=".15"/>
+    <path id="l" d="M72 75 Q115 63 156 105 Q150 126 72 137Z" fill="#E3AC9C" stroke="#B77869" stroke-width="1.5"/>
+    <path id="r" d="M248 75 Q205 63 164 105 Q170 126 248 137Z" fill="#E3AC9C" stroke="#B77869" stroke-width="1.5"/>
+    <g stroke="#3985BD" stroke-width="2" fill="none" marker-end="url(#ar)"><path d="M160 195 V145"/><path id="upper" d="M160 91 V30"/></g>
+    <g fill="currentColor" font-size="11"><text x="15" y="108">声带</text><text x="160" y="225" text-anchor="middle">来自肺部的气流</text><text x="185" y="38">声门上方</text></g>
+    <path d="M42 104 H85" stroke="currentColor" opacity=".5"/>
+    </svg>
+    <div id="phase" style="text-align:center;font-size:14px;font-weight:600;margin:0 0 12px">声带靠近</div>
+    <div style="display:flex;justify-content:center;gap:8px"><button id="toggle" style="border:1px solid #9996;border-radius:8px;padding:8px 20px;background:transparent;color:inherit;cursor:pointer">播放慢动作</button><button id="next" style="border:1px solid #9996;border-radius:8px;padding:8px 20px;background:transparent;color:inherit;cursor:pointer">下一步</button></div>
+    </div>
+    <script>
+    let p=0,run=false,last=0;
+    const labels=['声带靠近','声门下压力推动声带下缘打开','声门进一步打开，气流通过','组织弹性与空气动力促使声门闭合'];
+    function draw(){const g=[[2,2],[4,19],[22,22],[18,3]][p];document.getElementById('l').setAttribute('d',`M72 75 Q115 63 ${160-g[0]} 91 L${160-g[1]} 117 Q115 145 72 137Z`);document.getElementById('r').setAttribute('d',`M248 75 Q205 63 ${160+g[0]} 91 L${160+g[1]} 117 Q205 145 248 137Z`);document.getElementById('phase').textContent=labels[p];document.getElementById('upper').style.opacity=p===0?.12:1;}
+    function tick(t){if(!run)return;if(t-last>850){p=(p+1)%4;draw();last=t;}requestAnimationFrame(tick);}
+    document.getElementById('toggle').onclick=()=>{run=!run;document.getElementById('toggle').textContent=run?'暂停':'播放慢动作';if(run){last=performance.now();requestAnimationFrame(tick);}};
+    document.getElementById('next').onclick=()=>{run=false;document.getElementById('toggle').textContent='播放慢动作';p=(p+1)%4;draw();};draw();
+    </script>
+  </AppBlock>
+  <caption>声带横截面的简化慢动作模型。实际振动远比示意图复杂，且每秒可以发生数百次。</caption>
+</card>
+
+这个过程涉及肌弹性—空气动力学原理。
+
+非常重要的一点是：**你并不需要主动控制声带每一次打开和闭合。**
+
+就像你不需要控制自己心脏每一次跳动一样，唱歌时你主要是在调节发声条件，让声带能够协调地振动。
+
+但这不意味着发声完全不需要肌肉参与。喉部肌肉仍然需要完成声带靠近、张力调节等工作。
+
+因此，正确发声并不是完全不用力，而是合理用力，减少不必要的用力。
+
+---
+
+## 2.5 气息在发声中究竟起什么作用？
+
+气息是正常有声演唱的动力来源，但气流本身并不等于歌声。
+
+我们来比较三种状态。
+
+<box border radius="lg" padding={3} gap={3}>
+  <row align="center">
+    <box flex={1} gap=1>
+      **正常呼气**
+      <caption>气流通过打开的声门，没有持续的周期性声带振动。</caption>
+    </box>
+    <svg viewBox="0 0 100 65" width="95px">
+      <path d="M5 15 H35 L25 32 L35 50 H5 M95 15 H65 L75 32 L65 50 H95" fill="#D9A99C"/>
+      {#each [43,50,57] as x}
+        <path d={`M${x} 60 V5 l-3 5 m3 -5 l3 5`} stroke="#3985BD" strokeWidth="1.5" fill="none"/>
+      {/each}
+    </svg>
+  </row>
+  <divider/>
+  <row align="center">
+    <box flex={1} gap=1>
+      **协调发声**
+      <caption>气流与声带状态相互配合，产生持续的有声音源。</caption>
+    </box>
+    <svg viewBox="0 0 100 65" width="95px">
+      <path d="M5 15 H30 Q55 32 30 50 H5 M95 15 H70 Q45 32 70 50 H95" fill="#D9A99C"/>
+      <path d="M50 60 V5 l-3 5 m3 -5 l3 5" stroke="#3985BD" strokeWidth="2" fill="none"/>
+      <path d="M38 27 L33 32 L38 37 M62 27 L67 32 L62 37" stroke="#A86C5B" fill="none"/>
+    </svg>
+  </row>
+  <divider/>
+  <row align="center">
+    <box flex={1} gap=1>
+      **过度挤压的发声**
+      <caption>过强的内收或不协调的压力可能增加发声负担。</caption>
+    </box>
+    <svg viewBox="0 0 100 65" width="95px">
+      <path d="M5 15 H30 Q70 32 30 50 H5 M95 15 H70 Q30 32 70 50 H95" fill="#D9A99C"/>
+      <path d="M50 60 V42" stroke="#3985BD" strokeWidth="2"/>
+      <path d="M23 32 H45 L40 27 M45 32 L40 37 M77 32 H55 L60 27 M55 32 L60 37" stroke="#B85C4B" strokeWidth="2" fill="none"/>
+    </svg>
+  </row>
+</box>
+
+结合你之前提到的气息不足、唱歌容易累的问题，你需要特别理解：
+
+- 气息不足的感觉，不一定意味着肺活量不足。
+- 吸入更多空气，不一定能够唱得更久。
+- 用更多气息冲击声带，不一定能够唱得更高。
+- 气流过多、发声过于紧张，都可能降低发声效率。
+
+我们将在第二阶段详细研究这些问题。现在只需要建立气息与声带相互协调的概念。
+
+## 2.6 共鸣：为什么同一个音，每个人唱出来都不一样？
+
+假设林俊杰、陈奕迅、张敬轩同时演唱一个A3，而且音量相近，你依然可能分辨出他们的声音。
+
+为什么？
+
+因为他们的音色不同。
+
+声带振动产生的声音通常并不是单一频率，而是包含基频和多个谐波的复杂声音。声道会对不同频率成分进行不同程度的增强或衰减，形成不同的音色。
+
+这个原理叫作**声源—滤波器理论（Source-Filter Theory）**。
+
+<card gap={2}>
+  <svg viewBox="0 0 340 250" width="100%">
+    <text x="12" y="16" fontSize="12" fill="currentColor" fontWeight="600">① 声带产生声源</text>
+    <path d={Array.from({length:250},(_,i)=>`${i?"L":"M"}${12+i/249*316},${47-19*(2*((i/25)%1)-1)}`).join(" ")} fill="none" stroke="#3985BD" strokeWidth="1.5"/>
+    <path d="M170 71 V87 L165 81 M170 87 L175 81" stroke="currentColor" opacity=".6" fill="none"/>
+    <text x="12" y="104" fontSize="12" fill="currentColor" fontWeight="600">② 声道对不同频率进行滤波</text>
+    <path d="M12 155 C35 155 39 116 63 116 S88 155 110 155 S135 126 155 126 S179 155 200 155 S225 140 245 140 S275 155 328 155" fill="#47998C" fillOpacity=".12" stroke="#47998C" strokeWidth="2"/>
+    <path d="M170 163 V179 L165 173 M170 179 L175 173" stroke="currentColor" opacity=".6" fill="none"/>
+    <text x="12" y="196" fontSize="12" fill="currentColor" fontWeight="600">③ 形成具有特定音色的声音</text>
+    <path d={Array.from({length:500},(_,i)=>{let t=i/500*8*2*Math.PI;return `${i?"L":"M"}${12+i/499*316},${225-12*(Math.sin(t)+.45*Math.sin(t*2)+.28*Math.sin(t*3)+.22*Math.sin(t*5))}`}).join(" ")} stroke="#A477A6" strokeWidth="1.5" fill="none"/>
+  </svg>
+  <caption>声源与声道共同决定最终的声音特征，图中波形与滤波曲线仅用于原理演示。</caption>
+</card>
+
+你可以把声道暂时理解成一个能够改变形状的声学滤波器。
+
+嘴巴张开的程度、舌头的位置、咽腔形状等变化，都能够改变声音的频谱。
+
+但音色并不完全由共鸣决定，声带自身的振动方式也会影响音色。
+
+### 音色试听实验
+
+<card gap={2}>
+  <AppBlock title="相同音高，不同音色" app_block_id="timbre_lesson01">
+    <div style="font-family:inherit">
+    <div style="font-size:13px;opacity:.75;margin-bottom:10px">所有声音的基频均为220 Hz（A3）</div>
+    <div id="waves"></div>
+    </div>
+    <script>
+    const types=[['正弦波','sine','#3985BD'],['三角波','triangle','#47998C'],['锯齿波','sawtooth','#A477A6']];
+    let ctx;
+    types.forEach(([name,type,color])=>{const el=document.createElement('div');el.style.cssText='display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #9993';let d='';for(let i=0;i<=240;i++){let t=i/240*3;let y=type==='sine'?Math.sin(t*2*Math.PI):type==='triangle'?2/Math.PI*Math.asin(Math.sin(t*2*Math.PI)):2*(t-Math.floor(t+.5));d+=(i?'L':'M')+(i/240*140)+','+(25-y*19);}el.innerHTML=`<div style="flex:1;font-size:14px">${name}</div><svg viewBox="0 0 140 50" style="width:42%;max-width:180px"><path d="${d}" fill="none" stroke="${color}" stroke-width="1.5"/></svg><button style="background:transparent;color:inherit;border:1px solid #9996;border-radius:8px;padding:7px 12px;cursor:pointer">▶ 试听</button>`;el.querySelector('button').onclick=async()=>{ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();await ctx.resume();const o=ctx.createOscillator(),g=ctx.createGain(),t=ctx.currentTime;o.type=type;o.frequency.value=220;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.07,t+.04);g.gain.setValueAtTime(.07,t+.65);g.gain.linearRampToValueAtTime(0,t+.85);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+.9);};document.getElementById('waves').appendChild(el);});
+    </script>
+  </AppBlock>
+  <caption>使用电子合成纯音演示谐波结构对音色的影响，并非模拟真实人声。</caption>
+</card>
+
+你会发现，即使音高相同，听起来也可以完全不同。
+
+这就是为什么我们不能简单地通过模仿歌手的音色来判断自己的发声方式是否正确。
+
+---
+
+# 三、本节课的核心知识结构
+
+<box border radius="xl" padding={3} gap={1}>
+  <box background="surface-secondary" radius="md" padding={3} align="center">
+    **呼吸系统**
+    <caption>提供气流与压力</caption>
+  </box>
+  <row justify="center"><icon name="arrow-down" color="secondary" size="lg"/></row>
+  <box background="surface-secondary" radius="md" padding={3} align="center">
+    **声带振动**
+    <caption>产生声源信号</caption>
+  </box>
+  <row justify="center"><icon name="arrow-down" color="secondary" size="lg"/></row>
+  <box background="surface-secondary" radius="md" padding={3} align="center">
+    **声道滤波与共鸣**
+    <caption>改变声音的频谱特征</caption>
+  </box>
+  <row justify="center"><icon name="arrow-down" color="secondary" size="lg"/></row>
+  <box background="surface-secondary" radius="md" padding={3} align="center">
+    **构音与声音辐射**
+    <caption>形成可听见的歌声与语言</caption>
+  </box>
+</box>
+
+这是一个便于学习的简化模型，实际发声时各个系统还存在相互作用。
+
+作为一名后端开发，你也可以用系统工程的思维来理解发声：不同子系统承担不同职责，最终的输出质量取决于整个系统的协调程度，而不是某个模块的性能越强越好。
+
+声乐训练的本质之一，就是提高整个发声系统的协调性和效率。
+
+# 四、课堂实践训练
+
+本节课的实践不以改善唱功为目标，而是以**感知、观察、理解**为目标。
+
+全程使用舒适的音高和接近日常说话的音量，不追求持续时间、音域或声音响度。
+
+{@body const exercises=[{t:"身体与声音状态检查",m:2},{t:"感知声带振动",m:3},{t:"感知音高变化",m:5},{t:"感知音色变化",m:5},{t:"感知音量变化",m:3},{t:"复盘与记录",m:2}]}
+{@body const [done,setDone]=DIL.useState([])}
+<card gap={3}>
+  <row>
+    <title>今日实践任务</title>
+    <spacer/>
+    <caption>{done.length}/6 项</caption>
+  </row>
+  <title size="2xl" tabularNums={true}>{exercises.filter((_,i)=>done.includes(i)).reduce((s,e)=>s+e.m,0)} / 20 <text color="secondary" size="sm">分钟</text></title>
+  <box background="surface-tertiary" radius="full" height="6px" clip={true}>
+    <box background="#47998C" height="6px" width={`${exercises.filter((_,i)=>done.includes(i)).reduce((s,e)=>s+e.m,0)*5}%`} radius="full"/>
+  </box>
+  {#each exercises as e,i}
+    <row align="center">
+      <checkbox checked={done.includes(i)} onChange={v=>setDone(old=>v?[...old,i]:old.filter(x=>x!==i))} lineThrough={done.includes(i)}>{e.t}</checkbox>
+      <spacer/>
+      <caption>{e.m} 分钟</caption>
+    </row>
+  {/each}
+</card>
+
+## 练习一：身体与声音状态检查（2分钟）
+
+自然站立或坐在椅子上，保持头部自然、肩膀舒适、下颌不刻意收紧。
+
+正常说一句话：“今天是我的第一节声乐课。”
+
+观察此时喉咙是否紧张、声音是否沙哑、说话是否费力。把日常说话状态作为今天的对照基准。
+
+## 练习二：感知声带振动（3分钟）
+
+<row align="start">
+  <AsyncImage query="person gently touching front of throat with two fingers voice vibration exercise" aspectRatio="3:4" maxWidth="116px"/>
+  <box flex={1}>
+    将手指轻轻放在喉部皮肤表面，不要按压。
+
+    先自然呼气，再用舒适的声音发出“嗯——”，持续约2～3秒，休息后重复3～5次。
+  </box>
+</row>
+
+接着尝试轻声发出“丝——”（s）和“滋——”（z）。
+
+观察两者在喉部的振动感有什么区别。
+
+思考：为什么同样有气流通过，喉部的振动感却不一样？
+
+注意，手指感受到的是传递到体表的振动，而不是直接摸到了声带。
+
+## 练习三：感知音高变化（5分钟）
+
+使用你的电钢琴完成这项练习。
+
+<box border radius="lg" padding={2} gap={2}>
+  <svg viewBox="0 0 350 140" width="100%">
+    {#each ["C3","D3","E3","F3","G3","A3","B3","C4","D4","E4","F4","G4","A4","B4"] as n,i}
+      <rect x={7+i*24} y="8" width="24" height="111" rx="2" fill={["C3","E3","G3"].includes(n)?"#C5E1D9":"#FAFAF8"} stroke="#888" strokeWidth=".7"/>
+      <text x={19+i*24} y="109" fontSize="9" fill="#333" textAnchor="middle">{n}</text>
+      {#if ["C3","E3","G3"].includes(n)}
+        <circle cx={19+i*24} cy="91" r="4" fill="#47998C"/>
+      {/if}
+    {/each}
+    {#each [0,1,3,4,5,7,8,10,11,12] as i}
+      <rect x={24+i*24} y="8" width="14" height="67" rx="2" fill="#292929"/>
+    {/each}
+    <text x="187" y="135" fontSize="10" fill="currentColor" textAnchor="middle">C4 为中央 C</text>
+  </svg>
+  <caption>可以先试听 C3、E3、G3，绿色标记仅为建议起点，并非你的指定音域。</caption>
+</box>
+
+操作方法：
+
+1. 弹奏C3，仔细听音高。
+2. 如果音高舒适，用轻声的“呜”模唱。
+3. 再尝试E3、G3，比较音高变化。
+4. 每个音持续2～3秒即可，中间正常呼吸。
+5. 如果任何一个音不舒服，直接跳过，或者移到更舒适的音高。
+
+本次练习不测试极限音域，也不要求三个音都能唱出来。
+
+观察自己的喉咙、下颌、颈部是否出现额外紧张，以及音高升高时是否不自觉地增大音量。
+
+## 练习四：感知音色变化（5分钟）
+
+在练习三中选择一个最舒适的音高，依次演唱：
+
+<grid columns={3} gap={2}>
+  {#each [{t:"啊",ipa:"/a/",rx:18,ry:24},{t:"衣",ipa:"/i/",rx:27,ry:7},{t:"呜",ipa:"/u/",rx:9,ry:10}] as v}
+    <grid-item>
+      <box border radius="lg" padding={2} align="center" gap={1}>
+        <svg viewBox="0 0 100 75" width="90px">
+          <path d={`M${50-v.rx-7} 37 Q50 ${37-v.ry-13} ${50+v.rx+7} 37 Q50 ${37+v.ry+13} ${50-v.rx-7} 37Z`} fill="#D69B91"/>
+          <ellipse cx="50" cy="37" rx={v.rx} ry={v.ry} fill="#653B3B"/>
+        </svg>
+        <title size="xl">{v.t}</title>
+        <caption>{v.ipa}</caption>
+      </box>
+    </grid-item>
+  {/each}
+</grid>
+<caption>元音口形的简化示意，不要求刻意模仿嘴型。</caption>
+
+每个元音演唱2～3秒，重复几次，中间休息。
+
+尽量保持音高和音量相近，观察声音听起来是否发生了变化，以及舌头、嘴唇和下颌的位置有什么不同。
+
+本次不需要判断哪种声音共鸣更好。
+
+## 练习五：感知音量变化（3分钟）
+
+选择一个舒适的音，先用较轻的声音唱“呜”，再用接近日常说话音量的声音唱同一个音。
+
+观察音量变化时，音高是否也发生了变化。
+
+不要尝试大声演唱，也不要为了维持轻声而刻意挤压喉咙。
+
+## 练习六：复盘与记录（2分钟）
+
+回顾整个练习过程，记录自己的真实感受。
+
+如果出现疼痛、灼热、明显紧张或沙哑，应立即停止发声练习，不需要坚持完成20分钟。如果日常唱歌经常出现这些症状，建议先进行专业嗓音检查。
+
+---
+
+# 五、课后作业与考核
+
+本节课作业分为理论理解、实践观察和实际演唱三个部分，总分100分。
+
+我不希望你只是复述教材里的文字，尽量使用自己的语言解释。
+
+## 作业A：理论理解（40分）
+
+{@body const questions=[{q:"声音是如何产生并被人耳听到的？",p:8},{q:"人体发声系统可以分为哪四个部分？各自承担什么职责？",p:8},{q:"为什么 A4 比 A3 高一个八度？唱高音与大声唱歌有什么区别？",p:8},{q:"为什么同样的音高、相近的音量，不同歌手唱出来的声音仍然不同？",p:8},{q:"有人说，高音唱不上去是因为气息不够，只要吸更多气、用力把气推出去，就能唱得更高。你如何理解这个说法？",p:8}]}
+{@body const [answers,setAnswers]=DIL.useState(["","","","",""])}
+{@body const [observations,setObservations]=DIL.useState(["","","","",""])}
+<card gap={4}>
+  <form gap={3} onSubmit={()=>GenUI.issueNewTurn("第01课课后作业提交\n\n作业A：理论理解\n"+questions.map((q,i)=>"问题"+(i+1)+"："+q.q+"\n回答："+(answers[i]||"未作答")).join("\n\n")+"\n\n作业B：实践观察\n"+["声带振动感受","音高变化感受","音色变化感受","音量变化感受","整体疲劳与紧张情况"].map((q,i)=>q+"："+(observations[i]||"未填写")).join("\n")+"\n请逐题批改、评分、分析薄弱知识点，并判断是否需要补充练习。实际演唱部分另行考核。")}>
+    {#each questions as q,i}
+      <box gap={2}>
+        <row align="start">
+          <box flex={1}>
+            **问题 {i+1}**
+          </box>
+          <caption>{q.p} 分</caption>
+        </row>
+        {q.q}
+        <textarea rows={4} placeholder="用自己的语言回答..." value={answers[i]} onChange={v=>setAnswers(old=>old.map((a,j)=>i===j?v:a))}/>
+      </box>
+      <divider/>
+    {/each}
+    <title size="lg">作业B：实践观察（30分）</title>
+    {#each [{t:"声带振动",q:"呼气、嗯、丝、滋这几种状态有什么区别？"},{t:"音高变化",q:"实际唱了哪些音？升高音高时身体有什么变化？"},{t:"音色变化",q:"啊、衣、呜听起来有什么区别？身体哪些部位发生了变化？"},{t:"音量变化",q:"轻声和正常音量演唱时，音高、喉部感受有什么区别？"},{t:"整体状态",q:"练习前后是否出现疲劳、紧张、沙哑或其他不适？"}] as item,i}
+      <box gap={2}>
+        **{i+1}. {item.t}**
+        <text size="sm">{item.q}</text>
+        <textarea rows={3} value={observations[i]} onChange={v=>setObservations(old=>old.map((a,j)=>i===j?v:a))} placeholder="记录实际感受，不需要追求标准答案"/>
+      </box>
+    {/each}
+    <button block submit disabled={answers.every(a=>!a.trim())&&observations.every(a=>!a.trim())}>提交理论与实践作业</button>
+  </form>
+</card>
+
+## 作业C：实际演唱（30分）
+
+请尝试录制一段约30～60秒的音频，不添加混响、美声、修音等效果。
+
+录音内容包括：
+
+- 用日常声音说一句完整的话。
+- 弹奏一个舒适的钢琴音，并用“呜”模唱。
+- 选择一个舒适的音，依次唱“啊、衣、呜”。
+- 使用同一个音，分别进行轻声和正常音量演唱。
+
+录音中不需要演唱高音，也不需要展示任何声乐技巧。
+
+如果当前聊天无法读取音频，我们就使用钢琴、音高检测工具和你的练习记录进行辅助评估，无法验证的部分暂不评分。
+
+# 六、本节课考核标准
+
+| 考核项目 | 分值 |
+|---|---:|
+| 声音与振动原理 | 8 |
+| 人体发声系统 | 8 |
+| 音高与音量理解 | 8 |
+| 音色与共鸣理解 | 8 |
+| 发声误区辨析 | 8 |
+| 实践观察与自我分析 | 30 |
+| 实际演唱表现 | 30 |
+| 总分 | 100 |
+
+通过标准为80分，同时必须掌握本节课的核心原理。实践观察主要考查你的观察能力和理解能力，不会因为你目前唱得不好而否定你的学习成果。
+
+<card gap={2}>
+  <row>
+    <icon name="book-open" size="xl"/>
+    <box flex={1} gap={0}>
+      **第01课 · 声音是如何产生的**
+      <caption>当前状态：已授课，等待作业</caption>
+    </box>
+  </row>
+  <divider/>
+  <row>
+    <icon name="check-circle" color="success"/>
+    理论知识讲解
+  </row>
+  <row>
+    <icon name="circle" color="secondary"/>
+    课堂实践训练
+  </row>
+  <row>
+    <icon name="circle" color="secondary"/>
+    课后作业批改
+  </row>
+  <row>
+    <icon name="circle" color="secondary"/>
+    掌握程度考核
+  </row>
+  <divider/>
+  <row>
+    <icon name="lock" color="secondary"/>
+    <box gap={1}>
+      **第02课：认识自己的声音与舒适音域**
+      <caption>通过本节课考核后解锁</caption>
+    </box>
+  </row>
+</card>
+
+最后，作为老师，我希望你今天牢牢记住一个核心概念：
+
+**唱歌不是单纯地控制气息，也不是单纯地控制声带，而是呼吸、声带、声道与构音系统共同协调的结果。**
+
+现阶段不要急着改变自己的发声方式。先学会认识声音，再学会观察声音，最后才是控制声音。

@@ -1,0 +1,13 @@
+<svg viewBox="0 0 180 270" width="100%" xmlns="http://www.w3.org/2000/svg" color="#192338">
+      <rect width="180" height="270" rx="3" fill="#EBE6DA" />
+      <text x="13" y="22" font-size="9" fill="#625A4D">城市历史博物馆</text>
+      <text x="12" y="61" font-size="30" fill="#51493C" font-weight="bold">千年瓷韵</text>
+      <text x="14" y="83" font-size="12" fill="#625A4D">古代陶瓷艺术展</text>
+      <ellipse cx="90" cy="217" rx="50" ry="6" fill="#C3BAA9" />
+      <path d="M73 99 H107 V118 C107 136 141 151 142 180 C144 207 121 216 90 216 C59 216 36 207 38 180 C39 151 73 136 73 118Z" fill="#A2AF9A" stroke="#7F8F7C" stroke-width="1" />
+      <path d="M54 157 Q90 145 126 157 M43 176 Q90 161 137 176 M47 195 Q90 181 133 195" fill="none" stroke="#D2D9C6" stroke-width="2" />
+      <ellipse cx="90" cy="99" rx="17" ry="4" fill="#71836D" />
+      <path d="M14 230 H166" stroke="#625A4D" opacity=".4" />
+      <text x="14" y="248" font-size="13" font-weight="bold" fill="#51493C">12.12 — 01.20</text>
+      <text x="14" y="261" font-size="9" fill="#625A4D">博物馆二楼展厅</text>
+    </svg>

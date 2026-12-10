@@ -1,0 +1,10 @@
+<svg viewBox="0 0 320 210" width="100%" xmlns="http://www.w3.org/2000/svg" color="#192338">
+    <rect width="320" height="210" rx="4" fill="#F0EDE5" />
+    <text x="22" y="26" font-size="9" fill="#73766D" letter-spacing="3">WEEKEND / OUTDOOR</text>
+    <text x="18" y="84" font-size="46" font-weight="bold" fill="#34483E" letter-spacing="-2">EXPLORE.</text>
+    <text x="22" y="116" font-size="17" font-weight="bold" fill="#34483E">走进自然，探索未知</text>
+    <path d="M22 135 H298" stroke="#34483E" opacity=".3" />
+    <text x="22" y="158" font-size="12" fill="#555D53">周末徒步体验活动</text>
+    <text x="22" y="177" font-size="10" fill="#73766D">12月12日 · 城市森林公园</text>
+    <text x="22" y="195" font-size="8" fill="#73766D">更多活动信息请咨询工作人员</text>
+  </svg>

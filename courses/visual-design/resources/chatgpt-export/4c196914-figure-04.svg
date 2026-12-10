@@ -1,0 +1,16 @@
+<svg viewBox="0 0 200 240" width="100%" xmlns="http://www.w3.org/2000/svg" color="#192338">
+      <rect width="200" height="240" rx="5" fill="#FFF6DB" />
+      <g font-family="Arial" font-weight="bold">
+        <text x="17" y="25" font-size="9" letter-spacing="2" fill="#23489B">LITTLE BUILDERS</text>
+        <text x="15" y="65" font-size="34" fill="#23489B">BUILD.</text>
+        <text x="15" y="101" font-size="34" fill="#23489B">PLAY.</text>
+      </g>
+      <circle cx="164" cy="29" r="17" fill="#EFC431" />
+      <rect x="29" y="156" width="60" height="46" rx="2" fill="#2563D9" />
+      <path d="M29 156 L59 112 L89 156Z" fill="#EB3937" />
+      <rect x="93" y="170" width="78" height="32" rx="2" fill="#EB3937" />
+      <rect x="93" y="131" width="38" height="38" rx="2" fill="#EFC431" />
+      <circle cx="151" cy="150" r="19" fill="#2563D9" />
+      <rect x="46" y="178" width="16" height="24" rx="8" fill="#FFF6DB" />
+      <text x="17" y="225" font-size="9" font-family="Arial" font-weight="bold" letter-spacing="1" fill="#23489B">IMAGINE. CREATE. EXPLORE.</text>
+    </svg>

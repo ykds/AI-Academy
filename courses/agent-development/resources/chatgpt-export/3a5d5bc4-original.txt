@@ -1,0 +1,126 @@
+结合我们刚才讨论的 Agent 开发和 Harness Engineering，你说的应该是 **Hermes Agent**。
+
+Hermes Agent 是由 Nous Research 开发的、采用 MIT 开源协议的通用自主智能体，同时也是一套完整的 **Agent Harness 实现**。它支持长期记忆、自主技能学习、工具调用、任务调度和多智能体协作，并且可以独立部署。<Cite refs={["turn814735search0","turn814735search3"]}/>
+
+## 一、Hermes 的架构
+
+下面是便于学习理解的简化概念架构，并非官方源码结构图。
+
+<box border radius="xl" padding={3} gap={2}>
+  <box background="surface-secondary" radius="md" padding={3} align="center">
+    **用户交互层**
+    <caption>CLI / Desktop / Telegram / Discord / Slack</caption>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box border={{size:2,color:"#5085cc"}} radius="lg" padding={3} gap={2}>
+    <title size="lg" color="#5085cc" textAlign="center">Hermes Agent Harness</title>
+    <grid columns={2} gap={2}>
+      {#each ["Agent Loop 执行循环","Context 上下文管理","Memory 长期记忆","Skills 技能学习","Tools 工具管理","MCP 协议接入","Subagent 子智能体","Scheduler 任务调度","Session 会话管理","Security 安全控制"] as item}
+        <grid-item>
+          <box border radius="md" padding={2} align="center"><text size="sm">{item}</text></box>
+        </grid-item>
+      {/each}
+    </grid>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box background="surface-secondary" radius="md" padding={3} align="center">
+        **LLM 模型层**
+        <caption>GPT / Claude / Gemini / 本地模型</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="surface-secondary" radius="md" padding={3} align="center">
+        **执行环境层**
+        <caption>Local / Docker / SSH / Cloud Sandbox</caption>
+      </box>
+    </grid-item>
+  </grid>
+</box>
+
+Hermes 不绑定某一个大语言模型，可以根据需要切换模型服务商。
+
+## 二、Hermes 的核心功能
+
+| 模块 | 功能 |
+|---|---|
+| Agent Loop | 自主执行多步骤任务 |
+| Context | 管理和压缩上下文 |
+| Memory | 跨会话记忆与历史检索 |
+| Skills | 自动创建、更新和复用技能 |
+| Tool Calling | 调用外部工具 |
+| MCP | 扩展外部工具与服务 |
+| Subagent | 子智能体委派与并行执行 |
+| Scheduler | 定时任务、自动化任务 |
+| Gateway | 接入不同消息平台 |
+| Sandbox | 提供不同的任务执行环境 |
+| Learning Loop | 从历史任务中积累经验 |
+
+<Cite refs={["turn814735search0","turn814735search1"]}/>
+
+## 三、Hermes 最有特色的地方：自我学习
+
+普通 Agent 通常依赖开发者预先设计的工具、指令和技能，而 Hermes 可以在完成任务后，将部分经验沉淀为可复用的技能。
+
+<box border radius="lg" padding={3}>
+  <svg viewBox="0 0 320 280" width="100%">
+    {#each [{x:160,y:30,t:"接收任务"},{x:250,y:105,t:"执行任务"},{x:220,y:220,t:"总结经验"},{x:100,y:220,t:"创建或更新技能"},{x:70,y:105,t:"复用技能"}] as n}
+      <rect x={n.x-55} y={n.y-18} width="110" height="36" rx="8" fill="#5085cc" fillOpacity=".12" stroke="#5085cc"/>
+      <text x={n.x} y={n.y+4} fontSize="12" textAnchor="middle" fill="currentColor">{n.t}</text>
+    {/each}
+    <g stroke="#888888" strokeWidth="1.5" fill="none" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M205 49 Q243 55 249 82 l-5 -6 m5 6 l4 -7"/>
+      <path d="M270 124 Q280 170 244 198 l3 -8 m-3 8 l8 -2"/>
+      <path d="M163 220 L157 220 l-5 -4 m5 4 l-5 4"/>
+      <path d="M76 200 Q42 164 61 128 l-7 4 m7 -4 l1 8"/>
+      <path d="M70 85 Q75 49 100 37 l-8 0 m8 0 l-5 6"/>
+    </g>
+    <text x="160" y="128" textAnchor="middle" fill="currentColor" fontSize="15" fontWeight="bold">Learning Loop</text>
+    <text x="160" y="149" textAnchor="middle" fill="currentColor" fontSize="12">持续积累经验</text>
+  </svg>
+</box>
+
+需要注意，这里的自我学习主要是指记忆、技能和执行经验的积累，**并不是自动训练或修改底层大模型的权重。**
+
+## 四、Hermes 与其他 Agent 技术的区别
+
+| 名称 | 定位 |
+|---|---|
+| GPT、Claude | 大语言模型 |
+| Hermes Models | Nous Research 的大语言模型系列 |
+| LangChain | LLM 应用开发框架 |
+| LangGraph | 有状态的 Agent 编排框架 |
+| MCP | 工具与上下文接入协议 |
+| Skills | 可复用的智能体技能规范 |
+| Harness Engineering | 智能体运行系统的设计与工程方法 |
+| Hermes Agent | 完整的开源 Agent Harness 及智能体应用 |
+| Claude Code | 面向软件开发的智能体 |
+| Codex | 面向软件开发的智能体 |
+
+## 五、Hermes 应该放在学习路线的哪里？
+
+我建议将 Hermes 纳入 **Harness Engineering 源码分析与实战** 模块。
+
+学习顺序可以是：
+
+1. Agent 基础原理
+2. 从零手写 Agent Loop
+3. Tool Calling
+4. Context Engineering
+5. Memory Engineering
+6. Skill Engineering
+7. Planning 与 Workflow
+8. Harness Engineering
+9. **Hermes Agent 源码分析**
+10. 独立设计并实现自己的 Agent Harness
+
+Hermes 非常适合作为学习 Agent 开发的参考项目，因为你可以通过一个完整的开源项目，了解之前学习的各个知识模块是如何整合到实际系统中的。
+
+## 六、官方资源
+
+- [GitHub 开源源码](https://github.com/NousResearch/hermes-agent)
+- [官方开发文档](https://hermes-agent.nousresearch.com/docs)
+- [Nous Research 官网](https://nousresearch.com/)
+
+**Harness Engineering 是你需要掌握的技术体系，Hermes Agent 则是可以用来研究这套技术体系的实际开源项目。**

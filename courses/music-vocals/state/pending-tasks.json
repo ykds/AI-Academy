@@ -1,0 +1,18 @@
+[
+  {
+    "id": "lesson-01-makeup",
+    "status": "awaiting_confirmation",
+    "required": true,
+    "evidence": [
+      "assessments.md"
+    ]
+  },
+  {
+    "id": "lesson-02-practice",
+    "status": "open",
+    "required": true,
+    "evidence": [
+      "assignments/02-range-practice.md"
+    ]
+  }
+]

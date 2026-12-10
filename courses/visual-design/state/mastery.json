@@ -1,0 +1,98 @@
+[
+  {
+    "id": "VD-VA-001",
+    "name": "区分个人偏好与设计质量",
+    "level": "mastered",
+    "last_verified": null,
+    "evidence": [
+      "assessments.md",
+      "learning-progress.md"
+    ],
+    "provenance": "用户提供的 V2.0 知识掌握示例，独立核验日期待补。"
+  },
+  {
+    "id": "VD-VA-002",
+    "name": "视觉证据与视觉感受",
+    "level": "mastered",
+    "last_verified": null,
+    "evidence": [
+      "assessments.md",
+      "learning-progress.md"
+    ],
+    "provenance": "用户提供的 V2.0 知识掌握示例，独立核验日期待补。"
+  },
+  {
+    "id": "VD-VH-001",
+    "name": "识别视觉注意力",
+    "level": "mastered",
+    "last_verified": null,
+    "evidence": [
+      "assessments.md",
+      "learning-progress.md"
+    ],
+    "provenance": "用户提供的 V2.0 知识掌握示例，独立核验日期待补。"
+  },
+  {
+    "id": "VD-VH-002",
+    "name": "识别视觉焦点",
+    "level": "mastered",
+    "last_verified": null,
+    "evidence": [
+      "assessments.md",
+      "learning-progress.md"
+    ],
+    "provenance": "用户提供的 V2.0 知识掌握示例，独立核验日期待补。"
+  },
+  {
+    "id": "VD-VH-004",
+    "name": "识别视觉层级",
+    "level": "basic",
+    "last_verified": null,
+    "evidence": [
+      "assessments.md",
+      "learning-progress.md"
+    ],
+    "provenance": "用户提供的 V2.0 知识掌握示例，独立核验日期待补。"
+  },
+  {
+    "id": "VD-VH-005",
+    "name": "规划信息层级",
+    "level": "basic",
+    "last_verified": null,
+    "evidence": [
+      "assessments.md",
+      "learning-progress.md"
+    ],
+    "provenance": "用户提供的 V2.0 知识掌握示例，独立核验日期待补。"
+  },
+  {
+    "id": "VD-VH-006",
+    "name": "根据受众需求调整优先级",
+    "level": "to_verify",
+    "last_verified": null,
+    "evidence": [
+      "assessments.md",
+      "learning-progress.md"
+    ],
+    "provenance": "用户提供的 V2.0 知识掌握示例，独立核验日期待补。"
+  },
+  {
+    "id": "VD-VH-003",
+    "name": "信息层级与视觉层级的关系",
+    "level": "to_verify",
+    "last_verified": null,
+    "evidence": [
+      "assessments.md",
+      "learning-progress.md"
+    ],
+    "provenance": "用户提供的 V2.0 知识掌握示例，独立核验日期待补。"
+  },
+  {
+    "id": "VD-VH-007",
+    "name": "影响视觉注意力的因素",
+    "level": "not_studied",
+    "last_verified": null,
+    "evidence": [],
+    "provenance": "用户提供的 V2.0 知识掌握示例，独立核验日期待补。"
+  }
+]

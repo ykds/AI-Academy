@@ -1,0 +1,11 @@
+<svg viewBox="0 0 340 205" width="100%" xmlns="http://www.w3.org/2000/svg" color="#192338">
+    <rect x="10" y="10" width="320" height="180" rx="12" fill="#D1A16D" fill-opacity=".16" stroke="#D1A16D" />
+    <text x="170" y="33" text-anchor="middle" font-size="13" fill="currentColor" font-weight="600">极限音域</text>
+    <text x="170" y="51" text-anchor="middle" font-size="10" fill="currentColor" opacity=".7">能够发出声音的范围</text>
+    <rect x="43" y="63" width="254" height="113" rx="10" fill="#719BC9" fill-opacity=".19" stroke="#719BC9" />
+    <text x="170" y="85" text-anchor="middle" font-size="13" fill="currentColor" font-weight="600">有效演唱音域</text>
+    <text x="170" y="102" text-anchor="middle" font-size="10" fill="currentColor" opacity=".7">能够稳定应用于歌曲的范围</text>
+    <rect x="81" y="113" width="178" height="50" rx="8" fill="#62A697" fill-opacity=".28" stroke="#62A697" />
+    <text x="170" y="134" text-anchor="middle" font-size="13" fill="currentColor" font-weight="600">舒适音域</text>
+    <text x="170" y="150" text-anchor="middle" font-size="10" fill="currentColor">轻松、自然的发声范围</text>
+  </svg>

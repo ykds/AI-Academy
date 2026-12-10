@@ -1,0 +1,810 @@
+上一节给你的「需求机会评分工具」有一个不足：虽然提供了六个评分维度，但没有明确数据来源、量化指标和评分标准。
+
+如果仅凭自己的感觉给需求强度打4分、商业潜力打5分，那么最终得到的综合评分再精确，也没有太大的参考价值。
+
+我们需要建立一套完整的方法：
+
+**明确指标 → 收集原始数据 → 数据清洗 → 量化评分 → 机会筛选 → 实际验证。**
+
+这一节，我会教你如何将相对抽象的市场需求转化成可以观察、记录和比较的数据。
+
+# 一、六个评分维度分别需要什么数据？
+
+先沿用上一节的评分模型。
+
+| 评分维度 | 权重 | 核心量化指标 |
+|---|---:|---|
+| 需求强度 | 20% | 主动求助比例、问题紧迫程度、解决问题的投入 |
+| 发生频率 | 10% | 单个用户遇到问题的次数 |
+| 市场规模 | 15% | 搜索热度、独立需求用户数量、内容受众规模 |
+| 商业潜力 | 25% | 付费证据、成交价格、潜在利润 |
+| 供给缺口 | 15% | 未解决问题比例、现有产品满意度 |
+| 个人适配度 | 15% | 制作时间、资金成本、专业能力、交付能力 |
+
+这六个维度分别回答不同的问题。例如，市场规模是有多少人需要，而发生频率是同一个人多久需要一次，不能混为一谈。
+
+下面的量化标准是为你的早期副业调研设计的**初始评分规则**，不是行业公认标准，也不是经过统计验证的成功概率模型。随着实际运营数据的积累，我们还需要调整它们。
+
+# 二、如何收集和量化每个维度？
+
+## 01. 需求强度（权重20%）
+
+需求强度衡量的是：**用户到底有多想获得某个结果，或者解决某个问题。**
+
+### 数据收集渠道
+
+| 数据来源 | 收集内容 |
+|---|---|
+| 小红书、抖音、B站 | 用户评论、求助、抱怨 |
+| 知乎、贴吧、行业论坛 | 用户主动提出的问题 |
+| 淘宝、闲鱼 | 求购、定制需求、购买评价 |
+| 用户访谈 | 问题造成的损失、时间投入 |
+| 软件评价 | 用户无法解决的问题 |
+
+### 量化方法
+
+假设你正在调研「AI 视频角色一致性」这个需求，收集100条相关用户表达，按照需求强度进行分类。
+
+<card gap={3}>
+  <title size="md">用户需求表达分布</title>
+  <caption>模拟样本，共100条独立用户表达</caption>
+  {#each [{s:1,t:"好奇",d:"这个看起来挺有意思",v:10},{s:2,t:"轻度兴趣",d:"有时间想学习一下",v:15},{s:3,t:"明确需求",d:"有没有保持人物一致的方法？",v:30},{s:4,t:"强烈需求",d:"试了很多工具，还是解决不了",v:25},{s:5,t:"迫切需求",d:"项目急着交付，愿意付费解决",v:20}] as p}
+    <box gap={1}>
+      <row>
+        **{p.s}分 · {p.t}**
+        <spacer/>
+        <text tabularNums={true}>{p.v}人</text>
+      </row>
+      <box height="10px" radius="sm" background="surface-tertiary">
+        <box height="10px" radius="sm" background="#0d9488" width={`${p.v}%`}/>
+      </box>
+      <caption>{p.d}</caption>
+    </box>
+  {/each}
+  <divider/>
+  <caption>样本平均需求强度</caption>
+  <title size="2xl" tabularNums>3.3 / 5</title>
+</card>
+
+计算公式：
+
+\[
+\frac{10×1+15×2+30×3+25×4+20×5}{100}=3.3
+\]
+
+因此，这个样本的需求强度评分为3.3分。
+
+但需要注意，如果你只收集求助帖，那么结果必然偏向高需求强度。应该同时收集普通用户的表达，并对重复用户进行去重。
+
+对于娱乐、情绪、审美类需求，可以将强度指标替换为主动寻找内容、持续追更、主动分享和重复消费等行为。
+
+---
+
+## 02. 发生频率（权重10%）
+
+发生频率衡量的是：同一个目标用户，在多长时间内会产生一次这样的需求。
+
+### 数据收集方式
+
+主要通过用户访谈、问卷、实际使用场景和用户行为记录来判断。
+
+例如：
+
+| 需求 | 假设的发生频率 |
+|---|---|
+| 制作结婚纪念视频 | 一次性或极低频 |
+| 制作个人简历 | 每年数次 |
+| 制作电商商品图片 | 每周数次 |
+| 生成自媒体文案 | 每天 |
+| 寻找娱乐内容 | 每天多次 |
+
+### 评分标准
+
+| 评分 | 单个用户的需求频率 |
+|---:|---|
+| 1分 | 一次性或一年一次以内 |
+| 2分 | 每年数次 |
+| 3分 | 每月1～3次 |
+| 4分 | 每周至少一次 |
+| 5分 | 每天至少一次 |
+
+假设你调查了20名自媒体创作者，得到以下结果。
+
+<Chart content={{"chartType":"bar","xKey":"frequency","series":[{"dataKey":"users","label":"用户人数","valueSuffix":"人"}],"data":[{"frequency":"一年以内","users":0},{"frequency":"每年数次","users":2},{"frequency":"每月数次","users":3},{"frequency":"每周","users":9},{"frequency":"每天","users":6}]}}/>
+
+平均频率得分：
+
+\[
+\frac{0×1+2×2+3×3+9×4+6×5}{20}=3.95
+\]
+
+约为4分。
+
+注意，低频需求不代表没有商业价值。例如婚礼、装修等需求虽然低频，但可能具有较高的客单价。因此不能仅凭这一项排除商业机会。
+
+---
+
+## 03. 市场规模（权重15%）
+
+市场规模是六个维度中比较难准确量化的一个。
+
+因为作为个人创作者，你很难拿到整个市场的真实用户数量。所以早期我们主要使用**代理指标**来估计市场需求的规模。
+
+### 可以收集的数据
+
+| 指标 | 数据来源 | 代表的意义 |
+|---|---|---|
+| 关键词搜索指数 | 百度指数、微信指数等 | 主动搜索需求 |
+| 相关话题热度 | 小红书、抖音、B站 | 内容关注程度 |
+| 近期需求帖子数量 | 各平台搜索结果 | 主动表达需求的活跃程度 |
+| 独立需求用户数量 | 评论区、论坛 | 样本中的实际需求人群 |
+| 对标账号数量 | 自媒体平台 | 市场活跃程度及竞争情况 |
+| 相关产品销量 | 电商及付费产品平台 | 部分商业需求 |
+
+可以尝试使用以下数据入口，具体数据覆盖和权限以平台实际提供为准。
+
+<box border radius="lg" gap={3} padding={3}>
+  <row align="center">
+    <favicon url="https://index.baidu.com/" size="32px"/>
+    <box flex={1} gap={1}>
+      **[百度指数](https://index.baidu.com/)**
+      <caption>关键词搜索趋势、需求变化</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <favicon url="https://trendinsight.oceanengine.com/" size="32px"/>
+    <box flex={1} gap={1}>
+      **[巨量算数](https://trendinsight.oceanengine.com/)**
+      <caption>内容趋势及相关人群研究</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <favicon url="https://trends.google.com/" size="32px"/>
+    <box flex={1} gap={1}>
+      **[Google Trends](https://trends.google.com/)**
+      <caption>搜索趋势、关键词相对热度比较</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <favicon url="https://www.xiaohongshu.com/" size="32px"/>
+    <box flex={1} gap={1}>
+      **[小红书](https://www.xiaohongshu.com/)**
+      <caption>人工收集笔记、评论、用户问题</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <favicon url="https://www.bilibili.com/" size="32px"/>
+    <box flex={1} gap={1}>
+      **[哔哩哔哩](https://www.bilibili.com/)**
+      <caption>人工分析视频、播放量、收藏及评论</caption>
+    </box>
+  </row>
+</box>
+
+初期不需要购买付费数据分析工具。尤其是你的每月预算只有500元，人工调研足以完成第一轮筛选。
+
+### 如何统一评分？
+
+我不建议直接规定搜索量达到10万就打5分，因为不同领域、不同平台的数据口径差异太大。
+
+更适合你的方法是**相对排名法**。
+
+假设你使用相同的平台、相同的时间范围、相同的采样方法，研究以下五个候选需求。
+
+<card gap={3}>
+  <title size="md">候选需求规模对比</title>
+  <caption>模拟数据：统一调研窗口内收集到的独立需求用户数量</caption>
+  {#each [{t:"AI 办公效率",v:820,s:5},{t:"AI 视频制作",v:540,s:4},{t:"AI 电商设计",v:320,s:3},{t:"AI 表情包定制",v:110,s:2},{t:"AI 宠物故事动画",v:45,s:1}] as p}
+    <box gap={1}>
+      <row>
+        **{p.t}**
+        <spacer/>
+        <text tabularNums={true}>{p.v}人</text>
+        <box width="36px"><caption textAlign="end">{p.s}分</caption></box>
+      </row>
+      <box height="14px" background="surface-tertiary" radius="sm">
+        <box height="14px" background="#0d9488" radius="sm" width={`${p.v/820*100}%`}/>
+      </box>
+    </box>
+  {/each}
+</card>
+
+如果有20个以上的候选需求，可以按照百分位进行评分。
+
+| 评分 | 相对市场规模 |
+|---:|---|
+| 5分 | 前20% |
+| 4分 | 20%～40% |
+| 3分 | 40%～60% |
+| 2分 | 60%～80% |
+| 1分 | 后20% |
+
+这种方法能够帮助你在候选需求之间进行比较，但不能代表真实的全市场用户规模。如果所有候选需求都很小，排名第一的需求也未必值得做。
+
+---
+
+## 04. 商业潜力（权重25%）
+
+这是整个评分模型中权重最高的维度，也是最需要认真调研的部分。
+
+商业潜力不能只看用户是否喜欢某个内容，而应该进一步研究市场中有没有真实的交易，以及这些交易能否形成利润。
+
+我建议拆成三个子指标。
+
+<box border radius="lg" padding={3} gap={3}>
+  <title size="md">商业潜力内部权重</title>
+  {#each [{t:"真实付费证据",v:50,d:"有没有人已经为此付费？"},{t:"单位交易贡献",v:25,d:"每成交一单能够留下多少钱？"},{t:"可重复盈利能力",v:25,d:"收入能否持续，是否严重依赖人工？"}] as p}
+    <box gap={1}>
+      <row>
+        **{p.t}**
+        <spacer/>
+        **{p.v}%**
+      </row>
+      <box height="10px" radius="sm" background="surface-tertiary">
+        <box height="10px" radius="sm" background="#0d9488" width={`${p.v}%`}/>
+      </box>
+      <caption>{p.d}</caption>
+    </box>
+  {/each}
+</box>
+
+### A. 真实付费证据
+
+去淘宝、闲鱼、小红书店铺、知识付费平台以及对标账号寻找证据。
+
+| 评分 | 证据标准 |
+|---:|---|
+| 1分 | 有证据表明用户主要接受免费方案 |
+| 2分 | 有付费询问，但缺乏实际成交证据 |
+| 3分 | 找到少量可信的真实成交证据 |
+| 4分 | 多个独立商家存在持续成交证据 |
+| 5分 | 多个商家长期成交，且存在复购或续费证据 |
+
+如果没有调研到任何信息，应该记录为「未知」，而不是直接打1分。
+
+### B. 单位交易贡献
+
+需要收集同类产品的售价、折扣、平台佣金、生成成本、售后成本及人工交付时间。
+
+计算方式：
+
+\[
+单位贡献=售价-单位可变成本
+\]
+
+为了适配你的副业收入目标，可以初步使用以下标准。
+
+| 评分 | 每单贡献 |
+|---:|---:|
+| 1分 | 10元以下 |
+| 2分 | 10～49元 |
+| 3分 | 50～199元 |
+| 4分 | 200～499元 |
+| 5分 | 500元及以上 |
+
+这项指标不能独立使用。一个每单赚5元但可以自动销售上千单的产品，可能比每单赚500元却需要人工服务一天的产品更适合你。
+
+### C. 可重复盈利能力
+
+| 评分 | 判断标准 |
+|---:|---|
+| 1分 | 一次性收入，交付成本高 |
+| 2分 | 每次成交都需要大量定制工作 |
+| 3分 | 部分流程可以标准化 |
+| 4分 | 产品或服务能够低成本重复交付 |
+| 5分 | 已验证稳定复购、续费或规模化销售 |
+
+对于广告型、娱乐型账号，则需要将真实付费证据替换为商单、平台分成、带货等收入证据，单位贡献也要采用对应的商业交易口径。
+
+### 商业潜力计算工具
+
+{@body const [pay,setPay]=DIL.useState(4)}
+{@body const [margin,setMargin]=DIL.useState(3)}
+{@body const [repeat,setRepeat]=DIL.useState(4)}
+{@body const commercial=pay*.5+margin*.25+repeat*.25}
+<card gap={3}>
+  {#each [{t:"真实付费证据",v:pay,f:setPay,w:50},{t:"单位交易贡献",v:margin,f:setMargin,w:25},{t:"可重复盈利能力",v:repeat,f:setRepeat,w:25}] as d}
+    <row>
+      <label>{d.t}（{d.w}%）</label>
+      <spacer/>
+      **{d.v}分**
+    </row>
+    <slider min={1} max={5} step={1} value={d.v} onChange={d.f}/>
+  {/each}
+  <divider/>
+  <caption>商业潜力评分</caption>
+  <title size="2xl" tabularNums>{commercial.toFixed(2)} / 5</title>
+  <caption>计入综合评分的分值：{(commercial/5*25).toFixed(2)} / 25</caption>
+</card>
+
+---
+
+## 05. 供给缺口（权重15%）
+
+有需求不代表有机会。
+
+如果市场上已经存在大量能够充分满足用户需求的产品，而且价格极低，那么你进入这个市场可能很难建立优势。
+
+供给缺口衡量的是：**市场中有多少需求尚未被有效满足。**
+
+### 数据收集方式
+
+研究同类产品的差评、用户使用反馈、教程评论、替代方案，以及用户尝试多种方案后依然无法解决的问题。
+
+假设你正在研究AI视频角色一致性需求，收集100条明确描述解决结果的用户反馈。
+
+<card gap={3}>
+  <title size="md">现有解决方案反馈</title>
+  <caption>模拟调研结果</caption>
+  <box direction="row" height="30px" radius="md" clip={true} gap={0}>
+    {#each [{v:35,c:"#0d9488"},{v:30,c:"#94a3b8"},{v:35,c:"#dc2626"}] as p}
+      <box width={`${p.v}%`} background={p.c} align="center" justify="center">
+        <text color="#ffffff" weight="medium" size="sm">{p.v}%</text>
+      </box>
+    {/each}
+  </box>
+  {#each [{t:"已经有效解决",v:35,c:"#0d9488"},{t:"部分解决，仍存在明显不足",v:30,c:"#94a3b8"},{t:"没有解决",v:35,c:"#dc2626"}] as p}
+    <row align="center">
+      <box size="10px" background={p.c} radius="sm"/>
+      {p.t}
+      <spacer/>
+      **{p.v}人**
+    </row>
+  {/each}
+</card>
+
+为了区分部分解决与完全未解决，可以设置：
+
+\[
+缺口率=\frac{未解决数+部分解决数×0.5}{有效样本数}
+\]
+
+本例：
+
+\[
+\frac{35+30×0.5}{100}=50\%
+\]
+
+### 初步评分规则
+
+| 评分 | 样本供给缺口率 |
+|---:|---:|
+| 1分 | 10%以下 |
+| 2分 | 10%～不足25% |
+| 3分 | 25%～不足40% |
+| 4分 | 40%～不足60% |
+| 5分 | 60%及以上 |
+
+在这个模拟案例中，供给缺口为4分。
+
+需要特别注意：差评用户天然更容易表达不满，所以只收集差评会严重高估供给缺口。必须同时收集正面和负面反馈。
+
+此外，有些供给缺口长期存在，是因为技术难度太高或者解决成本太大，并不一定意味着存在可盈利的机会。
+
+---
+
+## 06. 个人适配度（权重15%）
+
+这个维度不需要研究市场，而是研究你自己。
+
+结合你的实际情况：
+
+- 每天投入1～2小时。
+- 每月预算500元以内。
+- 暂时不露脸，但可以配音。
+- 希望实现月收入3000～10000元。
+- 具有一定的软件技术基础。
+
+我们需要测量实际的内容生产和产品交付成本，而不是简单判断自己是否感兴趣。
+
+| 子指标 | 权重 | 数据收集方法 |
+|---|---:|---|
+| 专业能力 | 25% | 尝试独立完成一个真实项目 |
+| 内容制作时间 | 25% | 记录制作3份样稿的平均耗时 |
+| 资金成本 | 20% | 估算工具、素材、运营支出 |
+| 长期创作意愿 | 15% | 连续实践7天，观察真实感受 |
+| 交付可行性 | 15% | 测试一次完整产品或服务交付 |
+
+例如，针对内容制作时间，可以先制定如下评分标准。
+
+| 评分 | 单条内容平均耗时 |
+|---:|---:|
+| 5分 | 30分钟以内 |
+| 4分 | 30～60分钟 |
+| 3分 | 1～2小时 |
+| 2分 | 2～4小时 |
+| 1分 | 超过4小时 |
+
+针对资金成本：
+
+| 评分 | 每月预计运营成本 |
+|---:|---:|
+| 5分 | 0～50元 |
+| 4分 | 超过50～150元 |
+| 3分 | 超过150～300元 |
+| 2分 | 超过300～500元 |
+| 1分 | 超过500元 |
+
+你的实际预算上限是500元，因此超过这个预算的候选方向，还应额外标记为不符合当前约束，而不是依靠其他指标的高分来弥补。
+
+个人适配度最好在第二轮调研时评估，因为只有真正尝试制作内容、交付产品，你才能知道实际成本。
+
+# 三、如何实际进行一次市场数据采集？
+
+我们不能为了获得评分而漫无目的地刷几百个视频，需要制定统一的采样流程。
+
+假设你选择了「AI 视频制作」作为研究领域，这里仅用于演示，并不是确定你的账号定位。
+
+## 第一步：建立关键词库
+
+| 关键词类型 | 示例 |
+|---|---|
+| 核心词 | AI视频、AI动画 |
+| 问题词 | AI视频人物不一致 |
+| 教程词 | AI视频制作教程 |
+| 成本词 | AI视频制作多少钱 |
+| 购买词 | AI视频定制、AI动画代做 |
+| 抱怨词 | AI视频效果差、AI视频太贵 |
+| 替代词 | AI视频工具替代方案 |
+
+一个领域可以先准备5～10个核心关键词，然后根据搜索结果逐渐扩展。
+
+## 第二步：统一采样规则
+
+初期针对每一个候选领域，可以采用以下调研规模。
+
+<card gap={3}>
+  <title size="md">单个领域标准采样方案</title>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <caption>内容样本</caption>
+      <title size="2xl">30 条</title>
+    </grid-item>
+    <grid-item>
+      <caption>用户评论</caption>
+      <title size="2xl">100 条</title>
+    </grid-item>
+    <grid-item>
+      <caption>对标账号</caption>
+      <title size="2xl">10 个</title>
+    </grid-item>
+    <grid-item>
+      <caption>商业产品</caption>
+      <title size="2xl">10 个</title>
+    </grid-item>
+    <grid-item>
+      <caption>主要内容时间范围</caption>
+      <title size="xl">近90天</title>
+    </grid-item>
+    <grid-item>
+      <caption>调研平台</caption>
+      <title size="xl">2～3 个</title>
+    </grid-item>
+  </grid>
+  <divider/>
+  <caption>这是第二轮深入调研的建议采样目标，不是统计学意义上的代表性样本。第一轮可以将采样量缩小至三分之一。</caption>
+</card>
+
+注意不要只选择爆款内容。建议同时采集高互动、中等互动和低互动的内容，并记录发布时间及账号规模。
+
+否则你看到的全部都是成功案例，就容易产生幸存者偏差。
+
+## 第三步：建立四张原始数据表
+
+我建议使用 Excel 或飞书多维表格进行记录，不需要一开始就开发自动化采集系统。
+
+### 表1：内容数据表
+
+用于分析用户关注什么内容，以及哪些需求容易获得传播。
+
+| 字段 | 示例数据 |
+|---|---|
+| 内容ID | C001 |
+| 平台 | 小红书 |
+| 关键词 | AI角色一致性 |
+| 标题 | 如何保持AI人物形象一致 |
+| 发布时间 | 记录实际日期 |
+| 粉丝数 | 3000 |
+| 点赞数 | 1200 |
+| 收藏数 | 860 |
+| 评论数 | 90 |
+| 内容形式 | 图文 |
+| 原始链接 | 保存实际链接 |
+
+可以进一步计算收藏与点赞比、评论与点赞比、单位粉丝互动量等辅助指标。
+
+但收藏数除以点赞数不是真正的收藏率。只有获得曝光量或阅读量等合适的分母，才能计算对应的行为转化率。
+
+### 表2：用户需求表
+
+这是最重要的一张表。
+
+| 字段 | 示例数据 |
+|---|---|
+| 需求ID | D001 |
+| 来源内容ID | C001 |
+| 用户标识 | 匿名编号 |
+| 用户原话 | 每个镜头人物都不一样 |
+| 用户身份 | AI视频创作者（待确认） |
+| 使用场景 | 制作连续动画 |
+| 需求标签 | 角色一致性 |
+| 需求强度 | 4 |
+| 发生频率 | 未知 |
+| 解决状态 | 未解决 |
+| 付费证据 | 未发现 |
+| 原始链接 | 保存实际链接 |
+
+重点是将**原始事实与自己的分析分开记录**。
+
+例如用户说「人物每次都不一样」是原始事实，而你判断他的需求强度为4分，则属于主观编码。
+
+### 表3：商业产品表
+
+| 字段 | 示例数据 |
+|---|---|
+| 产品ID | P001 |
+| 产品名称 | AI视频制作工作流 |
+| 需求标签 | 角色一致性 |
+| 产品类型 | 数字产品 |
+| 当前售价 | 99元 |
+| 可见销量 | 300 |
+| 销量统计周期 | 未知 |
+| 主要差评 | 操作步骤复杂 |
+| 交付方式 | 数字文件 |
+| 复购可能性 | 待验证 |
+| 原始链接 | 保存实际链接 |
+
+不能直接将平台展示的累计销量当作月销量，也不能将售价乘以累计销量认定为商家的真实收入。这里还可能存在折扣、退款、虚假销量、价格变化等因素。
+
+### 表4：个人生产成本表
+
+| 字段 | 示例数据 |
+|---|---|
+| 内容类型 | AI动画短视频 |
+| 成品时长 | 60秒 |
+| 选题耗时 | 10分钟 |
+| 文案耗时 | 15分钟 |
+| 素材生成耗时 | 25分钟 |
+| 剪辑耗时 | 30分钟 |
+| 总耗时 | 80分钟 |
+| 工具消耗 | 8元 |
+| 生成失败次数 | 3次 |
+| 主观创作意愿 | 4/5 |
+
+以上四张表中的数据都是教学示例，正式调研时需要替换成真实记录。
+
+# 四、从原始数据到综合评分
+
+假设通过调研，我们已经获得了三个候选需求的初步评分。
+
+<card gap={3}>
+  <title size="md">候选需求综合评估示例</title>
+  <caption>以下均为虚构评分，用于演示计算方式</caption>
+  <table>
+    <table-row>
+      <table-cell>维度</table-cell>
+      <table-cell align="end">权重</table-cell>
+      <table-cell align="end">AI办公</table-cell>
+      <table-cell align="end">AI视频</table-cell>
+      <table-cell align="end">原创IP</table-cell>
+    </table-row>
+    {#each [{t:"需求强度",w:20,a:4.2,b:4.5,c:3.2},{t:"发生频率",w:10,a:4.8,b:3.8,c:3.5},{t:"市场规模",w:15,a:4.5,b:4.2,c:3.5},{t:"商业潜力",w:25,a:4.0,b:4.0,c:3.0},{t:"供给缺口",w:15,a:2.5,b:4.0,c:4.0},{t:"个人适配",w:15,a:4.5,b:3.0,c:3.8}] as d}
+      <table-row>
+        <table-cell>{d.t}</table-cell>
+        <table-cell align="end">{d.w}%</table-cell>
+        <table-cell align="end">{d.a.toFixed(1)}</table-cell>
+        <table-cell align="end">{d.b.toFixed(1)}</table-cell>
+        <table-cell align="end">{d.c.toFixed(1)}</table-cell>
+      </table-row>
+    {/each}
+    <table-row>
+      <table-cell>**综合评分**</table-cell>
+      <table-cell align="end">100%</table-cell>
+      <table-cell align="end">**80.3**</table-cell>
+      <table-cell align="end">**79.2**</table-cell>
+      <table-cell align="end">**68.7**</table-cell>
+    </table-row>
+  </table>
+  <divider/>
+  {#each [{t:"AI办公",v:80.3},{t:"AI视频",v:79.2},{t:"原创IP",v:68.7}] as d}
+    <box gap={1}>
+      <row>
+        **{d.t}**
+        <spacer/>
+        **{d.v}**
+      </row>
+      <box height="14px" radius="sm" background="surface-tertiary">
+        <box height="14px" radius="sm" background="#0d9488" width={`${d.v}%`}/>
+      </box>
+    </box>
+  {/each}
+</card>
+
+计算公式为：
+
+\[
+综合评分=\sum_{i=1}^{6}\frac{维度得分_i}{5}×权重_i
+\]
+
+但你不能看到AI办公80.3分、AI视频79.2分，就认为AI办公一定更好。
+
+这1.1分的差距很可能小于采样误差和主观评分误差。
+
+评分的目的，是筛选出值得进一步投入时间验证的需求，而不是替你做出最终决策。
+
+# 五、增加一个重要指标：证据置信度
+
+这是我建议对上一节评分工具做出的重要升级。
+
+**需求评分和证据置信度必须分开。**
+
+例如，两个机会都获得80分，但一个只是根据自己的想法评分，另一个已经拥有大量真实的用户反馈和成交证据，那么两者显然不能同等看待。
+
+| 证据等级 | 判断标准 |
+|---|---|
+| E0 · 无证据 | 纯粹是个人猜想 |
+| E1 · 初步信号 | 少量搜索结果、评论或个别案例 |
+| E2 · 重复信号 | 多个独立账号、用户反复表达 |
+| E3 · 深入调研 | 系统采样、用户访谈、可信交易证据 |
+| E4 · 实际验证 | 自己的内容测试、成交或重复购买 |
+
+<card gap={3}>
+  <title size="md">机会评分与证据置信度</title>
+  <svg viewBox="0 0 340 255" width="100%">
+    <rect x="42" y="16" width="135" height="98" fill="#d97706" fillOpacity=".08"/>
+    <rect x="177" y="16" width="135" height="98" fill="#0d9488" fillOpacity=".10"/>
+    <rect x="42" y="114" width="135" height="98" fill="#94a3b8" fillOpacity=".07"/>
+    <rect x="177" y="114" width="135" height="98" fill="#94a3b8" fillOpacity=".12"/>
+    <g stroke="currentColor" strokeOpacity=".4" strokeWidth="1">
+      <path d="M42 16 V212 H312" fill="none"/>
+      <path d="M177 16 V212 M42 114 H312" strokeDasharray="4 4"/>
+    </g>
+    <g fontSize="10" fill="currentColor" opacity=".8">
+      <text x="110" y="34" textAnchor="middle">重点收集证据</text>
+      <text x="245" y="34" textAnchor="middle">优先实际验证</text>
+      <text x="110" y="198" textAnchor="middle">暂时观察</text>
+      <text x="245" y="198" textAnchor="middle">暂不优先</text>
+      <text x="34" y="21" textAnchor="end">100</text>
+      <text x="34" y="117" textAnchor="end">50</text>
+      <text x="34" y="216" textAnchor="end">0</text>
+      {#each ["E0","E1","E2","E3","E4"] as t,i}<text x={42+i*67.5} y="227" textAnchor="middle">{t}</text>{/each}
+      <text x="177" y="247" textAnchor="middle" fontSize="12">证据置信度</text>
+      <text x="12" y="115" textAnchor="middle" transform="rotate(-90 12 115)">需求评分</text>
+    </g>
+    <circle cx="109.5" cy="45.4" r="6" fill="#d97706"/>
+    <text x="119" y="58" fontSize="11" fill="currentColor">机会 A</text>
+    <circle cx="244.5" cy="55.2" r="6" fill="#0d9488"/>
+    <text x="254" y="69" fontSize="11" fill="currentColor">机会 B</text>
+    <circle cx="177" cy="126" r="6" fill="#64748b"/>
+    <text x="187" y="140" fontSize="11" fill="currentColor">机会 C</text>
+  </svg>
+  <caption>示意：机会A虽然评分更高，但证据较弱；机会B评分略低，却更值得优先开展实际验证。</caption>
+</card>
+
+另外，如果某个维度缺乏数据，应当留空，标记待验证，而不是默认填3分。
+
+# 六、升级版需求机会评分工具
+
+这个版本支持未知数据、单项证据等级和小数评分，比之前的版本更适合实际市场调研。
+
+{@body const dims=[{t:"需求强度",w:20},{t:"发生频率",w:10},{t:"市场规模",w:15},{t:"商业潜力",w:25},{t:"供给缺口",w:15},{t:"个人适配度",w:15}]}
+{@body const [name,setName]=DIL.useState("")}
+{@body const [values,setValues]=DIL.useState(["","","","","",""])}
+{@body const [evidences,setEvidences]=DIL.useState(["0","0","0","0","0","0"])}
+{@body const [notes,setNotes]=DIL.useState(["","","","","",""])}
+{@body const valid=values.map((v,i)=>v.trim()!==""&&Number.isFinite(Number(v))&&Number(v)>=1&&Number(v)<=5&&Number(evidences[i])>0)}
+{@body const covered=dims.reduce((s,d,i)=>s+(valid[i]?d.w:0),0)}
+{@body const points=dims.reduce((s,d,i)=>s+(valid[i]?Number(values[i])*d.w/5:0),0)}
+{@body const ev=dims.reduce((s,d,i)=>s+(valid[i]?Number(evidences[i])*d.w:0),0)}
+<card gap={3}>
+  <title size="lg">需求机会评估 V2.0</title>
+  <label>候选需求名称</label>
+  <input value={name} onChange={setName} placeholder="例如：电商商家的商品图片制作需求"/>
+  {#each dims as d,i}
+    <divider/>
+    <row>
+      **{d.t}**
+      <spacer/>
+      <caption>权重 {d.w}%</caption>
+    </row>
+    <grid columns={2} gap={2}>
+      <grid-item>
+        <label>评分（1～5分）</label>
+        <input inputType="number" value={values[i]} invalid={values[i]!==""&&(!Number.isFinite(Number(values[i]))||Number(values[i])<1||Number(values[i])>5)} placeholder="未知" onChange={v=>setValues(old=>old.map((x,j)=>j===i?v:x))}/>
+      </grid-item>
+      <grid-item>
+        <label>证据等级</label>
+        <select value={evidences[i]} onChange={v=>setEvidences(old=>old.map((x,j)=>j===i?v:x))} options={[{label:"E0 无证据",value:"0"},{label:"E1 初步信号",value:"1"},{label:"E2 重复信号",value:"2"},{label:"E3 深入调研",value:"3"},{label:"E4 实际验证",value:"4"}]}/>
+      </grid-item>
+    </grid>
+    <textarea rows={2} value={notes[i]} onChange={v=>setNotes(old=>old.map((x,j)=>j===i?v:x))} placeholder="记录数据来源、样本量、计算过程或原始链接"/>
+  {/each}
+  <divider/>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <caption>已调研部分的归一化评分</caption>
+      <title size="2xl" tabularNums>{covered?(points/covered*100).toFixed(1):"—"}</title>
+    </grid-item>
+    <grid-item>
+      <caption>有效数据权重覆盖率</caption>
+      <title size="2xl" tabularNums>{covered}%</title>
+    </grid-item>
+    <grid-item>
+      <caption>已评分项目的证据等级均值</caption>
+      <title size="xl">{covered?(ev/covered).toFixed(1)+" / 4":"—"}</title>
+    </grid-item>
+    <grid-item>
+      <caption>完整综合评分</caption>
+      <title size="xl">{covered===100?points.toFixed(1)+" / 100":"数据不足"}</title>
+    </grid-item>
+  </grid>
+  <box height="8px" background="surface-tertiary" radius="full">
+    <box height="8px" background="#0d9488" radius="full" width={`${covered}%`}/>
+  </box>
+  <text color="secondary" size="sm">{covered===0?"尚未收集有效数据。":covered<100?"目前只有部分数据，归一化评分不能用于直接比较完整调研的需求。":"已完成全部维度的初步评分，接下来检查证据质量并进行实际验证。"}</text>
+  <button block variant="outline" onClick={()=>GenUI.copy("需求机会评估："+(name||"未命名")+"\n"+dims.map((d,i)=>d.t+"："+(valid[i]?values[i]:"待验证")+"；证据 E"+evidences[i]+"；依据："+notes[i]).join("\n")+"\n数据覆盖率："+covered+"%\n综合评分："+(covered===100?points.toFixed(1):"数据不足"))}><icon name="copy" size="sm"/> 复制调研评估结果</button>
+</card>
+
+# 七、你现在应该怎么做？
+
+你目前连感兴趣的赛道都还没有确定，所以我不建议直接针对某个需求开展几百条数据的深入调研，那样的时间成本太高。
+
+更适合你的是采用三轮筛选法。
+
+<box border radius="xl" padding={3} gap={2}>
+  <box background="surface-secondary" radius="lg" padding={3} gap={1}>
+    <caption>第一轮 · 广度探索</caption>
+    <title size="lg">发现20～30个候选需求</title>
+    每个需求投入约5～10分钟，寻找基本的需求信号与潜在商业机会。
+    <caption>预计投入：2～5小时</caption>
+  </box>
+  <row justify="center"><icon name="arrow-down" color="secondary"/></row>
+  <box width="88%" background="surface-secondary" radius="lg" padding={3} gap={1}>
+    <caption>第二轮 · 深度调研</caption>
+    <title size="lg">筛选5～8个候选需求</title>
+    系统收集内容、评论、产品、交易数据，建立六维评分。
+    <caption>预计投入：10～24小时</caption>
+  </box>
+  <row justify="center"><icon name="arrow-down" color="secondary"/></row>
+  <box width="76%" background="surface-secondary" radius="lg" padding={3} gap={1}>
+    <caption>第三轮 · 实际验证</caption>
+    <title size="lg">测试2～3个方向</title>
+    制作样稿、发布内容、测试用户反馈及付费意愿。
+    <caption>预计投入：10～20小时</caption>
+  </box>
+  <row justify="center"><icon name="arrow-down" color="secondary"/></row>
+  <box width="64%" background="surface" border radius="lg" padding={3} align="center">
+    <title size="lg">确定初始定位</title>
+    <caption>基于市场证据，而不是个人猜想</caption>
+  </box>
+</box>
+
+这些时间是你实际执行调研时的参考投入预算，不需要严格按照时间完成。
+
+# 八、第一次实操作业
+
+我们暂时不要使用完整的六维评分工具，先训练最基础的数据采集能力。
+
+今天你可以打开小红书或者B站，花30～60分钟进行开放式市场观察。
+
+目标是找到5个不同领域的需求，每个需求至少保存3条真实的用户表达，并记录以下内容。
+
+| 记录字段 | 填写内容 |
+|---|---|
+| 所属领域 | 不限于AI |
+| 目标用户 | 谁存在这个需求 |
+| 用户原话 | 至少3条 |
+| 原始链接 | 对应内容或评论 |
+| 使用场景 | 在什么情况下产生需求 |
+| 现有解决方案 | 用户现在如何解决 |
+| 现有方案不足 | 用户有哪些不满意 |
+| 付费证据 | 已发现或未知 |
+| 潜在商业机会 | 你的初步假设 |
+
+完成后，你可以将这5个需求及原始数据发给我。我会带你逐条分析，判断哪些是真实需求、哪些只是表面兴趣、哪些具备进一步调研的价值，以及如何根据你收集的证据进行量化评分。
+
+**先学会采集可靠的原始数据，再学习评分。评分是需求研究的结果，而不是需求研究的起点。**

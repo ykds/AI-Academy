@@ -1,0 +1,43 @@
+<svg viewBox="0 0 320 340" width="100%" xmlns="http://www.w3.org/2000/svg" color="#192338">
+    <defs>
+      <linearGradient id="watchcase022b" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="#D6DDE0" />
+        <stop offset=".5" stop-color="#88949D" />
+        <stop offset="1" stop-color="#515F69" />
+      </linearGradient>
+      <linearGradient id="watchbg022b" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="#273642" />
+        <stop offset="1" stop-color="#101B23" />
+      </linearGradient>
+    </defs>
+    <rect width="320" height="340" rx="4" fill="url(#watchbg022b)" />
+    <text x="20" y="26" font-size="10" letter-spacing="3" fill="#A8B7C0">NOVA WATCH PRO</text>
+    <text x="16" y="95" font-size="65" font-weight="bold" letter-spacing="-3" fill="#E4C89D">1299</text>
+    <text x="185" y="95" font-size="22" fill="#E4C89D">元</text>
+    <g transform="translate(160 201) rotate(-12)">
+      <rect x="-29" y="-91" width="58" height="182" rx="16" fill="#667680" />
+      <circle cx="0" cy="60" r="3" fill="#26343E" />
+<circle cx="0" cy="70" r="3" fill="#26343E" />
+<circle cx="0" cy="80" r="3" fill="#26343E" />
+      <rect x="-53" y="-56" width="106" height="112" rx="27" fill="url(#watchcase022b)" />
+      <rect x="-46" y="-49" width="92" height="98" rx="22" fill="#10171D" />
+      <rect x="53" y="-15" width="7" height="25" rx="3" fill="#A6B0B7" />
+      <circle r="33" stroke="#627B85" stroke-width="2" fill="none" />
+      <line x1="0.000" y1="26.000" x2="0.000" y2="30.000" stroke="#B3C0C8" stroke-width="1.5" />
+<line x1="13.000" y1="22.517" x2="15.000" y2="25.981" stroke="#B3C0C8" stroke-width="1.5" />
+<line x1="22.517" y1="13.000" x2="25.981" y2="15.000" stroke="#B3C0C8" stroke-width="1.5" />
+<line x1="26.000" y1="0.000" x2="30.000" y2="0.000" stroke="#B3C0C8" stroke-width="1.5" />
+<line x1="22.517" y1="-13.000" x2="25.981" y2="-15.000" stroke="#B3C0C8" stroke-width="1.5" />
+<line x1="13.000" y1="-22.517" x2="15.000" y2="-25.981" stroke="#B3C0C8" stroke-width="1.5" />
+<line x1="0.000" y1="-26.000" x2="0.000" y2="-30.000" stroke="#B3C0C8" stroke-width="1.5" />
+<line x1="-13.000" y1="-22.517" x2="-15.000" y2="-25.981" stroke="#B3C0C8" stroke-width="1.5" />
+<line x1="-22.517" y1="-13.000" x2="-25.981" y2="-15.000" stroke="#B3C0C8" stroke-width="1.5" />
+<line x1="-26.000" y1="-0.000" x2="-30.000" y2="-0.000" stroke="#B3C0C8" stroke-width="1.5" />
+<line x1="-22.517" y1="13.000" x2="-25.981" y2="15.000" stroke="#B3C0C8" stroke-width="1.5" />
+<line x1="-13.000" y1="22.517" x2="-15.000" y2="25.981" stroke="#B3C0C8" stroke-width="1.5" />
+      <path d="M-14 -17 L0 0 L22 -13" stroke="#E1E8EB" stroke-width="2.5" fill="none" stroke-linecap="round" />
+      <circle r="3" fill="#E4C89D" />
+    </g>
+    <text x="20" y="307" font-size="12" fill="#CBD5DC">14天超长续航 · 全天健康监测</text>
+    <text x="20" y="326" font-size="9" fill="#9BAAB5">12月20日正式上市</text>
+  </svg>

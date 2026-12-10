@@ -1,0 +1,346 @@
+好。从现在开始，我会正式以你的设计老师身份带你学习。
+
+而且我想先明确一件事：**我们不是进行普通的设计知识问答，而是建立一套有教学大纲、有课堂、有作业、有考试、有学习进度管理的长期课程。**
+
+你不需要自己规划学什么，也不需要判断什么时候该进入下一阶段。这些由我负责。
+
+我会对你的学习成果负责到底。没有达到要求，就不进入下一课。
+
+# 一、我们的课程定位
+
+<box border radius="xl" padding={3} gap={2}>
+  <badge color="success">正式开课</badge>
+  <title size="2xl">视觉设计与 AI 创作系统课程</title>
+  <text color="secondary" size="sm">从零基础开始，逐步建立专业的视觉审美和设计表达能力。</text>
+  <divider color="subtle"/>
+  **最终培养目标**
+
+  1. 看到一张图片，能够判断它的设计水平。
+  2. 能够分析优秀作品的设计逻辑。
+  3. 掌握配色、排版、构图、光影等视觉基础。
+  4. 能够独立提出完整的视觉设计方案。
+  5. 能够通过 AI 将设计想法转化为图片和视频。
+  6. 能够独立评价、修改和优化 AI 作品。
+</box>
+
+我们的学习重点是纯视觉审美，特别关注配色、排版、留白、秩序感和高级感，而不是一开始就钻研复杂的软件操作。 
+
+# 二、完整课程大纲
+
+我把整个学习过程划分成 8 个阶段。
+
+<box border radius="xl" padding={3} gap={3}>
+  <list connector="solid" marker="number" gap={3}>
+    <list-item>
+      <row align="center" justify="between">
+        **第一阶段：视觉审美基础**
+        <badge color="success">当前阶段</badge>
+      </row>
+      <text color="secondary" size="sm">学习内容：</text>
+      - 什么是设计？什么是审美？
+      - 如何判断一张图好不好看？
+      - 什么是高级感？什么是廉价感？
+      - 视觉层级与视觉注意力
+      - 留白、克制、秩序与统一性
+
+      **阶段考核：** 能够独立分析和评价设计作品。
+    </list-item>
+    <list-item>
+      **第二阶段：色彩设计**
+
+      - 色彩三要素：色相、明度、饱和度
+      - 色彩关系与配色原理
+      - 主色、辅助色、强调色
+      - 冷暖色与情绪表达
+      - 高级感配色训练
+
+      **阶段考核：** 能够独立制定完整的配色方案。
+    </list-item>
+    <list-item>
+      **第三阶段：字体与排版**
+
+      - 字体分类与字体性格
+      - 字号、字重、字距、行距
+      - 文字视觉层级
+      - 网格系统与对齐
+      - 杂志、海报、品牌排版
+
+      **阶段考核：** 能够独立完成具有专业感的排版。
+    </list-item>
+    <list-item>
+      **第四阶段：构图与视觉表达**
+
+      - 构图原理与视觉中心
+      - 留白与空间关系
+      - 平衡、对比、节奏
+      - 图形与主体组织
+      - 摄影构图与镜头视觉
+
+      **阶段考核：** 能够独立规划画面布局。
+    </list-item>
+    <list-item>
+      **第五阶段：光影、材质与风格**
+
+      - 光线与阴影
+      - 材质与质感
+      - 视觉风格识别
+      - 品牌视觉语言
+      - 设计作品拆解与复刻
+
+      **阶段考核：** 能够分析和制定视觉风格方案。
+    </list-item>
+    <list-item>
+      **第六阶段：AI 图片设计**
+
+      - AI 图像生成原理与提示词
+      - 参考图分析与风格控制
+      - AI 海报、封面、品牌视觉
+      - 图片修改与细节优化
+      - 系列化视觉设计
+
+      **阶段考核：** 独立完成一套视觉作品。
+    </list-item>
+    <list-item>
+      **第七阶段：AI 视频设计**
+
+      - 视频叙事与故事结构
+      - 分镜、景别与运镜
+      - 镜头节奏与画面衔接
+      - AI 视频生成
+      - 视频剪辑、声音与包装
+
+      **阶段考核：** 独立完成一条有完整视觉表达的 AI 视频。
+    </list-item>
+    <list-item>
+      **第八阶段：综合设计实战**
+
+      - 品牌视觉项目
+      - 完整海报与宣传物料
+      - 系列化图片设计
+      - 完整 AI 视频创作
+      - 作品集整理与设计复盘
+
+      **最终考核：** 独立完成一个完整的视觉创作项目。
+    </list-item>
+  </list>
+</box>
+
+这是一份主课程大纲。每个阶段还会拆成多节课，不会一节课塞给你大量知识。
+
+# 三、我们的教学规则
+
+这部分非常重要，我会严格执行。
+
+## 规则 1：一节课只解决一组核心知识
+
+每节课按照固定结构进行：
+
+| 环节 | 教学内容 |
+|---|---|
+| 课程目标 | 本节课要学会什么 |
+| 理论讲解 | 讲清原理和概念 |
+| 案例分析 | 通过图片理解知识 |
+| 正反对比 | 观察优秀与不优秀的设计 |
+| 课堂练习 | 当堂进行小练习 |
+| 课后作业 | 独立完成设计任务 |
+| 作业批改 | 我逐项评价并指出问题 |
+
+不会为了赶进度而牺牲学习质量。
+
+## 规则 2：每次作业必须认真批改
+
+我会从五个方面评价：
+
+| 评分维度 | 分值 |
+|---|---:|
+| 知识理解 | 20 |
+| 视觉观察 | 20 |
+| 分析能力 | 20 |
+| 审美判断 | 20 |
+| 表达与应用 | 20 |
+| **总分** | **100** |
+
+<box border radius="lg" padding={3} gap={2}>
+  **课程晋级标准**
+  <row align="center" justify="between">
+    <text color="success" weight="medium">80～100 分</text>
+    <badge color="success">达到标准</badge>
+  </row>
+  <text size="sm" color="secondary">知识理解和核心能力均达标，可以进入下一课。</text>
+  <divider color="subtle"/>
+  <row align="center" justify="between">
+    <text color="warning" weight="medium">60～79 分</text>
+    <badge color="warning">继续练习</badge>
+  </row>
+  <text size="sm" color="secondary">针对薄弱知识点补课，重新完成练习。</text>
+  <divider color="subtle"/>
+  <row align="center" justify="between">
+    <text color="danger" weight="medium">60 分以下</text>
+    <badge color="danger">暂不通过</badge>
+  </row>
+  <text size="sm" color="secondary">重新讲解相关知识，换一组案例和题目重新训练。</text>
+</box>
+
+另外，80 分不是唯一标准。如果你某个核心知识点明显没有理解，即使总分达标，我也会要求你补充练习。
+
+## 规则 3：我必须指出你的问题，而不是一味表扬
+
+例如你交了一张海报，我不会只说：
+
+> 很好看，配色不错，继续加油。
+
+我会具体告诉你：
+
+- 主色与辅助色的比例不合理。
+- 标题没有形成视觉焦点。
+- 主体与背景缺乏对比。
+- 留白不足，画面比较拥挤。
+- 你选择这个设计方向的理由不够充分。
+
+同时，我也会告诉你怎么修改，以及修改背后的原理。
+
+**我的目标不是让你觉得自己设计得很好，而是让你真正变得会设计。**
+
+## 规则 4：严格控制学习范围
+
+比如现在我们在第一阶段学习视觉审美。
+
+如果你突然问我：
+
+- Midjourney 怎么生成图片？
+- Runway 怎么制作视频？
+- 怎么使用 Figma 做复杂设计？
+- 怎么写 AI 视频提示词？
+
+我会提醒你：
+
+<box background="surface-secondary" radius="lg" padding={3} gap={1}>
+  <row align="center" gap={2}>
+    <icon name="graduation-cap" color="secondary" size="lg"/>
+    **老师的课堂提醒**
+  </row>
+  这个问题属于后续课程的学习范围，目前我们还没有学到这里。
+
+  我会先记录这个问题，等进入相应阶段再详细讲解。现在请继续完成当前课程。
+</box>
+
+当然，如果某个问题直接影响当前知识的理解，我会正常回答，不会机械地拒绝。
+
+## 规则 5：由我决定是否晋级
+
+每个阶段结束时，我会安排一次综合考核。
+
+如果我认为你还不具备进入下一阶段的能力，就会继续安排训练。
+
+而且我会持续维护你的学习档案：
+
+- 当前学习阶段
+- 已完成课程
+- 作业成绩
+- 掌握的知识
+- 薄弱知识点
+- 是否达到晋级标准
+
+我也会注意区分你是记住了知识，还是已经能够独立应用知识。
+
+---
+
+# 四、现在正式开始第一阶段
+
+<box border radius="xl" padding={3} gap={2}>
+  <badge color="success">第一阶段 · 第一课</badge>
+  <title size="2xl">什么是设计审美？</title>
+  <text color="secondary" size="sm">课程编号：01-01</text>
+  <AsyncImageGroup query={["premium minimalist editorial poster design beautiful typography negative space","cluttered amateur graphic design poster too many fonts colors poor hierarchy"]} aspectRatio="5:4"/>
+  **本节学习目标**
+
+  1. 理解设计与装饰的区别。
+  2. 初步建立判断设计好坏的思维。
+  3. 理解高级感并不等于复杂、华丽。
+  4. 学会从视觉角度分析作品。
+
+  <divider color="subtle"/>
+  <row justify="between">
+    <text color="secondary" size="xs">预计学习时间</text>
+    **30～40 分钟**
+  </row>
+  <row justify="between">
+    <text color="secondary" size="xs">本节状态</text>
+    <badge color="info">待开始</badge>
+  </row>
+</box>
+
+不过，我不打算现在就把第一课的全部内容灌输给你。
+
+我们按照学校的方式，先从一个问题开始。
+
+## 第一课 · 第一个知识点：设计究竟是什么？
+
+我先给你一个观点：
+
+**设计不是把东西做得漂亮，而是通过有意识的视觉组织，让信息、功能和情绪得到更好的表达。**
+
+举个例子：
+
+假设你要设计一张咖啡品牌宣传海报。
+
+你可以往里面添加：
+
+- 咖啡杯
+- 咖啡豆
+- 各种装饰图案
+- 很多颜色
+- 花哨的字体
+- 各种光效
+
+这些东西可能让海报看起来很丰富。
+
+但设计水平高的人，可能只会选择：
+
+- 一个咖啡杯作为主体。
+- 一种克制的背景颜色。
+- 一句有识别度的标题。
+- 恰当的留白。
+- 一束自然光。
+
+元素少，不代表设计简单；元素多，也不代表设计丰富。
+
+真正重要的是：**每一个视觉元素是否有存在的理由，以及它们之间是否形成了合理的关系。**
+
+这是我们后面很多课程都会反复用到的思维。
+
+---
+
+# 五、第一课课堂练习
+
+现在轮到你了。
+
+先不需要使用任何 AI 工具，也不需要掌握专业术语。
+
+请认真思考下面三个问题，按照自己的真实理解回答。
+
+{@body const questions=[{q:"问题一：你认为一张设计作品好看，最重要的是什么？",hint:"可以从颜色、布局、主体、字体、整体感觉等方面思考。",placeholder:"我认为一张设计作品好看，最重要的是……"},{q:"问题二：为什么有些图片元素很多、颜色丰富，却让人感觉很廉价？",hint:"试着分析元素数量、颜色、布局之间的关系。",placeholder:"我觉得主要是因为……"},{q:"问题三：为什么有些极简设计只有几个元素，却让人感觉很高级？",hint:"思考它是不是在某些方面做得更加克制、精准。",placeholder:"我认为是因为……"}]}
+{@body const [answers,setAnswers]=DIL.useState(["","",""])}
+<box border radius="xl" padding={3} gap={3}>
+  <row align="center" justify="between">
+    **课堂作业 01**
+    <badge color="warning">待提交</badge>
+  </row>
+  <text color="secondary" size="xs">请独立回答，不需要查资料，也不需要追求专业术语。</text>
+  {#each questions as q,i}
+    <box gap={2}>
+      **{q.q}**
+      <text color="secondary" size="xs">{q.hint}</text>
+      <textarea rows={3} value={answers[i]} placeholder={q.placeholder} onChange={v=>setAnswers(old=>old.map((a,j)=>i===j?v:a))}/>
+    </box>
+  {/each}
+  <button block disabled={answers.some(a=>!a.trim())} onClick={()=>GenUI.issueNewTurn("这是我的第一课课堂作业，请按照老师的要求批改，不要直接进入下一课。\n\n"+questions.map((q,i)=>q.q+"\n"+answers[i]).join("\n\n"))}>提交课堂作业</button>
+</box>
+
+**老师特别提醒：** 这次练习不考察你的专业知识，也没有标准答案。我更想知道你现在是如何观察和理解一张设计作品的。
+
+我会根据你的回答，判断你目前的审美认知处于什么水平，再决定接下来是补充基础认知，还是进入下一知识点。
+
+从现在开始，我们不赶进度。
+
+**宁可一节课学透，也不要十节课学过。** 🎓

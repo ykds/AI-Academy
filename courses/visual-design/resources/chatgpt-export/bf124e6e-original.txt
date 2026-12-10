@@ -1,0 +1,241 @@
+这次的回答比第一次明显进步了。
+
+尤其是第二题，你不再只是从「颜色好不好看」进行判断，而是开始结合**品牌定位、受众、活动目标和信息传达**来评价设计。
+
+这说明你正在从普通观众的思维，向设计分析思维转变。
+
+不过，我也发现了一个值得纠正的问题：你已经理解设计需要服务目标，但还没有充分意识到，**设计目标、视觉组织和最终效果是三个需要分别判断的维度。**
+
+下面正式批改。
+
+# 第一课 · 补充练习 01 批改
+
+<box border radius="xl" padding={3} gap={3}>
+  <row align="center" justify="between">
+    <box gap={1}>
+      <text color="secondary" size="xs">阶段一 · 课程 01-01</text>
+      <title size="xl">个人偏好与设计有效性</title>
+    </box>
+    <badge color="success">练习通过</badge>
+  </row>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <box background="surface-secondary" radius="lg" padding={3} gap={1}>
+        <text color="secondary" size="xs">本次成绩</text>
+        <row align="baseline" gap={1}>
+          <title size="2xl" color="success" tabularNums>88</title>
+          <text color="secondary" size="sm">/ 100</text>
+        </row>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="surface-secondary" radius="lg" padding={3} gap={1}>
+        <text color="secondary" size="xs">上次成绩</text>
+        <row align="baseline" gap={1}>
+          <title size="2xl" tabularNums>76</title>
+          <text color="secondary" size="sm">/ 100</text>
+        </row>
+        <text color="success" size="xs"><icon name="trending-up" inline/> 提升 12 分</text>
+      </box>
+    </grid-item>
+  </grid>
+  <box gap={2}>
+    {#each [{name:"知识理解",score:19},{name:"视觉观察",score:17},{name:"分析能力",score:18},{name:"审美判断",score:18},{name:"表达与应用",score:16}] as x}
+      <row align="center" gap={2}>
+        <box width="82px">
+          <text size="xs">{x.name}</text>
+        </box>
+        <box flex="1" background="surface-tertiary" height="7px" radius="full" clip>
+          <box background="#269B76" height="100%" width={`${x.score*5}%`} radius="full"/>
+        </box>
+        <text color="secondary" size="xs" tabularNums>{x.score}/20</text>
+      </row>
+    {/each}
+  </box>
+  <divider color="subtle"/>
+  <row align="center" justify="between">
+    **教学决定**
+    <badge color="success">当前知识点通过</badge>
+  </row>
+  <text color="secondary" size="sm">已达到本次补充练习要求。仍然停留在第一课，不进入下一课。</text>
+</box>
+
+## 一、逐题批改
+
+### 问题一：你更喜欢哪个方案？
+
+你的选择：**方案 B**
+
+<badge color="success">回答有效</badge>
+
+这道题没有标准答案，目的是让你明确自己的个人偏好。
+
+你选择 B，说明在这组案例中，你更偏向高对比、充满活力的视觉表达。
+
+但需要注意：
+
+**喜欢某种风格，不代表所有场景都适合这种风格。**
+
+例如，同样是促销海报：
+
+- 年轻潮牌限时促销：高对比、活跃的视觉风格可能更合适。
+- 高端珠宝品牌会员专享活动：克制、精致的视觉风格可能更合适。
+
+因此，我们以后评价设计时，要避免用自己的喜好代替设计标准。
+
+### 问题二：哪个方案更符合活动目标？
+
+你的选择：**方案 B**
+
+你的理由：
+
+> 方案 A 的色彩太过温柔，没有传达出热烈、活跃的感觉，另外图上也没有传达出促销活动的信息，比如折扣力度，活动时间等，一眼过去不清楚方案 A 传达的具体信息，而方案 B 做到了这些。
+
+<badge color="success">回答优秀</badge>
+
+这是你本次最值得肯定的回答。
+
+你实际上已经从三个角度分析了设计。
+
+**第一，视觉气质是否匹配目标。**
+
+你指出 A 太过温柔，与活动要求的热烈、活跃不匹配。
+
+这个判断很合理。
+
+**第二，信息传达是否清晰。**
+
+你注意到促销海报需要传递折扣、时间等信息。
+
+这说明你开始从设计的实际用途出发，而不是单纯评价图片。
+
+**第三，观众能否快速理解。**
+
+你说「一眼过去不清楚」，实际上已经涉及我们后面要学习的视觉信息层级。
+
+不过，这里有一个问题需要指出。
+
+你认为方案 B 已经很好地传达了促销信息，但我们需要更严谨地判断：
+
+- 如果 B 只有很醒目的促销标题，却没有活动时间，它的信息仍然可能不完整。
+- 如果 B 的视觉冲击力很强，但折扣文字难以辨认，它的信息传达仍然可能存在问题。
+
+因此，**视觉氛围符合目标，不等于所有必要信息都已经传达到位。**
+
+这是本题唯一需要补强的地方。
+
+### 问题三：不喜欢的作品也可能是好设计吗？
+
+你的回答：
+
+> 算。因为每个人的审美都不一样，我不喜欢的设计可能在别人眼里是好设计，重点是它很好的达到是宣传目录，这是最重要的一点。
+
+<badge color="success">核心理解正确</badge>
+
+你已经成功区分了两个概念：
+
+**个人喜好 ≠ 设计质量。**
+
+而且，你开始把设计目的作为评价标准。
+
+不过，这里我想增加一点专业上的严谨性：
+
+设计不仅需要达到目的，也需要考虑实现目的的方式。
+
+例如，一张广告通过极其刺眼的颜色吸引注意，但文字难以阅读，甚至造成误导。
+
+它虽然吸引了注意，但我们不能仅凭这一点就认为它是优秀设计。
+
+所以，我们最终需要同时考虑：
+
+<box border radius="lg" padding={3} gap={2}>
+  <grid columns={3} gap={2}>
+    <grid-item>
+      <box background="rgba(40,120,210,0.08)" radius="lg" padding={2} align="center" gap={1}>
+        <icon name="target" color="info" size="lg"/>
+        **目标**
+        <text size="2xs" color="secondary" textAlign="center">要实现什么</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="rgba(40,150,100,0.08)" radius="lg" padding={2} align="center" gap={1}>
+        <icon name="layout-grid" color="success" size="lg"/>
+        **组织**
+        <text size="2xs" color="secondary" textAlign="center">如何呈现信息</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="rgba(210,140,40,0.08)" radius="lg" padding={2} align="center" gap={1}>
+        <icon name="eye" color="warning" size="lg"/>
+        **效果**
+        <text size="2xs" color="secondary" textAlign="center">观众是否理解</text>
+      </box>
+    </grid-item>
+  </grid>
+</box>
+
+一个设计方向正确、视觉组织合理、最终有效传递信息的作品，即使不是你喜欢的风格，也可能是优秀设计。
+
+---
+
+# 二、这次学习取得了什么进步？
+
+对比前后两次回答：
+
+| 能力 | 第一次作业 | 第二次作业 |
+|---|---|---|
+| 判断依据 | 好不好看、舒不舒服 | 是否符合活动目标 |
+| 色彩理解 | 色彩协调、饱和度 | 色彩是否传递恰当情绪 |
+| 信息意识 | 能否看出主体 | 是否传递必要信息 |
+| 审美判断 | 偏向个人感受 | 开始区分喜好与效果 |
+
+进步是明确的，尤其是分析角度发生了变化。
+
+不过，实际图片中的文字清晰度、排版秩序和信息层级，我们还没有进行系统训练，所以暂时不认定你已经掌握这些能力。
+
+# 三、老师的最终决定
+
+<box border radius="lg" padding={3} gap={2}>
+  <row align="center" gap={2}>
+    <icon name="check-circle-2" color="success" size="lg"/>
+    **补充练习 01：通过**
+  </row>
+  你已经达到当前知识点的基本要求：
+  - 能区分个人审美偏好和设计是否有效。
+  - 能够结合实际目标分析视觉风格。
+  - 开始关注设计中的信息传达问题。
+
+  <divider color="subtle"/>
+  **暂时保留的薄弱点**
+
+  需要进一步理解如何区分「设计目的」「画面表达方式」与「实际效果」，并避免因为作品风格符合目标，就直接认定所有信息已经传达到位。
+</box>
+
+按我们的课程规则，本次练习达标，可以结束这一知识点。
+
+但我尊重你明确提出的要求：**这次不自动进入下一课。**
+
+<box background="surface-secondary" padding={3} radius="lg" gap={2}>
+  **学习档案更新**
+
+  <row align="center" justify="between">
+    <text color="secondary" size="sm">当前阶段</text>
+    **第一阶段 · 视觉审美基础**
+  </row>
+  <row align="center" justify="between">
+    <text color="secondary" size="sm">当前课程</text>
+    **01-01 什么是设计审美**
+  </row>
+  <row align="center" justify="between">
+    <text color="secondary" size="sm">补充练习 01</text>
+    <badge color="success">88 分 · 通过</badge>
+  </row>
+  <row align="center" justify="between">
+    <text color="secondary" size="sm">下一步</text>
+    **继续第一课的后续内容**
+  </row>
+</box>
+
+等你准备好，告诉我 **「老师，继续第一课」**，我们再继续。
+
+下一步我们会从直观判断转向更具体的视觉分析，训练你不仅能说出一张图好不好，还能解释画面中的元素为什么这样安排。

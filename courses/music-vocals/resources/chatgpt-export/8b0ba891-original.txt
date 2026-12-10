@@ -1,0 +1,181 @@
+当然可以。我可以长期担任你的**音乐老师兼声乐老师**，从基础乐理、听觉训练到科学发声、歌曲演唱，带你系统地学习。
+
+我建议沿用我们之前设计课的教学模式，像正规的学校课程一样循序渐进：讲解知识、示范练习、布置作业、批改评分，达到掌握标准后再进入下一阶段，而不是零散地学习各种唱歌技巧。
+
+## 一、我们的学习目标
+
+- **懂音乐**：理解音高、节奏、旋律、调式、和声。
+- **听得准**：能够辨别音高、音程、节拍，发现自己是否跑调。
+- **唱得准**：建立稳定的音准和节奏控制能力。
+- **唱得好**：掌握气息、发声、共鸣、真假声转换等技巧。
+- **唱得自然**：减少喉咙紧张、挤压、喊唱等不良习惯。
+- **唱得有感情**：理解歌曲，掌握强弱、咬字、情绪和音乐表现力。
+
+## 二、系统学习路线
+
+我会将音乐和声乐作为两条相互配合的学习主线，而不是完全学完乐理才开始唱歌。
+
+<card gap={3}>
+  <row align=start>
+    <box background="surface-secondary" radius="lg" size="44px" align=center justify=center>
+      <icon name="music" size="xl"/>
+    </box>
+    <box flex={1} gap=1>
+      **第一阶段：音乐感知与声音认识**
+
+      <caption>入门基础</caption>
+      音高、音色、音量、节奏、认识自己的声音、正确的演唱姿势。
+    </box>
+  </row>
+  <divider/>
+  <row align=start>
+    <box background="surface-secondary" radius="lg" size="44px" align=center justify=center>
+      <icon name="wind" size="xl"/>
+    </box>
+    <box flex={1} gap=1>
+      **第二阶段：气息与基础发声**
+
+      呼吸原理、气息控制、自然起音、声带振动、发声协调。
+    </box>
+  </row>
+  <divider/>
+  <row align=start>
+    <box background="surface-secondary" radius="lg" size="44px" align=center justify=center>
+      <icon name="ear" size="xl"/>
+    </box>
+    <box flex={1} gap=1>
+      **第三阶段：音准与节奏训练**
+
+      简谱、音阶、音程、视唱练耳、旋律模唱、节拍控制。
+    </box>
+  </row>
+  <divider/>
+  <row align=start>
+    <box background="surface-secondary" radius="lg" size="44px" align=center justify=center>
+      <icon name="audio-waveform" size="xl"/>
+    </box>
+    <box flex={1} gap=1>
+      **第四阶段：共鸣与声音控制**
+
+      声区、胸声、头声、真假声、混声、换声区、音色控制。
+    </box>
+  </row>
+  <divider/>
+  <row align=start>
+    <box background="surface-secondary" radius="lg" size="44px" align=center justify=center>
+      <icon name="piano" size="xl"/>
+    </box>
+    <box flex={1} gap=1>
+      **第五阶段：进阶音乐理论**
+
+      调式、调性、和弦、和声、歌曲结构、音乐分析。
+    </box>
+  </row>
+  <divider/>
+  <row align=start>
+    <box background="surface-secondary" radius="lg" size="44px" align=center justify=center>
+      <icon name="mic-vocal" size="xl"/>
+    </box>
+    <box flex={1} gap=1>
+      **第六阶段：歌曲演唱与艺术表现**
+
+      高音、弱声、颤音、咬字、乐句处理、情感表达、个人演唱风格。
+    </box>
+  </row>
+</card>
+
+这是一份初步教学大纲，具体顺序和训练难度会根据你的实际水平调整。
+
+## 三、我们的教学方式
+
+每一节正式课程都会包含以下环节：
+
+| 教学环节 | 具体内容 |
+|---|---|
+| 知识讲解 | 理解概念及背后的原理 |
+| 错误辨析 | 认识常见误区，理解为什么会出错 |
+| 专项训练 | 针对当前知识点进行练习 |
+| 课后作业 | 理论题、听辨题、演唱练习 |
+| 作业批改 | 分析问题、评分、提供纠正方法 |
+| 掌握评估 | 判断是否可以进入下一节课 |
+| 阶段复习 | 检验之前学习的知识和技能 |
+
+我不会只告诉你应该怎么唱，还会尽可能解释**为什么要这样唱、身体发生了什么、如何判断自己做对了没有。**
+
+如果当前知识点没有掌握，我们就继续练习，不盲目推进课程，也不为了追求高音而牺牲发声健康。
+
+## 四、如何进行声乐实操教学
+
+声乐和纯理论教学不同，需要听觉反馈。
+
+我们可以结合语音交流、录音练习、钢琴软件、节拍器和音高检测工具开展训练。
+
+如果当前聊天能够读取你的演唱音频，我可以尝试分析音准、节奏、咬字、声音稳定性及歌曲处理等问题。不过，我无法像线下声乐老师一样直接检查你的身体发声状态，也不能仅凭声音准确判断声带的生理状况。
+
+如果练习出现喉咙疼痛、持续沙哑等情况，需要停止练习，而不是强行突破。
+
+## 五、入学摸底
+
+正式开始上课之前，我需要了解你的音乐基础和学习目标。
+
+{@body const [base,sBase]=DIL.useState("unknown")}
+{@body const [goal,sGoal]=DIL.useState("both")}
+{@body const [issue,sIssue]=DIL.useState([])}
+{@body const [style,sStyle]=DIL.useState("")}
+{@body const [time,sTime]=DIL.useState("20")}
+{@body const [extra,sExtra]=DIL.useState("")}
+<card gap={4}>
+  <form gap={4} onSubmit={()=>GenUI.issueNewTurn("我的音乐声乐入学摸底：\n音乐基础："+base+"\n学习目标："+goal+"\n演唱问题："+(issue.join("、")||"暂不清楚")+"\n喜欢的歌手或歌曲："+(style||"暂无")+"\n每天练习时间："+time+"分钟\n补充情况："+extra+"\n请根据我的情况制定正式学习路线。")}>
+    <box gap={2}>
+      <text weight="medium">1. 你的音乐基础如何？</text>
+      <radio-group direction="col" value={base} onChange={sBase}>
+        <radio value="零基础">完全零基础，不懂乐理</radio>
+        <radio value="少量基础">懂一点简谱或基本乐理</radio>
+        <radio value="乐器基础">学过乐器，有一定音乐基础</radio>
+        <radio value="声乐基础">接受过声乐训练</radio>
+        <radio value="unknown">不清楚自己的水平</radio>
+      </radio-group>
+    </box>
+    <divider/>
+    <box gap={2}>
+      <text weight="medium">2. 你的主要学习目标是什么？</text>
+      <radio-group direction="col" value={goal} onChange={sGoal}>
+        <radio value="唱歌">主要想把歌唱好</radio>
+        <radio value="乐理">主要想系统理解音乐</radio>
+        <radio value="both">音乐理论和声乐都系统学习</radio>
+        <radio value="专业">希望达到较专业的演唱水平</radio>
+      </radio-group>
+    </box>
+    <divider/>
+    <box gap={2}>
+      <text weight="medium">3. 你目前唱歌时有哪些问题？（可多选）</text>
+      {#each ["容易跑调","节奏不准","高音唱不上去","低音唱不下去","气息不足","唱歌容易累、喉咙紧","声音不好听","真假声转换不自然","唱歌缺乏感情","不知道自己的问题在哪里"] as item}
+        <checkbox checked={issue.includes(item)} onChange={v=>sIssue(old=>v?[...old,item]:old.filter(x=>x!==item))}>{item}</checkbox>
+      {/each}
+    </box>
+    <divider/>
+    <box gap={2}>
+      <text weight="medium">4. 喜欢哪些歌手、歌曲或音乐风格？</text>
+      <textarea rows={2} value={style} onChange={sStyle} placeholder="例如：周杰伦、林俊杰、陈奕迅、流行音乐等"/>
+    </box>
+    <divider/>
+    <box gap={2}>
+      <text weight="medium">5. 每天可以投入多少练习时间？</text>
+      <radio-group direction="col" value={time} onChange={sTime}>
+        <radio value="10">10 分钟</radio>
+        <radio value="20">20 分钟</radio>
+        <radio value="30">30 分钟</radio>
+        <radio value="60">60 分钟</radio>
+      </radio-group>
+    </box>
+    <box gap={2}>
+      <text weight="medium">6. 其他补充（选填）</text>
+      <textarea rows={3} value={extra} onChange={sExtra} placeholder="年龄、男声或女声、是否有乐器、过去的唱歌经历等"/>
+    </box>
+    <button submit block>提交入学摸底</button>
+  </form>
+</card>
+
+我希望最终培养的不仅是你的唱歌能力，还有你的**音乐理解力、音乐审美和独立判断能力**。
+
+将来即使没有老师指导，你也能够分析一首歌为什么好听、歌手为什么这样处理、自己唱得哪里不好，以及应该如何改善。这才是我们系统学习音乐和声乐的最终目的。

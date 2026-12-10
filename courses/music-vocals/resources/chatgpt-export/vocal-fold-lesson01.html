@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>声带振动慢动作模型</title>
+<style>body{max-width:52rem;margin:2rem auto;padding:0 1rem;font:16px/1.65 system-ui;color:#192338;background:#fafaf7} label{display:block;margin:.75rem 0} button,select,input{font:inherit} output{font-weight:700} aside{border-left:3px solid #60847b;padding-left:.65rem;color:#43564e}</style>
+<h1>声带振动慢动作模型</h1><aside>从导出包的 AppBlock 提取原 HTML 与 JavaScript，在本页离线运行。音频需在浏览器中点击播放。</aside>
+
+    <div style="font-family:inherit">
+    <svg viewBox="0 0 320 240" style="width:100%;max-height:260px">
+    <defs><marker id="ar" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#3985BD"/></marker></defs>
+    <rect x="72" y="18" width="176" height="192" rx="26" fill="#C3A397" opacity=".15"/>
+    <path id="l" d="M72 75 Q115 63 156 105 Q150 126 72 137Z" fill="#E3AC9C" stroke="#B77869" stroke-width="1.5"/>
+    <path id="r" d="M248 75 Q205 63 164 105 Q170 126 248 137Z" fill="#E3AC9C" stroke="#B77869" stroke-width="1.5"/>
+    <g stroke="#3985BD" stroke-width="2" fill="none" marker-end="url(#ar)"><path d="M160 195 V145"/><path id="upper" d="M160 91 V30"/></g>
+    <g fill="currentColor" font-size="11"><text x="15" y="108">声带</text><text x="160" y="225" text-anchor="middle">来自肺部的气流</text><text x="185" y="38">声门上方</text></g>
+    <path d="M42 104 H85" stroke="currentColor" opacity=".5"/>
+    </svg>
+    <div id="phase" style="text-align:center;font-size:14px;font-weight:600;margin:0 0 12px">声带靠近</div>
+    <div style="display:flex;justify-content:center;gap:8px"><button id="toggle" style="border:1px solid #9996;border-radius:8px;padding:8px 20px;background:transparent;color:inherit;cursor:pointer">播放慢动作</button><button id="next" style="border:1px solid #9996;border-radius:8px;padding:8px 20px;background:transparent;color:inherit;cursor:pointer">下一步</button></div>
+    </div>
+    <script>
+    let p=0,run=false,last=0;
+    const labels=['声带靠近','声门下压力推动声带下缘打开','声门进一步打开，气流通过','组织弹性与空气动力促使声门闭合'];
+    function draw(){const g=[[2,2],[4,19],[22,22],[18,3]][p];document.getElementById('l').setAttribute('d',`M72 75 Q115 63 ${160-g[0]} 91 L${160-g[1]} 117 Q115 145 72 137Z`);document.getElementById('r').setAttribute('d',`M248 75 Q205 63 ${160+g[0]} 91 L${160+g[1]} 117 Q205 145 248 137Z`);document.getElementById('phase').textContent=labels[p];document.getElementById('upper').style.opacity=p===0?.12:1;}
+    function tick(t){if(!run)return;if(t-last>850){p=(p+1)%4;draw();last=t;}requestAnimationFrame(tick);}
+    document.getElementById('toggle').onclick=()=>{run=!run;document.getElementById('toggle').textContent=run?'暂停':'播放慢动作';if(run){last=performance.now();requestAnimationFrame(tick);}};
+    document.getElementById('next').onclick=()=>{run=false;document.getElementById('toggle').textContent='播放慢动作';p=(p+1)%4;draw();};draw();
+    </script>
+  
+</html>

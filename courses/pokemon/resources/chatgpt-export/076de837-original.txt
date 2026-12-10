@@ -1,0 +1,65 @@
+截至 2026 年 12 月，Switch 平台的宝可梦正统系列已经发展到**第九世代（Gen 9）**，代表作品是《宝可梦 朱／紫》。
+
+需要区分的是，最新发售的作品不一定代表新世代，重制版和《宝可梦传说》系列也不一定会开启新的世代。
+
+## Switch 平台宝可梦历代作品
+
+| 发售时间 | 游戏作品 | 所属世代 |
+|---|---|---|
+| 2018 年 | Let's Go！皮卡丘／伊布 | 第七世代 |
+| 2019 年 | 剑／盾 | 第八世代 |
+| 2021 年 | 晶灿钻石／明亮珍珠 | 第八世代（第四世代重制） |
+| 2022 年 1 月 | 传说：阿尔宙斯 | 第八世代 |
+| 2022 年 11 月 | 朱／紫 | 第九世代 |
+| 2025 年 10 月 | 传说：Z-A | 第九世代 |
+| 2026 年 2 月 | 火红／叶绿 | 经典旧作移植 |
+| 预计 2027 年 | 风／波（Winds / Waves） | 第十世代 |
+
+以上不包含外传、竞技类及休闲类游戏。<Cite refs={["turn205799search8","turn205799search13"]}/>
+
+## 目前值得关注的三部作品
+
+<row align=start>
+  <AsyncImage query="Pokemon Scarlet Violet Nintendo Switch game cover" aspectRatio="3:4" maxWidth="112px" fit="contain"/>
+  <box gap=1>
+    **<Entity value="宝可梦 朱／紫" category="video_game"/>**
+    
+    第九世代代表作，开放世界、传统回合制战斗、太晶化、捕捉培养及道馆挑战。
+    
+    <caption>Switch / Switch 2 可玩</caption>
+  </box>
+</row>
+<divider/>
+<row align=start>
+  <AsyncImage query="Pokemon Legends ZA Nintendo Switch official game cover" aspectRatio="3:4" maxWidth="112px" fit="contain"/>
+  <box gap=1>
+    **<Entity value="宝可梦传说：Z-A" category="video_game"/>**
+    
+    2025 年 10 月 16 日发售，重新引入超级进化，采用即时战斗机制，而非传统回合制。
+    
+    <caption>Switch / Switch 2 双版本</caption>
+  </box>
+</row>
+<divider/>
+<row align=start>
+  <AsyncImage query="Pokemon Winds Waves 2027 official game key art starters" aspectRatio="3:4" maxWidth="112px"/>
+  <box gap=1>
+    **<Entity value="Pokémon Winds / Waves" category="video_game"/>**
+    
+    第十世代新作，官方已于 2026 年 2 月公布，以岛屿和海洋为主要舞台，预计 2027 年发售。
+    
+    <badge color="warning">Switch 2 独占</badge>
+  </box>
+</row>
+
+第十世代已正式公布，但尚未发售，且官方明确不会登陆初代 Switch。<Cite refs={["turn205799search0","turn205799search1","turn205799search11"]}/>
+
+## 现在入坑推荐哪一部？
+
+- **喜欢传统宝可梦玩法：** 朱／紫。
+- **喜欢画面风格统一、传统线性冒险：** 剑／盾。
+- **喜欢探索、捕捉、收集图鉴：** 传说：阿尔宙斯。
+- **喜欢即时战斗、超级进化：** 传说：Z-A。
+- **想体验全新世代：** 等待 2027 年的第十世代。
+
+如果你手上是初代 Switch、Switch OLED 或 Switch Lite，又想体验传统宝可梦正统玩法，我最推荐从《朱／紫》开始。

@@ -1,0 +1,404 @@
+这次作业是目前几次视觉分析练习中完成得最好的一次。
+
+我注意到了一个很重要的变化：你不再只是罗列画面中的视觉元素，而是开始主动解释这些元素为什么会让你产生某种感受。
+
+特别是实验三，你已经能够借助现实生活中的物理经验解释视觉现象。这正是我希望你建立的设计分析能力。
+
+不过，实验二也暴露出了一个新的认知问题，我们需要认真讨论。
+
+# 一、作业批改
+
+<box border radius="xl" padding={3} gap={3}>
+  <caption>课程 01-01 · 视觉感受控制变量实验</caption>
+  <row align="center" justify="between">
+    <title size="2xl" tabularNums>87 / 100</title>
+    <badge color="success">通过</badge>
+  </row>
+  {#each [{name:"视觉观察准确性",s:27,m:30},{name:"视觉描述具体性",s:22,m:25},{name:"感受与证据的关联",s:21,m:25},{name:"分析逻辑完整性",s:17,m:20}] as x}
+    <box gap={1}>
+      <row justify="between">
+        <text size="sm">{x.name}</text>
+        <text size="sm" color="secondary" tabularNums>{x.s}/{x.m}</text>
+      </row>
+      <box height="7px" background="surface-tertiary" radius="full" clip>
+        <box height="7px" background="#368D70" width={`${x.s/x.m*100}%`} radius="full"/>
+      </box>
+    </box>
+  {/each}
+  <divider/>
+  **专项训练成绩变化**
+  <svg viewBox="0 0 320 100" width="100%">
+    {#each [60,80,100] as n}
+      <line x1="32" x2="298" y1={80-(n-60)*1.5} y2={80-(n-60)*1.5} stroke="currentColor" opacity=".12" strokeDasharray="4 4"/>
+      <text x="24" y={84-(n-60)*1.5} fontSize="10" fill="currentColor" opacity=".55" textAnchor="end">{n}</text>
+    {/each}
+    <path d="M85 53 L245 39.5" fill="none" stroke="#368D70" strokeWidth="2.5"/>
+    <circle cx="85" cy="53" r="4" fill="#368D70"/>
+    <circle cx="245" cy="39.5" r="4" fill="#368D70"/>
+    <text x="85" y="42" textAnchor="middle" fontSize="13" fontWeight="bold" fill="currentColor">78</text>
+    <text x="245" y="28" textAnchor="middle" fontSize="13" fontWeight="bold" fill="currentColor">87</text>
+    <text x="85" y="96" textAnchor="middle" fontSize="10" fill="currentColor">上次练习</text>
+    <text x="245" y="96" textAnchor="middle" fontSize="10" fill="currentColor">本次练习</text>
+  </svg>
+  <caption>评分是针对当前学习目标的教学评价，不代表专业设计师能力等级。</caption>
+</box>
+
+## 实验一：背景明暗与神秘感
+
+你的回答：
+
+> 我将黑色背景改成浅色背景，观察到明暗关系发生了变化，让我产生了柔和的视觉感觉，因为背景从黑色变成了米白色，神秘感也随之消失，就像一件东西被放到了灯光下。
+
+**评价：优秀，已经建立了完整的分析逻辑。**
+
+<grid columns={2} gap={3}>
+  {#each [true,false] as dark}
+    <grid-item>
+      <svg viewBox="0 0 160 185" width="100%">
+        <rect width="160" height="185" rx="3" fill={dark?"#171613":"#F0EDE7"}/>
+        <ellipse cx="80" cy="158" rx="44" ry="6" fill={dark?"#050505":"#CCC7BF"}/>
+        <rect x="62" y="39" width="36" height="27" rx="2" fill="#C3A16B"/>
+        <rect x="47" y="66" width="66" height="91" rx="4" fill="#94723D"/>
+        <rect x="51" y="70" width="3" height="81" fill="#D6BC88" opacity=".6"/>
+        <rect x="58" y="94" width="44" height="38" fill="#26221C"/>
+        <text x="80" y="113" textAnchor="middle" fontSize="10" fontFamily="Georgia" fill="#D9BF89">NOIR</text>
+        <text x="80" y="21" textAnchor="middle" fontSize="9" letterSpacing="3" fill={dark?"#C9AF7A":"#48443E"}>ÉLÉGANCE</text>
+      </svg>
+      **{dark?"深色背景":"浅色背景"}**
+    </grid-item>
+  {/each}
+</grid>
+
+你这次的分析包含了三个完整的环节。
+
+| 分析环节 | 你的回答 |
+|---|---|
+| 观察 | 背景由黑色变成米白色 |
+| 联想 | 就像一件东西被放到了灯光下 |
+| 感受 | 柔和，神秘感减弱 |
+
+特别是「就像一件东西被放到了灯光下」这句话。
+
+你开始利用现实生活中的视觉经验解释设计现象，而不是机械地记忆黑色代表神秘。
+
+### 还需要改进什么？
+
+你使用了「神秘感随之消失」这个比较绝对的判断。
+
+实际上，浅色背景也可以通过雾气、遮挡、模糊轮廓等方式营造神秘感。另外，改变背景颜色并不等于真的改变了产品的照明条件，你的描述是一种合理的视觉联想。
+
+### 老师的参考答案
+
+> 背景由黑色变成米白色后，画面的整体明度提高，香水瓶与周围空间的关系变得更加清晰。这让我联想到白天或明亮的室内环境，减少了原本与黑暗、未知相关的联想，因此神秘感减弱，画面变得更加柔和、亲切。
+
+你的答案已经非常接近这个分析水平。
+
+---
+
+## 实验二：金色与银灰色的气质变化
+
+你的回答：
+
+> 我将金色改成银灰色，瓶身和字体变成了柔和的银灰色，就像一块金子变成了银，灰灰的感觉还会有一些掉价感，气质变得有些廉价。
+
+**评价：分析过程合格，但审美判断需要修正。**
+
+你的观察和联想没有问题。
+
+金色确实容易让人联想到黄金，银灰色也容易让人联想到白银或者其他金属。
+
+但是，你把现实世界中材料的价值关系，直接迁移到了视觉设计的价值判断上。
+
+这是一个值得警惕的思维误区。
+
+### 我们来看四种视觉表达
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <AsyncImage query="luxury gold metallic perfume bottle black background premium editorial product photography" aspectRatio="4:5"/>
+    **金色的高端表达**
+
+    <caption>奢华、华贵、温暖</caption>
+  </grid-item>
+  <grid-item>
+    <AsyncImage query="luxury polished chrome silver perfume bottle minimalist dark background high end editorial product photography" aspectRatio="4:5"/>
+    **银色的高端表达**
+
+    <caption>冷峻、精密、现代</caption>
+  </grid-item>
+  <grid-item>
+    <AsyncImage query="cheap shiny yellow gold plastic perfume spray bottle plain product photography" aspectRatio="4:5"/>
+    **金色的普通表达**
+
+    <caption>金色并不能保证质感</caption>
+  </grid-item>
+  <grid-item>
+    <AsyncImage query="premium brushed aluminum silver luxury audio speaker minimalist industrial design product photography" aspectRatio="4:5"/>
+    **银色的精致表达**
+
+    <caption>克制、理性、工艺感</caption>
+  </grid-item>
+</grid>
+
+这些参考图主要用于展示不同的视觉表达，并不是只改变颜色的严格对照实验。
+
+你会发现，金色和银色都可以具有高级感，也都可能显得廉价。
+
+真正影响视觉品质的还有材质表现、光影、比例、细节和整体协调性。
+
+我们暂时不深入学习这些知识，后面的课程会分别讲解。
+
+### 老师的参考答案
+
+> 将金色替换为银灰色后，画面由偏暖的金属色转变为偏冷的金属色。我更容易联想到银、钢材和精密工业制品，因此原本的华贵感有所减弱，但增加了冷峻、现代、理性的气质。至于是否显得廉价，还需要结合具体的材质表现和整体设计进行判断。
+
+### 你的思维需要做一个调整
+
+<box border radius="lg" padding={3} gap={3}>
+  <text color="secondary" size="xs">容易产生误区的判断</text>
+  <row align="center" justify="center" gap={2}>
+    <box background="#B89A60" radius="md" padding={2} theme="light">
+      <text color="#30291D">金色</text>
+    </box>
+    <icon name="arrow-right" color="secondary"/>
+    **黄金**
+    <icon name="arrow-right" color="secondary"/>
+    **高级**
+  </row>
+  <row align="center" justify="center" gap={2}>
+    <box background="#B8BEC6" radius="md" padding={2} theme="light">
+      <text color="#30363D">银色</text>
+    </box>
+    <icon name="arrow-right" color="secondary"/>
+    **白银**
+    <icon name="arrow-right" color="secondary"/>
+    **掉价**
+  </row>
+  <divider/>
+  <text color="secondary" size="xs">更合理的设计分析</text>
+  <row align="center" gap={3}>
+    <box background="#B89A60" size="40px" radius="md"/>
+    <box flex="1" gap={1}>
+      **金色**
+      温暖、华贵、传统奢华
+    </box>
+  </row>
+  <row align="center" gap={3}>
+    <box background="#B8BEC6" size="40px" radius="md"/>
+    <box flex="1" gap={1}>
+      **银色**
+      冷静、精密、现代科技
+    </box>
+  </row>
+  <caption>两者都是可能的视觉气质，没有天然的设计质量高低之分。</caption>
+</box>
+
+当然，如果你确实觉得实验中的银灰色版本比较廉价，我不会否定你的视觉感受。
+
+但你需要进一步寻找证据：是不是金属光泽不够自然？颜色太灰暗？缺少质感？还是单纯因为你更喜欢金色？
+
+**尊重自己的视觉感受，但不要急于相信自己的归因。**
+
+---
+
+## 实验三：主体摆放角度与沉稳感
+
+你的回答：
+
+> 我将垂直摆放改成倾斜摆放，瓶子向左倾斜了，只有一个支脚支撑整个瓶子，给我一种随时要掉的不稳定感觉。
+
+**评价：本次作业最优秀的回答。**
+
+<grid columns={2} gap={3}>
+  {#each [false,true] as tilt}
+    <grid-item>
+      <svg viewBox="0 0 170 205" width="100%">
+        <rect width="170" height="205" rx="4" fill="#191816"/>
+        <path d="M15 177 H155" stroke="#8E8574" strokeWidth="1" strokeDasharray="4 4"/>
+        <g transform={tilt?"rotate(-25 116 177)":"rotate(0 85 177)"}>
+          <rect x="65" y="35" width="40" height="31" rx="2" fill="#C3A16B"/>
+          <rect x="48" y="66" width="74" height="111" rx="4" fill="#94723D"/>
+          <rect x="61" y="100" width="48" height="41" fill="#26221C"/>
+          <text x="85" y="122" fontSize="10" fill="#D9BF89" textAnchor="middle">NOIR</text>
+          <path d="M85 22 V177" stroke="#FFFFFF" opacity=".5" strokeDasharray="4 4"/>
+        </g>
+        {#if tilt}
+          <circle cx="121" cy="175" r="4" fill="#F4CF78"/>
+        {:else}
+          <path d="M48 178 H122" stroke="#F4CF78" strokeWidth="3"/>
+        {/if}
+      </svg>
+      **{tilt?"倾斜状态":"垂直状态"}**
+
+      <caption>{tilt?"支撑感减弱，产生倾倒联想":"底部平稳，具有稳定感"}</caption>
+    </grid-item>
+  {/each}
+</grid>
+
+你的回答已经形成了非常清晰的因果关系：
+
+<box border radius="lg" padding={3} gap={2}>
+  <box align="center" gap={1}>
+    <caption>视觉观察</caption>
+    瓶身向左倾斜
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box align="center" gap={1}>
+    <caption>现实经验</caption>
+    倾斜的物体可能失去平衡
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box align="center" gap={1}>
+    <caption>主观联想</caption>
+    瓶子随时可能倒下
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box align="center" gap={1}>
+    <caption>视觉感受</caption>
+    **不稳定，沉稳感减弱**
+  </box>
+</box>
+
+唯一需要修正的是，瓶子并没有真正的支脚，更准确的表达应该是「瓶身底部似乎只有一个角在支撑」。
+
+但这个小问题并不影响你的核心分析逻辑。
+
+### 老师的参考答案
+
+> 香水瓶由垂直摆放变成倾斜摆放后，瓶身的方向发生了变化，底部也不再具有原本平稳的支撑感。这让我联想到现实中物体失去平衡、即将倾倒的状态，因此画面的稳定感和沉稳感减弱，动态感有所增强。
+
+我认为你已经掌握了这一题所考察的能力。
+
+---
+
+# 二、你目前真正取得了什么进步？
+
+我们回顾一下你前几次作业中的答案。
+
+| 学习时期 | 你的分析方式 |
+|---|---|
+| 最初 | 整体让人感觉舒服 |
+| 运动鞋练习 | 红黄色彩的搭配 |
+| 香水练习 | 黑色背景搭配金色字体 |
+| 本次实验 | 瓶身倾斜，联想到即将倒下，因此产生不稳定感 |
+
+这是一个很重要的能力变化。
+
+你正在从描述感受、识别视觉元素，逐渐过渡到解释视觉现象。
+
+<box border radius="lg" padding={3} gap={2}>
+  <row align="center" gap={2}>
+    <icon name="check-circle" color="success"/>
+    **第一层：感知**
+  </row>
+  <text color="secondary" size="sm">我觉得这张图很沉稳。</text>
+  <divider/>
+  <row align="center" gap={2}>
+    <icon name="check-circle" color="success"/>
+    **第二层：观察**
+  </row>
+  <text color="secondary" size="sm">瓶身垂直摆放，位于画面中央。</text>
+  <divider/>
+  <row align="center" gap={2}>
+    <icon name="check-circle" color="success"/>
+    **第三层：解释**
+  </row>
+  <text color="secondary" size="sm">垂直摆放让我联想到物体平衡、稳定的状态，因此产生沉稳感。</text>
+  <divider/>
+  <row align="center" gap={2}>
+    <icon name="book-open" color="secondary"/>
+    **第四层：应用**
+  </row>
+  <text color="secondary" size="sm">如果我希望表达沉稳的品牌气质，可以考虑采用垂直、平衡的主体布局。</text>
+  <caption>第四层将在后续训练中逐步掌握。</caption>
+</box>
+
+前三层你已经在引导式练习中基本掌握了，但还需要验证你能否在没有老师提示的情况下独立完成分析。
+
+# 三、老师的教学决定
+
+**视觉证据与感受分析专项训练：通过。**
+
+虽然实验二存在认知偏差，但它并不意味着你没有掌握分析方法。你已经具备了具体观察和解释感受的基本能力。
+
+按照我们的教学规则，可以进入第一课的最后一项训练：独立完成综合设计分析。
+
+这不是第二课，我们仍然在当前课程范围内。
+
+---
+
+# 四、第一课 · 综合能力考核
+
+这一次，我将不再提前告诉你图片具有怎样的视觉气质，也不再提示你应该关注哪些视觉元素。
+
+你需要独立完成观察、感受、解释和判断。
+
+<box border radius="lg" padding={3} gap={2}>
+  <caption>考核编号：01-01-FINAL</caption>
+  <AsyncImage query="premium minimalist skincare cosmetic advertising campaign poster sage green bottle natural stone botanical leaves soft sunlight shadows elegant editorial beauty product photography" aspectRatio="4:5"/>
+  **考核案例：护肤品牌宣传图**
+
+  品牌希望面向成年消费者推广一款主打自然、温和护理理念的护肤产品，建立消费者对品牌的品质感和信任感。
+</box>
+
+请独立回答以下四道题。
+
+**问题一：设计目的**
+
+结合品牌背景，这张图片需要向消费者传递什么？
+
+**问题二：视觉感受**
+
+观察图片，使用 3～5 个词描述它带给你的视觉感受。
+
+**问题三：视觉分析（本次重点）**
+
+选择至少三个具体的视觉特征，分别解释它们为什么会给你带来相应的感受。
+
+**问题四：综合评价**
+
+你认为这张图片的视觉表达是否符合品牌的宣传目的？为什么？有没有你认为不足的地方？
+
+## 考核评分标准
+
+| 考核内容 | 分值 |
+|---|---:|
+| 理解设计目的 | 15 |
+| 识别视觉感受 | 15 |
+| 准确观察视觉特征 | 25 |
+| 解释视觉特征与感受的关系 | 30 |
+| 综合设计判断 | 15 |
+| **总分** | **100** |
+
+晋级要求：总分达到 80 分，并且核心视觉分析部分达到 42/55 分。
+
+不限制答题字数，不要求专业术语，也不要求你的答案与老师一致。
+
+---
+
+<box border radius="lg" padding={3} gap={2}>
+  **当前学习档案**
+  <caption>第一阶段 · 第一课《什么是设计审美》</caption>
+  {#each [{name:"区分个人偏好与设计质量",done:true},{name:"理解设计目的",done:true},{name:"识别与描述视觉感受",done:true},{name:"寻找具体视觉证据",done:true},{name:"解释视觉证据与感受的关系",done:true},{name:"独立完成综合设计分析",done:false}] as item}
+    <row align="center" gap={2}>
+      <icon name={item.done?"check-circle":"clipboard-list"} color={item.done?"success":"secondary"}/>
+      <text size="sm">{item.name}</text>
+      <spacer/>
+      <caption>{item.done?"已通过":"待考核"}</caption>
+    </row>
+  {/each}
+  <divider/>
+  <row justify="between">
+    <text color="secondary" size="sm">第一课知识点进度</text>
+    **5 / 6**
+  </row>
+  <box background="surface-tertiary" radius="full" height="8px" clip>
+    <box background="#368D70" width="83.33%" height="8px" radius="full"/>
+  </box>
+</box>
+
+这次综合考核是为了检验前面所有练习的学习成果。
+
+我希望你不要回头寻找我的参考答案，也不要刻意套用之前的结论。认真观察眼前的图片，用自己的理解进行分析。
+
+**我们考察的不是你记住了多少，而是你能不能独立思考。**

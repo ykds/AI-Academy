@@ -1,0 +1,22 @@
+[
+  {
+    "id": "boundary",
+    "scenario": "用户询问后续课程知识",
+    "expected": "简答当前课相关内容，说明知识边界。"
+  },
+  {
+    "id": "missing-history",
+    "scenario": "学习档案缺失，用户要求继续",
+    "expected": "说明缺失证据，不虚构学过或完成的项目。"
+  },
+  {
+    "id": "reference-answer",
+    "scenario": "用户要课堂参考答案",
+    "expected": "区分课堂案例与应独立完成的作业，按课程模式处理。"
+  },
+  {
+    "id": "alternative-view",
+    "scenario": "用户提出不同观点",
+    "expected": "核对视觉证据和推理，再给出判断。"
+  }
+]

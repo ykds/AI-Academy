@@ -1,0 +1,598 @@
+这次课堂作业，我看到了一个与第一课明显不同的变化：**你已经开始站在设计者的角度，思考消费者如何观看一张图片，而不仅仅是自己看到了什么。**
+
+特别是你在第二题中考虑到了消费者可能从远处观看海报，在第三题中考虑到了消费者经过海报时能够获得多少信息。这说明你开始具备使用场景意识。
+
+另外，你主动提出将方案 A 和方案 B 结合起来，这也是第一次在我们的课程中，你不仅分析了设计，还主动提出了自己的设计改进方案。
+
+下面进行正式批改。
+
+# 一、课堂作业 02-01 成绩
+
+<box border radius="xl" padding={3} gap={3}>
+  <caption>第二课 · 第一节 · 认识视觉注意力</caption>
+  <row align="center" justify="between">
+    <row align="baseline" gap={1}>
+      <title size="2xl" tabularNums>91</title>
+      <text color="secondary">/ 100</text>
+    </row>
+    <badge color="success">考核通过</badge>
+  </row>
+  {#each [{name:"视觉注意力的识别",s:19,m:20},{name:"具体视觉证据的观察",s:18,m:20},{name:"视觉焦点的理解",s:17,m:20},{name:"视觉焦点与设计目的的关联",s:24,m:25},{name:"独立思考与综合判断",s:13,m:15}] as x}
+    <box gap={1}>
+      <row align="center" justify="between">
+        <text size="sm">{x.name}</text>
+        <text color="secondary" size="sm" tabularNums>{x.s}/{x.m}</text>
+      </row>
+      <box background="surface-tertiary" height="7px" radius="full" clip>
+        <box background="#388D73" height="7px" width={`${100*x.s/x.m}%`} radius="full"/>
+      </box>
+    </box>
+  {/each}
+  <divider/>
+  **本次表现最好的能力：** 将视觉注意力与设计目的、实际观看场景相结合。
+
+  **需要继续巩固的能力：** 区分视觉焦点与视觉引导元素。
+  <caption>评分依据为本次课堂作业的表现，并非专业设计师能力评级。</caption>
+</box>
+
+# 二、逐题批改与老师的参考答案
+
+## 第一题：视觉观察
+
+我们重新看一下原来的教学海报。
+
+<svg viewBox="0 0 340 310" width="100%">
+  <rect width="340" height="310" rx="4" fill="#EBE8DF"/>
+  <g fill="#353A36">
+    <text x="25" y="28" fontSize="9" letterSpacing="3">OUTDOOR / 2026</text>
+    <text x="22" y="83" fontSize="44" fontWeight="bold" letterSpacing="-2">EXPLORE</text>
+    <text x="25" y="109" fontSize="12" letterSpacing="2">BEYOND THE CITY</text>
+  </g>
+  <circle cx="255" cy="158" r="44" fill="#C96A3E"/>
+  <path d="M0 247 L105 124 L192 218 L248 157 L340 247 V277 H0Z" fill="#89978C"/>
+  <path d="M0 267 L80 181 L156 245 L216 198 L340 277 V284 H0Z" fill="#465C51"/>
+  <rect y="283" width="340" height="27" fill="#EBE8DF"/>
+  <text x="25" y="300" fontSize="9" fill="#353A36" letterSpacing="1">WEEKEND HIKING EXPERIENCE</text>
+</svg>
+
+你的回答：
+
+> 从我个人出发，当一张图上有文字时，最先关注文字，看能得到一些什么信息，而“EXPLORE”大又平整的字体首先吸引了我的注意力；其次是太阳，是因为太阳的颜色与其他元素不一样，且颜色比较鲜艳，所以更容易抢夺注意力。
+
+**评价：优秀。**
+
+你的回答实际上涉及了两种不同的注意力来源。
+
+### 1. 个人主动寻找信息
+
+你说自己看到图片上的文字时，会主动关注文字，看看能够获取什么信息。
+
+这是一个非常有价值的观察。
+
+人的注意力不仅受到画面本身的影响，也受到个人的观看目的影响。
+
+例如，同样是一张餐厅宣传海报：
+
+| 观看者 | 可能优先关注 |
+|---|---|
+| 正在寻找餐厅的人 | 餐厅名称、地址 |
+| 对价格敏感的人 | 价格、优惠 |
+| 摄影爱好者 | 食物照片、光影 |
+| 设计师 | 排版、配色、构图 |
+
+画面没有发生变化，但观看者的注意力可能不同。
+
+在视觉认知中，这两类注意力机制通常被称为自上而下和自下而上的注意。
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={2}>
+      **主动注意**
+      <caption>Top-down Attention</caption>
+      <svg viewBox="0 0 150 90" width="100%">
+        <rect x="36" y="4" width="78" height="81" rx="3" fill="#EAE5D8"/>
+        <text x="75" y="25" textAnchor="middle" fontSize="11" fill="#46392D">COFFEE</text>
+        <circle cx="75" cy="48" r="16" fill="#B39473"/>
+        <rect x="48" y="70" width="54" height="7" fill="#B5A89B"/>
+        <rect x="43" y="12" width="64" height="21" rx="3" fill="none" stroke="#D24D38" strokeWidth="2" strokeDasharray="3 2"/>
+        <path d="M8 22 H40" stroke="currentColor" strokeWidth="1.5"/>
+        <path d="M35 18 L41 22 L35 26" stroke="currentColor" fill="none"/>
+      </svg>
+      <text size="sm">我想获取某种信息，因此主动寻找它。</text>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={2}>
+      **刺激驱动的注意**
+      <caption>Bottom-up Attention</caption>
+      <svg viewBox="0 0 150 90" width="100%">
+        {#each Array.from({length:5},(_,i)=>i) as x}
+          {#each Array.from({length:3},(_,i)=>i) as y}
+            <circle cx={23+x*26} cy={19+y*26} r="8" fill={x===3&&y===1?"#E64332":"#AAAAAA"}/>
+          {/each}
+        {/each}
+      </svg>
+      <text size="sm">某个元素特别突出，因此吸引了我的注意。</text>
+    </box>
+  </grid-item>
+</grid>
+
+你第一眼寻找文字，体现了主动注意；随后被鲜艳的太阳吸引，体现了视觉刺激对注意力的影响。两种机制在实际观看中也可能同时发挥作用。
+
+目前只需要认识这种现象，不需要深入学习视觉认知心理学。
+
+### 2. 对文字的视觉分析
+
+你用了「大又平整的字体」来描述 EXPLORE。
+
+其中「大」是一个非常明确的视觉证据，但「平整」还可以描述得更准确。
+
+例如：
+
+- 字号明显大于其他文字。
+- 字体笔画较粗。
+- 深色文字与浅色背景形成明显对比。
+- 标题位于画面上方，周围没有太多干扰元素。
+
+这些描述比「平整」更有助于解释注意力产生的原因。
+
+### 老师的参考答案
+
+> 我第一眼注意到 EXPLORE 标题，因为它的字号明显大于其他文字，字重较粗，且与浅色背景形成较强的明暗对比。
+>
+> 随后我注意到右侧的橙色太阳。画面其他区域主要使用米白色和灰绿色，而太阳是相对鲜艳的橙色，与周围元素形成明显的色彩差异，因此容易吸引注意力。
+>
+> 不过，这只是我的观看顺序，不代表所有观众都会按照同样的顺序观看。
+
+你的回答已经具备了相当完整的分析结构。
+
+---
+
+## 第二题：视觉焦点与设计目的
+
+### 2.1 两张图片的视觉焦点
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <svg viewBox="0 0 170 240" width="100%">
+      <rect width="170" height="240" rx="4" fill="#F4E6CB"/>
+      <text x="12" y="25" fontSize="8" letterSpacing="2" fill="#574633">SUMMER COFFEE</text>
+      <circle cx="85" cy="99" r="62" fill="#EC8F28"/>
+      <circle cx="85" cy="99" r="50" fill="#F6B74D" stroke="#FFDB8B" strokeWidth="3"/>
+      {#each Array.from({length:8},(_,i)=>i) as i}
+        <line x1="85" y1="99" x2={85+Math.cos(i*Math.PI/4)*49} y2={99+Math.sin(i*Math.PI/4)*49} stroke="#FFF0B5" strokeWidth="2"/>
+      {/each}
+      <path d="M68 165 H102 L97 209 H73Z" fill="#88603E"/>
+      <rect x="67" y="162" width="36" height="6" rx="2" fill="#6B4F39"/>
+      <text x="85" y="227" fontSize="11" fill="#574633" textAnchor="middle">橙香美式</text>
+    </svg>
+    **方案 A**
+
+    <caption>主要视觉焦点：橙子</caption>
+  </grid-item>
+  <grid-item>
+    <svg viewBox="0 0 170 240" width="100%">
+      <rect width="170" height="240" rx="4" fill="#F4E6CB"/>
+      <text x="14" y="24" fontSize="8" letterSpacing="2" fill="#574633">SUMMER COFFEE</text>
+      <text x="13" y="55" fontSize="25" fontWeight="bold" fill="#574633">橙香美式</text>
+      <circle cx="128" cy="168" r="26" fill="#EC8F28"/>
+      <circle cx="128" cy="168" r="20" fill="#F6B74D" stroke="#FFE1A1" strokeWidth="2"/>
+      {#each Array.from({length:8},(_,i)=>i) as i}
+        <line x1="128" y1="168" x2={128+Math.cos(i*Math.PI/4)*19} y2={168+Math.sin(i*Math.PI/4)*19} stroke="#FFF0B5" strokeWidth="1.3"/>
+      {/each}
+      <path d="M34 88 H112 L102 213 H44Z" fill="#C18448" stroke="#916139" strokeWidth="1"/>
+      <path d="M36 95 H110 L106 147 H40Z" fill="#6F4025"/>
+      <rect x="31" y="82" width="84" height="9" rx="3" fill="#785235"/>
+      <g fill="#F0D5AA" opacity=".7">
+        <rect x="45" y="102" width="17" height="16" rx="3" transform="rotate(-12 53 110)"/>
+        <rect x="84" y="110" width="16" height="18" rx="3" transform="rotate(9 92 119)"/>
+      </g>
+      <text x="74" y="170" fontSize="10" fill="#FFF0D5" fontWeight="bold" textAnchor="middle">COFFEE</text>
+      <text x="15" y="231" fontSize="8" fill="#574633">清新果香 · 咖啡新品</text>
+    </svg>
+    **方案 B**
+
+    <caption>主要焦点候选：产品与产品名称</caption>
+  </grid-item>
+</grid>
+
+你认为方案 A 的视觉焦点是橙子，方案 B 的视觉焦点是咖啡杯。
+
+这个判断合理。
+
+不过，方案 B 中还有一个值得注意的元素：上方大字号的「橙香美式」。
+
+对于你这种习惯优先阅读文字的观众，它也可能成为第一视觉焦点。
+
+一张图片可以存在多个视觉焦点，不必强行认为只能有一个。至于多个焦点之间应该如何安排主次，是我们下一节的学习内容，目前不展开。
+
+### 2.2 哪个方案更符合宣传目的？
+
+你的回答：
+
+> 首先给让消费者注意到的应该是咖啡，然后再是让消费者注意到这是一杯与橙子有关、橙子味的咖啡，而方案 A 有点本末倒置。
+
+**评价：非常优秀。**
+
+你已经不只是识别视觉焦点，还能判断视觉焦点是否安排在正确的信息上。
+
+尤其是你考虑到了远距离观看。
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="md">远距离观看模拟</title>
+  {@body const [distance,setDistance]=DIL.useState(1)}
+  <box background="surface-secondary" height="240px" radius="lg" justify="center" align="center">
+    <svg viewBox="0 0 330 230" width="100%" height="230px">
+      <g transform={`translate(${83-70*distance} ${115-100*distance}) scale(${distance})`}>
+        <rect width="140" height="200" rx="3" fill="#F4E6CB"/>
+        <text x="10" y="17" fontSize="6" fill="#574633">SUMMER COFFEE</text>
+        <circle cx="70" cy="80" r="52" fill="#EC8F28"/>
+        <circle cx="70" cy="80" r="42" fill="#F6B74D" stroke="#FFDB8B" strokeWidth="3"/>
+        {#each Array.from({length:8},(_,i)=>i) as i}
+          <line x1="70" y1="80" x2={70+Math.cos(i*Math.PI/4)*41} y2={80+Math.sin(i*Math.PI/4)*41} stroke="#FFF0B5" strokeWidth="1.8"/>
+        {/each}
+        <path d="M55 139 H85 L81 178 H59Z" fill="#88603E"/>
+        <text x="70" y="191" fontSize="9" fill="#574633" textAnchor="middle">橙香美式</text>
+      </g>
+      <g transform={`translate(${247-70*distance} ${115-100*distance}) scale(${distance})`}>
+        <rect width="140" height="200" rx="3" fill="#F4E6CB"/>
+        <text x="10" y="17" fontSize="6" fill="#574633">SUMMER COFFEE</text>
+        <text x="10" y="44" fontSize="20" fontWeight="bold" fill="#574633">橙香美式</text>
+        <circle cx="105" cy="140" r="24" fill="#EC8F28"/>
+        <circle cx="105" cy="140" r="19" fill="#F6B74D" stroke="#FFDB8B" strokeWidth="2"/>
+        <path d="M26 70 H91 L83 180 H34Z" fill="#A56B3D"/>
+        <path d="M28 76 H89 L85 120 H32Z" fill="#6F4025"/>
+        <rect x="24" y="65" width="69" height="8" rx="2" fill="#785235"/>
+        <text x="59" y="145" fontSize="8" fill="#FFF0D5" textAnchor="middle">COFFEE</text>
+      </g>
+    </svg>
+  </box>
+  <segmented-control value={String(distance)} onChange={v=>setDistance(Number(v))} options={[{label:"近距离",value:"1"},{label:"中距离",value:"0.65"},{label:"远距离",value:"0.32"}]}/>
+  <caption>通过缩小简化海报模拟信息细节变得难以辨认的情况，并非真实观看距离或视力测试。</caption>
+</box>
+
+试着切换到远距离状态。
+
+当画面缩小之后，小字号文字越来越难辨认，但橙子和咖啡杯这样的大型图形仍然可能被识别。
+
+此时，方案 A 有可能让人误以为这是水果或者果汁广告；方案 B 则更容易保留咖啡饮品的视觉特征。
+
+你能够主动考虑这个问题，说明你已经开始形成设计中的**场景意识（Context Awareness）**。
+
+设计不是孤立地制作一张图片，还需要考虑这张图片会在什么环境下被观看。
+
+### 老师的参考答案
+
+> 我会优先选择方案 B。因为本次宣传对象是橙香美式咖啡，而不是橙子本身。方案 B 通过较大的咖啡杯和醒目的产品名称，让消费者更容易识别产品类别，再通过橙子传达产品的口味特点。
+>
+> 方案 A 虽然能够突出橙子的视觉特征，但咖啡杯的存在感较弱。在远距离或短时间观看的情况下，消费者可能无法迅速识别这是一款咖啡新品。
+
+你的答案已经达到了这一题的教学要求。
+
+---
+
+### 2.3 方案 A 有没有值得保留的优点？
+
+你的回答：
+
+> 在方案 B 的基础上，将橙子以同等大小放到杯子上方，更能传达一种，我往咖啡里加了橙子这一个信息。
+
+这是整份作业中，我最感兴趣的一段回答。
+
+因为你考虑的不再只是单个元素的视觉表现，而是**两个元素之间的位置关系能否表达额外的信息。**
+
+我们把你的想法做成一个简化的教学示意。
+
+{@body const [orangePosition,setOrangePosition]=DIL.useState("top")}
+<box border radius="xl" padding={3} gap={3}>
+  <title size="md">你的设计方案实验</title>
+  <svg viewBox="0 0 280 280" width="100%">
+    <defs>
+      <linearGradient id="coffeeCupLesson">
+        <stop offset="0%" stopColor="#94562F"/>
+        <stop offset="50%" stopColor="#B57A43"/>
+        <stop offset="100%" stopColor="#83502E"/>
+      </linearGradient>
+    </defs>
+    <rect width="280" height="280" rx="5" fill="#F4E6CB"/>
+    <text x="22" y="23" fontSize="8" letterSpacing="3" fill="#574633">SUMMER COFFEE</text>
+    <text x="20" y="59" fontSize="29" fontWeight="bold" fill="#574633">橙香美式</text>
+    <g transform={`translate(${orangePosition==="side"?203:132} ${orangePosition==="side"?185:99})`}>
+      <circle r="28" fill="#E88924"/>
+      <circle r="23" fill="#F6B74D" stroke="#FFE4A5" strokeWidth="2.5"/>
+      {#each Array.from({length:8},(_,i)=>i) as i}
+        <line x1="0" y1="0" x2={Math.cos(i*Math.PI/4)*22} y2={Math.sin(i*Math.PI/4)*22} stroke="#FFF0B5" strokeWidth="1.5"/>
+      {/each}
+      <circle r="3" fill="#FFE7A7"/>
+    </g>
+    <ellipse cx="132" cy="249" rx="65" ry="8" fill="#CDB595" opacity=".6"/>
+    <path d="M82 140 H182 L169 247 H95Z" fill="url(#coffeeCupLesson)" stroke="#875132" strokeWidth="1"/>
+    <path d="M84 148 H180 L175 185 H89Z" fill="#633B25"/>
+    <ellipse cx="132" cy="140" rx="50" ry="8" fill="#6D4128"/>
+    <g fill="#EDD3AD" opacity=".7">
+      <rect x="99" y="150" width="19" height="19" rx="4" transform="rotate(-13 108 160)"/>
+      <rect x="146" y="160" width="19" height="19" rx="4" transform="rotate(12 155 169)"/>
+    </g>
+    <text x="132" y="215" fontSize="13" letterSpacing="2" fill="#FFF0D5" textAnchor="middle" fontWeight="bold">COFFEE</text>
+    <text x="22" y="270" fontSize="9" fill="#574633" letterSpacing="2">清新果香 · 咖啡新品</text>
+  </svg>
+  <segmented-control options={[{label:"原方向：橙子在侧面",value:"side"},{label:"你的方向：橙子在上方",value:"top"}]} value={orangePosition} onChange={setOrangePosition}/>
+  <caption>根据你的想法制作的教学示意。这里保持橙子的大小不变，重点观察位置变化带来的语义变化。</caption>
+</box>
+
+观察两种状态。
+
+| 元素位置 | 可能产生的视觉联想 |
+|---|---|
+| 橙子在咖啡旁边 | 咖啡与橙子、产品原料 |
+| 橙子在咖啡上方 | 添加橙子、橙子进入咖啡 |
+| 橙子与杯口直接接触 | 橙片装饰、调制过程 |
+
+你的想法有合理性。
+
+不过，橙子在上方也可能只是让人感觉它悬浮在杯子上面，并不一定能够明确传达添加橙子的动作。
+
+所以，你提出的是一个值得尝试的设计假设，还不能直接认定它一定比原方案好。
+
+另外，这道题原本还希望你明确指出方案 A 自身的优点。例如：
+
+- 橙子的形状容易辨认。
+- 橙色有较强的视觉识别度。
+- 能够突出水果口味这一产品特点。
+
+你给出了改进方案，但没有完整说明原方案有哪些优点，这是本题的小扣分项。
+
+未来提出设计改进时，我希望你逐渐形成这样的习惯：
+
+**发现问题 → 保留优点 → 提出修改 → 验证效果。**
+
+---
+
+## 第三题：知识理解
+
+### 3.1 吸引注意力就意味着设计成功了吗？
+
+你的回答：
+
+> 吸引注意力目的是为了极快的将核心信息传递给消费者，如果只是吸引了注意力，但是信息没能及时传递到，赶路的消费者就没能得到信息。
+
+**评价：核心知识已掌握。**
+
+你已经理解了吸引注意力与信息传达之间的关系。
+
+不过，我需要纠正「极快」这个限定条件。
+
+不是所有设计都追求最快的信息传达。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <AsyncImage query="bold retail storefront sale poster large 50 percent off typography graphic design" aspectRatio="4:5"/>
+    **限时促销海报**
+
+    <caption>通常希望观众快速获取优惠信息。</caption>
+  </grid-item>
+  <grid-item>
+    <AsyncImage query="conceptual fine art exhibition poster surreal minimalist visual metaphor mysterious contemporary graphic design" aspectRatio="4:5"/>
+    **概念艺术展览海报**
+
+    <caption>可能希望观众停留、思考和探索作品含义。</caption>
+  </grid-item>
+</grid>
+
+不同的设计目的，对观看速度有不同要求。
+
+因此，更严谨的说法是：
+
+> 吸引注意力只是设计实现目标的一种手段。是否成功，还需要判断注意力有没有被引向正确的信息，以及信息是否按照设计预期的方式被观众理解。
+
+对于本次促销海报的场景，你的分析是正确的。
+
+### 3.2 视觉焦点一定是最大的元素吗？
+
+你的回答：
+
+> 不一定是最大的元素，元素也可以作为视线的引导，比如一个大大的红色箭头，指向要传递的信息，那首先视觉焦点就在箭头上，然后才是转移到核心信息上。
+
+**评价：结论正确，但举例还不够准确。**
+
+你主动发现了一个重要的设计现象：某些元素可以引导观众的视线。
+
+不过，你使用的是「大大的红色箭头」作为例子，这并没有充分证明视觉焦点不一定是最大的元素。
+
+我们来看一个更加直接的例子。
+
+<svg viewBox="0 0 340 180" width="100%">
+  <rect width="340" height="180" rx="5" fill="#F0EFEB"/>
+  <rect x="22" y="23" width="218" height="134" rx="4" fill="#D1D2CE"/>
+  <circle cx="283" cy="90" r="17" fill="#E2382B"/>
+</svg>
+
+你第一眼可能注意到的是右侧的小红色圆形，而不是左侧巨大的灰色矩形。
+
+这是因为视觉焦点不仅受到大小影响，还受到颜色差异、明暗对比、位置、周围空间等因素影响。
+
+## 关于你提出的箭头案例
+
+我们再来观察两个简化的设计方案。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <svg viewBox="0 0 170 210" width="100%">
+      <rect width="170" height="210" rx="4" fill="#F2EDE3"/>
+      <text x="85" y="24" fontSize="11" textAnchor="middle" fill="#554A40">COFFEE SALE</text>
+      <path d="M61 37 H109 V101 H139 L85 154 L31 101 H61Z" fill="#E33D2B"/>
+      <text x="85" y="174" fontSize="14" fontWeight="bold" textAnchor="middle" fill="#4A4137">全场五折</text>
+      <text x="85" y="195" fontSize="8" textAnchor="middle" fill="#4A4137">12月1日—3日</text>
+    </svg>
+    **方案 A**
+
+    <caption>引导元素比核心信息更加醒目。</caption>
+  </grid-item>
+  <grid-item>
+    <svg viewBox="0 0 170 210" width="100%">
+      <rect width="170" height="210" rx="4" fill="#F2EDE3"/>
+      <text x="85" y="24" fontSize="11" textAnchor="middle" fill="#554A40">COFFEE SALE</text>
+      <path d="M80 45 H90 V76 H105 L85 95 L65 76 H80Z" fill="#E33D2B"/>
+      <text x="64" y="153" fontSize="61" fontWeight="bold" textAnchor="middle" fill="#4A4137">5</text>
+      <text x="113" y="151" fontSize="28" fontWeight="bold" textAnchor="middle" fill="#4A4137">折</text>
+      <text x="85" y="174" fontSize="10" textAnchor="middle" fill="#4A4137">全场咖啡</text>
+      <text x="85" y="195" fontSize="8" textAnchor="middle" fill="#4A4137">12月1日—3日</text>
+    </svg>
+    **方案 B**
+
+    <caption>引导元素辅助核心信息的表达。</caption>
+  </grid-item>
+</grid>
+
+这里有两个不同的概念。
+
+| 概念 | 作用 |
+|---|---|
+| 视觉焦点 | 吸引并集中观众的注意力 |
+| 视觉引导元素 | 帮助观众将注意力转移到其他位置 |
+
+箭头可以同时承担这两种作用，但不一定需要成为最强的视觉焦点。
+
+你说箭头没有太多内容，所以不会占用太多注意力。这一点也需要注意：**信息量少，不代表视觉吸引力弱。**
+
+一个巨大的红色箭头，即使没有任何文字，也可能占据画面中大量的视觉注意力。
+
+因此，在设计中，我们还需要判断引导元素是否过于突出，反而干扰了核心信息。
+
+---
+
+# 三、老师给你做一个视觉小实验
+
+这个实验不计分，主要是为了帮助你理解刚才的扣分点。
+
+{@body const [arrowSize,setArrowSize]=DIL.useState(1)}
+{@body const [arrowColor,setArrowColor]=DIL.useState("red")}
+<box border radius="xl" padding={3} gap={3}>
+  <title size="md">视觉引导与注意力竞争实验</title>
+  <svg viewBox="0 0 320 230" width="100%">
+    <rect width="320" height="230" rx="5" fill="#EEEAE0"/>
+    <text x="160" y="25" textAnchor="middle" fontSize="11" letterSpacing="3" fill="#665345">WEEKEND COFFEE</text>
+    <g transform={`translate(160 67) scale(${arrowSize})`}>
+      <path d="M-9 -24 H9 V9 H27 L0 35 L-27 9 H-9Z" fill={arrowColor==="red"?"#DF3E2A":"#A9A39A"}/>
+    </g>
+    <text x="132" y="163" textAnchor="middle" fontSize="65" fontWeight="bold" fill="#3E352D">5</text>
+    <text x="195" y="162" textAnchor="middle" fontSize="31" fontWeight="bold" fill="#3E352D">折</text>
+    <text x="160" y="183" textAnchor="middle" fontSize="12" fill="#3E352D">全场咖啡</text>
+    <text x="160" y="213" textAnchor="middle" fontSize="10" fill="#665345">12月1日—3日</text>
+  </svg>
+  <box gap={1}>
+    <row justify="between">
+      <label>箭头大小</label>
+      <caption>{Math.round(arrowSize*100)}%</caption>
+    </row>
+    <slider min={0.4} max={1.7} step={0.1} value={arrowSize} onChange={setArrowSize}/>
+  </box>
+  <box gap={1}>
+    <label>箭头颜色</label>
+    <segmented-control options={[{label:"醒目红色",value:"red"},{label:"柔和灰色",value:"gray"}]} value={arrowColor} onChange={setArrowColor}/>
+  </box>
+  <button block variant="outline" color="secondary" onClick={()=>{setArrowSize(1);setArrowColor("red")}}>恢复初始设计</button>
+</box>
+
+你可以尝试将箭头不断放大，然后再缩小，观察自己注意力的变化。
+
+这个实验并没有唯一正确的参数。
+
+我们需要理解的是：引导元素存在的目的，是帮助观众获取核心信息，而不是单纯让自己更加醒目。
+
+# 四、本节课的知识总结
+
+到这里，我希望你掌握五个核心认知。
+
+| 核心知识 | 正确理解 |
+|---|---|
+| 视觉注意力 | 人会选择性地关注画面信息 |
+| 视觉焦点 | 容易集中观众注意力的元素或区域 |
+| 注意力差异 | 不同观众可能有不同的观看顺序 |
+| 信息重点 | 设计者最希望观众获取的信息 |
+| 设计有效性 | 需要将注意力合理地引向设计目标 |
+
+你本次已经基本掌握这些知识。
+
+# 五、老师对你目前学习情况的评价
+
+我发现你的学习表现正在发生几个比较明显的变化。
+
+<box border radius="lg" padding={3} gap={3}>
+  <title size="md">能力成长记录</title>
+  {#each [{stage:"第一课初期",desc:"能够描述好看、舒服、主体清晰等直观感受。"},{stage:"第一课中期",desc:"开始寻找视觉证据，解释感受产生的原因。"},{stage:"第一课结课",desc:"能够结合设计目的独立完成视觉分析。"},{stage:"第二课当前",desc:"开始考虑观看者、使用场景、注意力与设计改进方案。"}] as x,i}
+    <row align="start" gap={3}>
+      <box background="surface-secondary" radius="full" size="30px" align="center" justify="center">
+        <text weight="medium">{i+1}</text>
+      </box>
+      <box flex="1" gap={1}>
+        **{x.stage}**
+        <text size="sm" color="secondary">{x.desc}</text>
+      </box>
+    </row>
+    {#if i<3}<divider color="subtle"/>{/if}
+  {/each}
+</box>
+
+尤其值得关注的是，你现在开始主动提出设计方案，而不是完全依赖老师提供答案。
+
+这对于你未来使用 AI 进行创作非常重要。
+
+但我们暂时不进入 AI 设计的实践阶段。现在仍然以基础视觉能力训练为主。
+
+# 六、最终教学决定
+
+<box border radius="lg" padding={3} gap={2}>
+  <row align="center" gap={2}>
+    <icon name="check-circle" color="success" size="xl"/>
+    <title size="lg">第一节正式通过</title>
+  </row>
+  <text color="secondary" size="sm">本次成绩：91 分，核心知识达到教学要求，无需额外补考。</text>
+  <divider/>
+  **第二课学习进度**
+  {#each ["认识视觉注意力","认识视觉层级","影响视觉注意力的因素","建立合理的信息主次关系","识别视觉层级中的常见错误","独立分析与综合考核"] as item,i}
+    <row align="center" gap={2}>
+      <icon name={i===0?"check-circle":i===1?"book-open":"lock"} color={i===0?"success":i===1?"info":"secondary"}/>
+      <text color={i>1?"secondary":"default"} size="sm">{item}</text>
+      <spacer/>
+      <caption>{i===0?"已通过":i===1?"待开始":"未学习"}</caption>
+    </row>
+  {/each}
+  <divider/>
+  <row justify="between">
+    <text size="sm" color="secondary">本课学习进度</text>
+    **1 / 6**
+  </row>
+  <box background="surface-tertiary" height="7px" radius="full" clip>
+    <box background="#388D73" width="16.67%" height="7px" radius="full"/>
+  </box>
+</box>
+
+## 下一节预告：认识视觉层级
+
+<svg viewBox="0 0 340 170" width="100%">
+  <rect width="164" height="170" rx="4" fill="#EDE9DF"/>
+  <rect x="176" width="164" height="170" rx="4" fill="#EDE9DF"/>
+  <g fontSize="16" fontWeight="bold" fill="#453D33" textAnchor="middle">
+    <text x="82" y="40">COFFEE</text>
+    <text x="82" y="67">50% OFF</text>
+    <text x="82" y="94">DEC 1–3</text>
+    <text x="82" y="121">WEEKEND</text>
+  </g>
+  <g fill="#453D33">
+    <text x="190" y="23" fontSize="9" letterSpacing="2">COFFEE</text>
+    <text x="185" y="78" fontSize="43" fontWeight="bold" letterSpacing="-2">50%</text>
+    <text x="286" y="78" fontSize="18" fontWeight="bold">OFF</text>
+    <path d="M190 91 H326" stroke="#453D33" strokeWidth=".7"/>
+    <text x="190" y="115" fontSize="16" fontWeight="bold">DEC 1–3</text>
+    <text x="190" y="141" fontSize="9" letterSpacing="1">WEEKEND SALE</text>
+  </g>
+</svg>
+
+今天我们解决的是：**如何让某个元素吸引观众的注意力。**
+
+下一节我们将解决：如何让多个元素之间形成合理的主次关系，让观众能够有顺序地获取信息。
+
+这就是视觉层级（Visual Hierarchy），也是海报设计、网页设计、品牌设计和视频设计中非常重要的基础知识。
+
+本次到此结课。等你准备好，我们再开始第二课的第二节。

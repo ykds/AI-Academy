@@ -1,0 +1,678 @@
+这次作业中，你在识别画面主次关系方面表现不错，也能够结合实际的信息获取方式分析海报。
+
+但是，我发现了一个比较重要的问题：**你能够识别已有设计的视觉层级，却还不能准确地根据设计需求规划信息层级。**
+
+尤其是第二题，你在制定信息优先级时，没有充分考虑题目明确给出的宣传目的。这是本节课的核心知识，因此需要重点纠正。
+
+另外，你似乎漏答了第三题的第3小题和第四题的前两个小题。我会先批改已经完成的内容，不将未回答的部分直接判为知识理解错误。
+
+# 一、课堂作业 02-02 批改
+
+<box border radius="xl" padding={3} gap={3}>
+  <caption>第二课 · 第二节 · 认识视觉层级</caption>
+  <row align="center" justify="between">
+    <title size="2xl" tabularNums>63 / 100</title>
+    <badge color="warning">暂未达标</badge>
+  </row>
+  {#each [{name:"第一题：识别视觉层级",s:16,m:20},{name:"第二题：规划信息层级",s:17,m:30},{name:"第三题：比较视觉层级",s:22,m:30},{name:"第四题：知识理解",s:8,m:20}] as x}
+    <box gap={1}>
+      <row justify="between" align="center">
+        <text size="sm">{x.name}</text>
+        <text size="sm" color="secondary" tabularNums>{x.s}/{x.m}</text>
+      </row>
+      <box background="surface-tertiary" height="7px" radius="full" clip>
+        <box background={x.s/x.m>=.8?"#388D73":"#C69947"} height="7px" width={`${x.s/x.m*100}%`} radius="full"/>
+      </box>
+    </box>
+  {/each}
+  <divider/>
+  **主要扣分原因：** 信息优先级与设计目的不匹配、视觉层级划分依据不够充分、部分题目未作答。
+  <caption>本次为暂定成绩，按照题目分值评分，补充作答后可以重新评定。</caption>
+</box>
+
+# 二、逐题批改与参考答案
+
+## 第一题：识别视觉层级
+
+<text color="secondary" size="sm">得分：16 / 20</text>
+
+我们重新观察原来的海报。
+
+<svg viewBox="0 0 320 355" width="100%">
+  <rect width="320" height="355" rx="4" fill="#EDE8D8"/>
+  <text x="19" y="25" fontSize="9" letterSpacing="3" fill="#53675B">WINTER JOURNEY / 2026</text>
+  <text x="14" y="81" fontSize="49" letterSpacing="-2" fontWeight="bold" fill="#29483F">GO WILD.</text>
+  <text x="19" y="107" fontSize="14" fontWeight="bold" fill="#53675B">寻找城市之外的风景</text>
+  <circle cx="237" cy="163" r="39" fill="#D28555"/>
+  <path d="M0 254 L80 145 L172 245 L227 181 L320 248 V277 H0Z" fill="#9AA89A"/>
+  <path d="M0 276 L91 201 L163 258 L244 222 L320 267 V290 H0Z" fill="#536F5E"/>
+  <path d="M0 289 L74 259 L166 285 L255 267 L320 285 V298 H0Z" fill="#29483F"/>
+  <g stroke="#29483F" fill="none" strokeWidth="2">
+    <circle cx="181" cy="252" r="3" fill="#29483F"/>
+    <path d="M181 255 V265 L176 274 M181 265 L187 273 M181 258 L189 263"/>
+  </g>
+  <text x="19" y="321" fontSize="12" fontWeight="bold" fill="#29483F">12月19日—20日</text>
+  <text x="19" y="338" fontSize="9" fill="#53675B">周末户外徒步 · 限额20人</text>
+</svg>
+
+你将画面划分为了五个层级。
+
+| 你的划分 | 老师评价 |
+|---|---|
+| GO WILD | 判断准确 |
+| 寻找城市之外的风景 | 可以独立成为一个层级 |
+| 山和太阳 | 分组合理，但需要比较视觉突出程度 |
+| 活动日期和信息 | 分组合理 |
+| 顶部活动季度 | 属于相对弱化的信息 |
+
+划分为五个层级本身并没有问题。视觉层级没有固定数量。
+
+但是，你的划分更接近于按照画面的内容区域进行分类，而不完全是按照视觉突出程度进行分类。
+
+### 内容分组不等于视觉层级
+
+这是本题最重要的扣分点。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <svg viewBox="0 0 160 220" width="100%">
+      <rect width="160" height="220" rx="4" fill="#EEE9DC"/>
+      <rect x="10" y="9" width="140" height="19" rx="2" fill="#D3D9CE" stroke="#788B7D" strokeDasharray="3 2"/>
+      <text x="80" y="21" fontSize="8" fill="#34483E" textAnchor="middle">顶部信息</text>
+      <rect x="10" y="35" width="140" height="38" rx="2" fill="#D3D9CE" stroke="#788B7D" strokeDasharray="3 2"/>
+      <text x="80" y="59" fontSize="21" fontWeight="bold" textAnchor="middle" fill="#34483E">GO WILD.</text>
+      <rect x="10" y="80" width="140" height="22" rx="2" fill="#D3D9CE" stroke="#788B7D" strokeDasharray="3 2"/>
+      <text x="80" y="94" textAnchor="middle" fontSize="9" fill="#34483E">寻找城市之外的风景</text>
+      <rect x="10" y="109" width="140" height="70" rx="2" fill="#D3D9CE" stroke="#788B7D" strokeDasharray="3 2"/>
+      <circle cx="111" cy="133" r="16" fill="#D28555"/>
+      <path d="M11 169 L46 126 L85 163 L111 145 L149 170 V178 H11Z" fill="#738B79"/>
+      <rect x="10" y="186" width="140" height="25" rx="2" fill="#D3D9CE" stroke="#788B7D" strokeDasharray="3 2"/>
+      <text x="80" y="201" textAnchor="middle" fontSize="9" fill="#34483E">活动信息</text>
+    </svg>
+    **按照内容区域分组**
+
+    <caption>回答画面中有哪些不同类别的内容。</caption>
+  </grid-item>
+  <grid-item>
+    <svg viewBox="0 0 160 220" width="100%">
+      <rect width="160" height="220" rx="4" fill="#EEE9DC"/>
+      <text x="12" y="22" fontSize="7" fill="#939B8E">WINTER JOURNEY</text>
+      <text x="9" y="62" fontSize="27" fontWeight="bold" fill="#29483F">GO WILD.</text>
+      <text x="12" y="83" fontSize="9" fontWeight="bold" fill="#53675B">寻找城市之外的风景</text>
+      <circle cx="117" cy="118" r="24" fill="#D28555"/>
+      <path d="M0 161 L43 111 L86 157 L118 137 L160 165 V178 H0Z" fill="#9AA89A"/>
+      <path d="M0 174 L49 147 L92 172 L128 158 L160 176 V183 H0Z" fill="#536F5E"/>
+      <text x="12" y="199" fontSize="9" fontWeight="bold" fill="#29483F">12月19日—20日</text>
+      <text x="12" y="212" fontSize="6" fill="#939B8E">周末户外徒步 · 限额20人</text>
+      {#each [{x:146,y:50,n:"1"},{x:142,y:106,n:"2"},{x:146,y:80,n:"3"},{x:146,y:196,n:"3"},{x:146,y:17,n:"4"}] as p}
+        <circle cx={p.x} cy={p.y} r="8" fill="#FFFFFF" stroke="#34483E" strokeWidth=".8"/>
+        <text x={p.x} y={p.y+3} fontSize="9" textAnchor="middle" fontWeight="bold" fill="#34483E">{p.n}</text>
+      {/each}
+    </svg>
+    **按照视觉突出程度分层**
+
+    <caption>回答哪些元素突出，哪些元素相对弱化。</caption>
+  </grid-item>
+</grid>
+
+例如，副标题和底部的活动日期虽然位于不同区域，但是它们的视觉突出程度比较接近，因此可以归入同一个视觉层级。
+
+而太阳虽然和山属于同一幅插画，却可能因为明显的色彩差异而比山更加吸引注意力。
+
+### 老师的参考答案
+
+如果由我分析，我倾向于将这张海报划分为四个视觉层级。
+
+| 层级 | 视觉元素 | 判断依据 |
+|---|---|---|
+| 第一层 | GO WILD | 字号最大、笔画较粗、明暗对比强 |
+| 第二层 | 山与太阳组成的插画 | 占据较大画面面积，太阳具有明显的色彩差异 |
+| 第三层 | 中文副标题、活动日期 | 字号中等，文字较为清晰醒目 |
+| 第四层 | 顶部英文、底部活动补充信息 | 字号较小，视觉存在感相对弱 |
+
+这并不是唯一正确的划分方式。
+
+我更关注的是，你能否用视觉证据解释为什么某些元素属于同一层级，以及为什么某些元素应该比其他元素更加突出。
+
+---
+
+## 第二题：信息层级与视觉层级
+
+<text color="secondary" size="sm">得分：17 / 30</text>
+
+**这是本次作业最需要重点讲解的一题。**
+
+题目给出的宣传目的为：
+
+> 让消费者了解新产品，并重点传达主动降噪这一核心卖点。
+
+而你的信息优先级是：
+
+价格 → 产品名 → 品牌 → 核心卖点 → 辅助卖点 → 上市日期。
+
+你希望消费者第一眼看到价格，第二眼看到产品名，第三眼看到核心卖点。
+
+这里存在一个明显的矛盾：题目已经明确指出主动降噪是本次宣传重点，但你把价格放在了最高优先级。
+
+### 为什么这是一个问题？
+
+我们将你的设计方向和我的设计方向进行比较。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <svg viewBox="0 0 180 270" width="100%">
+      <rect width="180" height="270" rx="4" fill="#E6E8E8"/>
+      <text x="14" y="24" fontSize="10" fill="#535B62">AirSound</text>
+      <text x="10" y="85" fontSize="57" fontWeight="bold" fill="#252D34" letterSpacing="-2">699</text>
+      <text x="139" y="85" fontSize="17" fill="#252D34">元</text>
+      <g transform="translate(90 148)" fill="#424A52">
+        <rect x="-38" y="-28" width="27" height="44" rx="13" transform="rotate(-15)"/>
+        <rect x="-28" y="0" width="11" height="41" rx="5" transform="rotate(-15)"/>
+        <rect x="11" y="-28" width="27" height="44" rx="13" transform="rotate(15)"/>
+        <rect x="17" y="0" width="11" height="41" rx="5" transform="rotate(15)"/>
+      </g>
+      <text x="14" y="209" fontSize="20" fontWeight="bold" fill="#252D34">AirSound Pro</text>
+      <text x="14" y="231" fontSize="11" fill="#535B62">主动降噪 · 30小时续航</text>
+      <text x="14" y="253" fontSize="9" fill="#535B62">12月15日上市</text>
+    </svg>
+    **方向 A：突出价格**
+
+    <caption>根据你的信息优先级制作的示意。</caption>
+  </grid-item>
+  <grid-item>
+    <svg viewBox="0 0 180 270" width="100%">
+      <rect width="180" height="270" rx="4" fill="#E6E8E8"/>
+      <text x="14" y="24" fontSize="10" fill="#535B62">AirSound</text>
+      <text x="12" y="65" fontSize="31" fontWeight="bold" fill="#252D34">主动降噪</text>
+      <text x="14" y="87" fontSize="12" fill="#535B62">AirSound Pro 无线耳机</text>
+      {#each [35,47,59] as r}
+        <circle cx="90" cy="151" r={r} fill="none" stroke="#7D929C" opacity=".35"/>
+      {/each}
+      <g transform="translate(90 147)" fill="#424A52">
+        <rect x="-38" y="-28" width="27" height="44" rx="13" transform="rotate(-15)"/>
+        <rect x="-28" y="0" width="11" height="41" rx="5" transform="rotate(-15)"/>
+        <rect x="11" y="-28" width="27" height="44" rx="13" transform="rotate(15)"/>
+        <rect x="17" y="0" width="11" height="41" rx="5" transform="rotate(15)"/>
+      </g>
+      <text x="14" y="224" fontSize="13" fontWeight="bold" fill="#252D34">30小时续航</text>
+      <path d="M14 235 H166" stroke="#535B62" opacity=".3"/>
+      <text x="14" y="253" fontSize="12" fontWeight="bold" fill="#252D34">699元</text>
+      <text x="166" y="253" textAnchor="end" fontSize="9" fill="#535B62">12月15日上市</text>
+    </svg>
+    **方向 B：突出核心卖点**
+
+    <caption>依据题目指定的宣传目的制作的示意。</caption>
+  </grid-item>
+</grid>
+
+<caption>以上为课堂教学示意，并非完整商业设计方案。</caption>
+
+两张海报都具有清晰的视觉层级，但它们强调的是不同的产品价值。
+
+| 对比维度 | 方向 A | 方向 B |
+|---|---|---|
+| 主要信息 | 699元 | 主动降噪 |
+| 宣传侧重点 | 价格吸引力 | 产品功能 |
+| 消费者可能形成的印象 | 一款699元的耳机 | 一款主打主动降噪的耳机 |
+| 更适合的场景 | 价格导向的促销 | 功能导向的新品宣传 |
+
+你设计的方向并不是错误的设计，而是与当前任务的宣传目的不够匹配。
+
+### 借用你的后端开发经验
+
+假设产品经理给你提出一个需求：
+
+重点解决系统的高并发问题。
+
+而你却把降低磁盘占用作为最高优先级。
+
+降低磁盘占用当然也有价值，但它不是此次需求的重点。
+
+设计也是如此。
+
+**信息重要程度不能完全由设计者个人决定，而应该以设计需求为依据。**
+
+### 老师的参考答案
+
+我会这样划分本次的信息层级。
+
+<box border radius="lg" padding={3} gap={3}>
+  <box background="surface-secondary" radius="md" padding={3} gap={1}>
+    <caption>第一层 · 核心信息</caption>
+    <title size="xl">主动降噪</title>
+    <title size="lg">AirSound Pro 无线耳机</title>
+    让消费者认识产品及其核心卖点。
+  </box>
+  <box border radius="md" padding={3} gap={1}>
+    <caption>第二层 · 补充价值</caption>
+    **30小时续航 · 699元**
+
+    帮助消费者进一步了解产品。
+  </box>
+  <box border radius="md" padding={3} gap={1}>
+    <caption>第三层 · 辅助信息</caption>
+    AirSound 品牌名称、12月15日上市
+
+    补充品牌及上市信息。
+  </box>
+  <caption>这是针对当前宣传目标制定的一种信息优先级方案，并非所有耳机海报都必须这样设计。</caption>
+</box>
+
+我希望消费者的观看过程大致是：
+
+认识这是一款耳机及其降噪特点 → 进一步了解续航、价格 → 获取上市时间等信息。
+
+### 关于产品图片的层级
+
+你认为：
+
+> 放在第一层，作为宣传海报，首先让消费者知道这张海报宣传的是一款什么产品，吸引有需求的人群。
+
+**这个回答非常合理。**
+
+我也会将产品图片放在第一视觉层级，使产品图片与主动降噪的文字共同构成主要视觉信息。
+
+这道小题你已经掌握得很好。
+
+你还需要认识到：第一视觉层级不一定只有一个元素，它可以由多个共同服务于核心信息的元素组成。
+
+---
+
+## 第三题：比较两种视觉层级
+
+<text color="secondary" size="sm">暂定得分：22 / 30</text>
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <svg viewBox="0 0 180 270" width="100%">
+      <rect width="180" height="270" rx="3" fill="#EBE6DA"/>
+      <text x="90" y="22" textAnchor="middle" fontSize="9" fill="#625A4D">城市历史博物馆</text>
+      <text x="90" y="58" textAnchor="middle" fontSize="26" fill="#51493C" fontWeight="bold">12.12</text>
+      <text x="90" y="85" textAnchor="middle" fontSize="26" fill="#51493C" fontWeight="bold">— 01.20</text>
+      <ellipse cx="90" cy="209" rx="36" ry="5" fill="#C3BAA9"/>
+      <path d="M78 115 H102 V131 C102 143 124 153 126 177 C128 201 112 207 90 207 C68 207 52 201 54 177 C56 153 78 143 78 131Z" fill="#A2AF9A" stroke="#7F8F7C"/>
+      <path d="M67 160 Q90 149 113 160 M61 176 Q90 164 119 176 M64 189 Q90 180 116 189" fill="none" stroke="#D2D9C6" strokeWidth="2"/>
+      <ellipse cx="90" cy="115" rx="12" ry="3" fill="#71836D"/>
+      <text x="90" y="230" fontSize="13" textAnchor="middle" fill="#51493C">千年瓷韵</text>
+      <text x="90" y="245" fontSize="9" textAnchor="middle" fill="#625A4D">古代陶瓷艺术展</text>
+      <text x="90" y="259" fontSize="8" textAnchor="middle" fill="#625A4D">博物馆二楼展厅</text>
+    </svg>
+    **方案 A**
+  </grid-item>
+  <grid-item>
+    <svg viewBox="0 0 180 270" width="100%">
+      <rect width="180" height="270" rx="3" fill="#EBE6DA"/>
+      <text x="13" y="22" fontSize="9" fill="#625A4D">城市历史博物馆</text>
+      <text x="12" y="61" fontSize="30" fill="#51493C" fontWeight="bold">千年瓷韵</text>
+      <text x="14" y="83" fontSize="12" fill="#625A4D">古代陶瓷艺术展</text>
+      <ellipse cx="90" cy="217" rx="50" ry="6" fill="#C3BAA9"/>
+      <path d="M73 99 H107 V118 C107 136 141 151 142 180 C144 207 121 216 90 216 C59 216 36 207 38 180 C39 151 73 136 73 118Z" fill="#A2AF9A" stroke="#7F8F7C"/>
+      <path d="M54 157 Q90 145 126 157 M43 176 Q90 161 137 176 M47 195 Q90 181 133 195" fill="none" stroke="#D2D9C6" strokeWidth="2"/>
+      <ellipse cx="90" cy="99" rx="17" ry="4" fill="#71836D"/>
+      <path d="M14 230 H166" stroke="#625A4D" opacity=".4"/>
+      <text x="14" y="248" fontSize="13" fontWeight="bold" fill="#51493C">12.12 — 01.20</text>
+      <text x="14" y="261" fontSize="9" fill="#625A4D">博物馆二楼展厅</text>
+    </svg>
+    **方案 B**
+  </grid-item>
+</grid>
+
+### 3.1 视觉层级识别
+
+你的划分基本准确。
+
+方案 A 将日期作为主要视觉重点，而方案 B 将展览主题和陶瓷图片作为主要视觉重点。
+
+没有明显的理解错误。
+
+### 3.2 哪张更符合宣传目的？
+
+你的回答中有两处值得重点肯定。
+
+**第一，你发现了日期缺乏语境的问题。**
+
+你说第一张海报的日期容易被误认为是一串暗码。
+
+我理解你的意思。观众如果第一眼看到数字，却还不知道这是一场什么活动，就需要继续寻找其他信息，才能理解这些数字的意义。
+
+不过，12.12—01.20 本身是一种常见的简写日期表达方式，不能直接认为它不规范。更准确的问题是：日期缺少足够明确的活动语境和跨年说明。
+
+**第二，你发现了相关信息被组织在一起。**
+
+你说：
+
+> 时间地点属性统一归类放到底部，方便获取活动的信息。
+
+这是本次作业中我最认可的观察之一。
+
+你已经开始意识到，设计不仅需要区分信息的主次，还需要考虑信息之间的关联。
+
+<svg viewBox="0 0 320 170" width="100%">
+  <rect width="320" height="170" rx="4" fill="#EBE6DA"/>
+  <text x="18" y="25" fontSize="8" fill="#625A4D">城市历史博物馆</text>
+  <text x="18" y="65" fontSize="28" fontWeight="bold" fill="#51493C">千年瓷韵</text>
+  <text x="18" y="86" fontSize="12" fill="#625A4D">古代陶瓷艺术展</text>
+  <rect x="10" y="101" width="300" height="58" rx="4" fill="#D6DCCE" fillOpacity=".7" stroke="#788B7D" strokeDasharray="4 3"/>
+  <text x="20" y="124" fontSize="16" fontWeight="bold" fill="#51493C">12.12 — 01.20</text>
+  <text x="20" y="145" fontSize="11" fill="#625A4D">博物馆二楼展厅</text>
+  <path d="M228 130 H287" stroke="#53675B"/>
+  <text x="289" y="125" fontSize="9" fill="#53675B" textAnchor="end">相关信息</text>
+  <text x="289" y="142" fontSize="9" fill="#53675B" textAnchor="end">集中组织</text>
+</svg>
+
+这种将相关内容集中组织的方式，能够帮助观众更容易理解哪些信息彼此相关。
+
+在设计理论中，它涉及格式塔心理学中的接近性原则。
+
+**课堂范围提醒：** 这是后续构图与排版阶段需要系统学习的知识，目前认识这种现象即可，不提前深入。
+
+### 老师的参考答案
+
+> 我会选择方案 B。因为本次宣传目的首先是让公众认识展览主题。方案 B 将展览名称、陶瓷图片作为主要视觉信息，使观众能够较快理解活动内容。
+>
+> 同时，日期与地点被集中安排在下方，方便观众进一步获取活动信息。
+>
+> 方案 A 虽然突出日期，但展览主题的视觉存在感较弱，可能导致观众先获取时间，却不知道这个时间对应什么活动。
+
+### 3.3 宣传目的改变后的选择
+
+这一小题你没有回答。
+
+我先不提供参考答案，因为它是检验你是否真正理解信息层级的关键题目，稍后需要你补充作答。
+
+---
+
+## 第四题：知识理解
+
+<text color="secondary" size="sm">暂定得分：8 / 20</text>
+
+你在第三题最后写道：
+
+> 同样醒目无法区分哪些是重要信息，哪些是次要信息，就等于都是重要信息，也同样是不重要信息，信息传达效率低。
+
+这实际上回答的是第四题的第3小题。
+
+你的核心理解是正确的。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <svg viewBox="0 0 160 160" width="100%">
+      <rect width="160" height="160" rx="4" fill="#EDE9DF"/>
+      <g fontSize="19" fontWeight="bold" textAnchor="middle" fill="#3F423A">
+        <text x="80" y="35">COFFEE</text>
+        <text x="80" y="68">50% OFF</text>
+        <text x="80" y="101">DEC 1–3</text>
+        <text x="80" y="134">WELCOME</text>
+      </g>
+    </svg>
+    **全部同样醒目**
+  </grid-item>
+  <grid-item>
+    <svg viewBox="0 0 160 160" width="100%">
+      <rect width="160" height="160" rx="4" fill="#EDE9DF"/>
+      <text x="12" y="24" fontSize="12" fill="#3F423A">COFFEE</text>
+      <text x="8" y="85" fontSize="46" fontWeight="bold" letterSpacing="-2" fill="#3F423A">50%</text>
+      <text x="111" y="85" fontSize="15" fontWeight="bold" fill="#3F423A">OFF</text>
+      <text x="12" y="119" fontSize="15" fontWeight="bold" fill="#3F423A">DEC 1–3</text>
+      <text x="12" y="143" fontSize="8" letterSpacing="2" fill="#3F423A">WELCOME</text>
+    </svg>
+    **具有明确的主次**
+  </grid-item>
+</grid>
+
+不过，「所有信息都不重要」不是严格准确的说法。
+
+信息的重要程度并没有因为排版发生改变，改变的是观众能否通过视觉表现识别它们的重要程度。
+
+此外，如果一组信息确实具有相同的重要程度，例如同等级别的菜单选项，也可以采用相近的视觉表现。
+
+### 老师的参考答案
+
+> 当所有信息都采用同样醒目的视觉表现时，信息之间缺少相对差异，观众难以通过画面快速判断主次，需要主动阅读和筛选信息，从而可能增加理解成本。因此，对于存在明确优先级的信息，需要建立与其重要程度相匹配的视觉层级。
+
+其他两个小题暂未作答，需要补充。
+
+---
+
+# 三、老师发现的学习瓶颈
+
+经过这次作业，我将视觉层级相关能力划分为四个等级。
+
+<box border radius="lg" padding={3} gap={3}>
+  <row align="start" gap={3}>
+    <icon name="check-circle" color="success" size="xl"/>
+    <box flex="1" gap={1}>
+      **Level 1：识别视觉焦点**
+
+      能够判断画面中什么元素最容易吸引注意力。
+
+      <caption>已掌握</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="start" gap={3}>
+    <icon name="check-circle" color="success" size="xl"/>
+    <box flex="1" gap={1}>
+      **Level 2：识别视觉层级**
+
+      能够观察多个元素之间的主次关系。
+
+      <caption>基本掌握，分层依据仍需完善</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="start" gap={3}>
+    <icon name="book-open" color="warning" size="xl"/>
+    <box flex="1" gap={1}>
+      **Level 3：规划信息层级**
+
+      能够根据设计目的，决定哪些信息应该优先传递。
+
+      <text color="warning" size="xs">当前主要薄弱点</text>
+    </box>
+  </row>
+  <divider/>
+  <row align="start" gap={3}>
+    <icon name="lock" color="secondary" size="xl"/>
+    <box flex="1" gap={1}>
+      **Level 4：主动建立视觉层级**
+
+      能够通过具体的视觉设计手段，实现预期的信息主次关系。
+
+      <caption>后续课程学习内容</caption>
+    </box>
+  </row>
+</box>
+
+简单来说，你现在的设计分析能力领先于设计规划能力。
+
+当我给你两张已有的海报，让你判断哪张更合适时，你通常能够给出很好的分析。
+
+但是当我只给你一份设计需求，让你从零开始规划信息优先级时，你就容易回到自己的消费习惯和个人判断上。
+
+因此，接下来我们要专门训练从需求出发进行设计规划的能力。
+
+# 四、课堂补充：同一个产品，不同的设计目的
+
+我们仍然使用无线耳机的案例。
+
+假设产品、价格、功能全部不变，唯一变化的是品牌本次的宣传目的。
+
+{@body const [goal,setGoal]=DIL.useState("feature")}
+{@body const configs={feature:{head:"主动降噪",sub:"AirSound Pro 无线耳机",foot:"699元 · 30小时续航",desc:"强调产品功能，帮助消费者认识核心卖点。",size:38},price:{head:"699元",sub:"AirSound Pro 无线耳机",foot:"主动降噪 · 30小时续航",desc:"强调产品价格，适合以价格吸引力为核心的宣传。",size:52},launch:{head:"12月15日",sub:"AirSound Pro 即将上市",foot:"主动降噪 · 699元",desc:"强调上市日期，让已经关注产品的消费者记住时间。",size:39}}}
+<box border radius="xl" padding={3} gap={3}>
+  <title size="lg">设计目的与视觉层级实验室</title>
+  <segmented-control options={[{label:"功能宣传",value:"feature"},{label:"价格宣传",value:"price"},{label:"上市提醒",value:"launch"}]} value={goal} onChange={setGoal}/>
+  <svg viewBox="0 0 320 340" width="100%">
+    <defs>
+      <linearGradient id="earbud022" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stopColor="#E0E5E8"/>
+        <stop offset="100%" stopColor="#8897A2"/>
+      </linearGradient>
+    </defs>
+    <rect width="320" height="340" rx="4" fill="#1C2936"/>
+    <text x="22" y="30" fill="#9DAAB5" fontSize="12" letterSpacing="3">AirSound</text>
+    <text x="20" y="93" fill="#EDF2F4" fontSize={configs[goal].size} fontWeight="bold" letterSpacing="-1">{configs[goal].head}</text>
+    <text x="23" y="120" fill="#ABBBC7" fontSize="15">{configs[goal].sub}</text>
+    {#each [52,68,84] as r}
+      <circle cx="160" cy="216" r={r} fill="none" stroke="#6D9AAA" opacity=".2"/>
+    {/each}
+    <g transform="translate(160 198)">
+      <g transform="rotate(-18)">
+        <rect x="-57" y="-32" width="39" height="61" rx="19" fill="url(#earbud022)"/>
+        <rect x="-44" y="5" width="16" height="69" rx="8" fill="url(#earbud022)"/>
+        <ellipse cx="-40" cy="-12" rx="12" ry="16" fill="#37444D"/>
+        <path d="M-38 32 V62" stroke="#ECF0F2" opacity=".5" strokeWidth="2"/>
+      </g>
+      <g transform="rotate(18)">
+        <rect x="18" y="-32" width="39" height="61" rx="19" fill="url(#earbud022)"/>
+        <rect x="28" y="5" width="16" height="69" rx="8" fill="url(#earbud022)"/>
+        <ellipse cx="40" cy="-12" rx="12" ry="16" fill="#37444D"/>
+        <path d="M38 32 V62" stroke="#ECF0F2" opacity=".5" strokeWidth="2"/>
+      </g>
+    </g>
+    <path d="M22 301 H298" stroke="#9DAAB5" opacity=".3"/>
+    <text x="22" y="323" fill="#C6D3DB" fontSize="13">{configs[goal].foot}</text>
+  </svg>
+  **当前设计方向**
+
+  {configs[goal].desc}
+  <caption>简化教学实验：保持主要产品图和视觉风格不变，通过调整核心文案及其突出程度，展示不同宣传方向。</caption>
+</box>
+
+请分别切换三种宣传目的，观察海报发生的变化。
+
+没有哪一种视觉层级永远是最好的。
+
+同一个产品，在不同的营销阶段、宣传场景下，完全可以有不同的信息优先级。
+
+我希望你记住这条设计流程：
+
+<box border radius="lg" padding={3} gap={1}>
+  <box align="center" gap={1}>
+    **明确设计目的**
+    <caption>为什么要做这张图？</caption>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box align="center" gap={1}>
+    **确定核心信息**
+    <caption>最希望观众获取什么？</caption>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box align="center" gap={1}>
+    **划分信息层级**
+    <caption>哪些重要，哪些次要？</caption>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box align="center" gap={1}>
+    **建立视觉层级**
+    <caption>如何让重要信息获得足够的关注？</caption>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box align="center" gap={1}>
+    **验证设计效果**
+    <caption>实际画面是否符合最初的目标？</caption>
+  </box>
+</box>
+
+# 五、针对性补充作业 02-02-A
+
+本次不需要重新完成所有题目，只针对你的薄弱点和漏答的题目进行训练。
+
+## 第一题：信息层级规划
+
+某手机品牌推出了一款新手机，包含以下信息：
+
+| 信息类型 | 内容 |
+|---|---|
+| 品牌名称 | Nova |
+| 产品名称 | Nova X Pro |
+| 摄影功能 | 1英寸大底主摄 |
+| 电池容量 | 6000mAh |
+| 产品价格 | 3999元 |
+| 上市日期 | 12月20日 |
+
+现在，品牌计划制作三张不同用途的宣传海报。
+
+<box border radius="lg" padding={3} gap={3}>
+  <row align="start" gap={3}>
+    <AsyncImage query="premium smartphone rear camera lens module macro commercial product photography" aspectRatio="1:1" maxWidth="96px"/>
+    <box flex="1" gap={1}>
+      **海报 A：影像能力宣传**
+
+      宣传目的：突出手机的摄影能力，吸引摄影爱好者。
+    </box>
+  </row>
+  <divider/>
+  <row align="start" gap={3}>
+    <AsyncImage query="smartphone battery long endurance commercial advertising conceptual product photography" aspectRatio="1:1" maxWidth="96px"/>
+    <box flex="1" gap={1}>
+      **海报 B：续航能力宣传**
+
+      宣传目的：突出长续航能力，吸引经常外出、担心手机电量不足的人群。
+    </box>
+  </row>
+  <divider/>
+  <row align="start" gap={3}>
+    <AsyncImage query="modern smartphone retail product advertising display minimal promotional poster" aspectRatio="1:1" maxWidth="96px"/>
+    <box flex="1" gap={1}>
+      **海报 C：价格宣传**
+
+      宣传目的：突出产品在当前价位的吸引力，吸引关注价格的消费者。
+    </box>
+  </row>
+</box>
+
+请分别为三张海报划分信息层级，并说明理由。
+
+按照以下格式回答即可：
+
+| 海报 | 第一层信息 | 第二层信息 | 第三层信息 |
+|---|---|---|---|
+| A | 待填写 | 待填写 | 待填写 |
+| B | 待填写 | 待填写 | 待填写 |
+| C | 待填写 | 待填写 | 待填写 |
+
+本题不需要设计图片，也不需要考虑颜色和字号。
+
+## 第二题：补答陶瓷展览案例
+
+如果陶瓷展览海报的宣传目的发生改变，不再是介绍展览主题，而是提醒**已经知道这个展览的观众**注意展览日期。
+
+你还会选择方案 B 吗？为什么？
+
+## 第三题：补答核心概念
+
+请用自己的话回答：
+
+1. 一张图片具有明确的视觉焦点，是否意味着它一定具有清晰的视觉层级？为什么？
+2. 信息层级与视觉层级有什么区别？两者有什么关系？
+
+---
+
+# 六、当前学习进度
+
+<box border radius="lg" padding={3} gap={2}>
+  <caption>第一阶段 · 第二课《视觉层级与视觉注意力》</caption>
+  {#each [{name:"认识视觉注意力",status:2},{name:"认识视觉层级",status:1},{name:"影响视觉注意力的因素",status:0},{name:"建立合理的信息主次关系",status:0},{name:"识别视觉层级中的常见错误",status:0},{name:"独立分析与综合考核",status:0}] as item}
+    <row align="center" gap={2}>
+      <icon name={item.status===2?"check-circle":item.status===1?"book-open":"lock"} color={item.status===2?"success":item.status===1?"warning":"secondary"}/>
+      <text size="sm" color={item.status===0?"secondary":"default"}>{item.name}</text>
+      <spacer/>
+      <caption>{item.status===2?"91分通过":item.status===1?"补充训练":"待学习"}</caption>
+    </row>
+  {/each}
+  <divider/>
+  **教学决定：暂不晋级。**
+  <text size="sm" color="secondary">完成针对性补充作业后重新评估，不需要重复已经掌握的内容。</text>
+</box>
+
+## 老师的课堂寄语
+
+今天最重要的知识，不是如何把文字变大、把颜色变鲜艳，而是如何决定哪些内容值得被突出。
+
+未来你使用 AI 创作图片时，如果连自己都没有明确什么是最重要的信息，那么即使 AI 生成的画面非常精美，也可能偏离你的设计目的。
+
+**优秀的设计，始于正确的信息判断，而不是漂亮的视觉表现。**
+
+这就是我们本节课必须掌握之后，才能继续往下学习的原因。
